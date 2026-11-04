@@ -1779,10 +1779,9 @@ void DirectoryMergeWindow::DirectoryMergeWindowPrivate::selectItemAndColumn(cons
 
     bool bReset = false;
 
-    if(m_selection1Index.isValid())
+    if(m_selection1Index.isValid() && isDir(m_selection1Index) != isDir(mi))
     {
-        if(isDir(m_selection1Index) != isDir(mi))
-            bReset = true;
+        bReset = true;
     }
 
     if(bReset || m_selection3Index.isValid() || mi == m_selection1Index || mi == m_selection2Index || mi == m_selection3Index)
@@ -1917,7 +1916,7 @@ void DirectoryMergeWindow::compareCurrentFile()
     QStringList errors;
     if(MergeFileInfos* pMFI = d->getMFI(currentIndex()))
     {
-        if(!(pMFI->hasDir()))
+        if(!pMFI->hasDir())
         {
             Q_EMIT startDiffMerge(errors,
                                   pMFI->existsInA() ? pMFI->getFileInfoA()->absoluteFilePath() : QString(""),

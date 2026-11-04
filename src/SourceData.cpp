@@ -589,7 +589,7 @@ bool SourceData::FileData::preprocess(const QByteArray& encoding, bool removeCom
 
     try
     {
-        EncodedData ba = QByteArray::fromRawData(m_pBuf.get(), (qsizetype)(mDataSize));
+        EncodedData ba = QByteArray::fromRawData(m_pBuf.get(), (qsizetype)mDataSize);
 
         ba.setEncoding(encoding);
         mHasBOM = ba.hasBOM();
