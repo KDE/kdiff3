@@ -706,7 +706,7 @@ bool FileAccess::isExecutable() const
 
 bool FileAccess::isHidden() const
 {
-    if(!(isLocal()))
+    if(!isLocal())
         return m_bHidden;
     else
         return m_fileInfo.isHidden();
@@ -1169,7 +1169,7 @@ void FileAccess::filterList(const QString& dir, DirectoryList* pDirList, const Q
             (!Utils::wildcardMultiMatch(filePattern, fileName, bCaseSensitive) ||
              Utils::wildcardMultiMatch(fileAntiPattern, fileName, bCaseSensitive))) ||
            (i->isDir() && Utils::wildcardMultiMatch(dirAntiPattern, fileName, bCaseSensitive)) ||
-           (ignoreList.matches(dir, fileName, bCaseSensitive)))
+           ignoreList.matches(dir, fileName, bCaseSensitive))
         {
             // Remove it
             pDirList->erase(i);
