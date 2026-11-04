@@ -111,7 +111,7 @@ if (CMAKE_CXX_COMPILER_ID MATCHES "Clang")
     endif()
     # Adjust clang specific warnings
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wshadow -fexceptions")
-    set(CLANG_WARNING_FLAGS "-Wno-unknown-warning-option -Wundef -Wno-trigraphs  -Wno-comment -Wshorten-64-to-32 -Wstring-conversion -Wc++11-narrowing -fstack-protector-all")
+    set(CLANG_WARNING_FLAGS "-Wno-unknown-warning-option -Wundef -Wno-comment -Wshorten-64-to-32 -Wstring-conversion -Wc++11-narrowing -fstack-protector-all")
     set(CMAKE_CXX_FLAGS  "${CMAKE_CXX_FLAGS} ${CLANG_WARNING_FLAGS}")
 elseif(CMAKE_CXX_COMPILER_ID MATCHES "MSVC")
     # Make MSVC obey standard C++ exception handling by destroying all objects going out of scope as a result of the exception.
@@ -124,7 +124,7 @@ elseif(CMAKE_CXX_COMPILER_ID MATCHES "MSVC")
     # force compliant use of __cplusplus
     add_compile_options("/Zc:__cplusplus")
 elseif(CMAKE_CXX_COMPILER_ID MATCHES "GNU")
-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wno-trigraphs -Wduplicated-cond -Wduplicated-branches -Wshadow -fexceptions")
+    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wduplicated-cond -Wduplicated-branches -Wshadow -fexceptions")
 endif()
 
 #new in cmake 3.6+ integrate clang-tidy
@@ -158,7 +158,7 @@ add_definitions(
     -DQT_NO_CAST_TO_ASCII
     -DQT_NO_PROCESS_COMBINED_ARGUMENT_START
     -DQT_EXPLICIT_QFILE_CONSTRUCTION_FROM_PATH # preemptive for forward compatibility with Qt 6.9+
-    -DQT_WARN_DEPRECATED_UP_TO=0x060B00       # warn for APIs deprecated in Qt 6.11 or earlier.
+    -DQT_WARN_DEPRECATED_UP_TO=0x060C00       # warn for APIs deprecated in Qt 6.12 or earlier.
     -DQT_DISABLE_DEPRECATED_UP_TO=0x060900    # disable APIs deprecated in Qt 6.9 or earlier.
     # Boost 1.74 and possibly others trigger these warnings in boosts own internal headers making
     # the warning useless.
