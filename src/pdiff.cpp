@@ -1221,7 +1221,7 @@ void KDiff3App::postRecalcWordWrap()
         pass is still in progress further up the call stack. That pass can't finish until we return so waiting for it
         would spin forever. Remember the request instead and replay it from slotFinishRecalcWordWrap.
     */
-    if(DiffTextWindow::maxThreads() > 0)
+    if(m_bRecalcWordWrapActive)
     {
         m_bRecalcWordWrapAgain = true;
         return;
@@ -1237,12 +1237,33 @@ void KDiff3App::postRecalcWordWrap()
 
 void KDiff3App::slotRecalcWordWrap()
 {
+    if(m_bRecalcWordWrapActive)
+    {
+        m_bRecalcWordWrapAgain = true;
+        return;
+    }
+    if(!m_bRecalcWordWrapPosted)
+        return;
+
     recalcWordWrap();
 }
 
 // visibleTextWidthForPrinting is >=0 only for printing, otherwise the really visible width is used
 void KDiff3App::recalcWordWrap(qint32 visibleTextWidthForPrinting)
 {
+    if(m_bRecalcWordWrapActive)
+    {
+        m_bRecalcWordWrapAgain = true;
+        return;
+    }
+
+    if(!m_pDiffTextWindow1)
+    {
+        m_bRecalcWordWrapPosted = false;
+        return;
+    }
+
+    m_bRecalcWordWrapActive = true;
     m_bRecalcWordWrapPosted = true;
     m_bRecalcWordWrapAgain = false; // This pass already uses the current window size.
     mainWindowEnable(false);
@@ -1250,19 +1271,25 @@ void KDiff3App::recalcWordWrap(qint32 visibleTextWidthForPrinting)
     if(m_firstD3LIdx < 0)
     {
         m_firstD3LIdx = 0;
-        if(!m_pDiffTextWindow1)
-            return; //Nothing that happens from here on makes any sense if we don't have a DiffTextWindow.
-
         m_firstD3LIdx = m_pDiffTextWindow1->convertLineToDiff3LineIdx(m_pDiffTextWindow1->getFirstLine());
     }
 
     // Convert selection to D3L-coords (converting back happens in DiffTextWindow::recalcWordWrap()
     if(m_pDiffTextWindow1)
+    {
+        m_pDiffTextWindow1->stopSelectionScroll();
         m_pDiffTextWindow1->convertSelectionToD3LCoords();
+    }
     if(m_pDiffTextWindow2)
+    {
+        m_pDiffTextWindow2->stopSelectionScroll();
         m_pDiffTextWindow2->convertSelectionToD3LCoords();
+    }
     if(m_pDiffTextWindow3)
+    {
+        m_pDiffTextWindow3->stopSelectionScroll();
         m_pDiffTextWindow3->convertSelectionToD3LCoords();
+    }
 
     g_pProgressDialog->clearCancelState(); // clear cancelled state if previously set
 
@@ -1335,6 +1362,7 @@ void KDiff3App::slotFinishRecalcWordWrap(qint32 visibleTextWidthForPrinting)
             gOptions->setWordWrap(wordWrap->isChecked());
         }
 
+        m_bRecalcWordWrapActive = false;
         Q_EMIT sigRecalcWordWrap();
         return;
     }
@@ -1400,12 +1428,15 @@ void KDiff3App::slotFinishRecalcWordWrap(qint32 visibleTextWidthForPrinting)
     if(m_pEventLoopForPrinting)
         m_pEventLoopForPrinting->quit();
 
+    m_bRecalcWordWrapActive = false;
     // The window was resized while the runnables were executing, so the result above is stale. Redo it.
     if(m_bRecalcWordWrapAgain)
     {
-        m_bRecalcWordWrapAgain = false;
         if(!bPrinting)
+        {
+            m_bRecalcWordWrapAgain = false;
             postRecalcWordWrap();
+        }
     }
 }
 
@@ -1534,6 +1565,9 @@ void KDiff3App::slotReload()
 
 bool KDiff3App::canContinue()
 {
+    if(m_bRecalcWordWrapActive)
+        return false;
+
     // First test if anything must be saved.
     if(m_bOutputModified)
     {
