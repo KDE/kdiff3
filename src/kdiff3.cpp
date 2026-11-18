@@ -995,6 +995,9 @@ void KDiff3App::slotFileSaveAs()
 
 void KDiff3App::slotFilePrint()
 {
+    if(m_bRecalcWordWrapActive)
+        return;
+
 #ifdef QT_NO_PRINTER
     slotStatusMsg(i18n("Printing not implemented."));
 #else
@@ -1073,7 +1076,8 @@ void KDiff3App::slotFilePrint()
         {
             // For printing the lines are wrapped differently (this invalidates the first line)
             recalcWordWrap(columnWidth);
-            m_pEventLoopForPrinting->exec();
+            if(m_bRecalcWordWrapActive || m_bRecalcWordWrapPosted)
+                m_pEventLoopForPrinting->exec();
         }
 
         LineType totalNofLines = std::max(m_pDiffTextWindow1->getNofLines(), m_pDiffTextWindow2->getNofLines());
@@ -1206,7 +1210,8 @@ void KDiff3App::slotFilePrint()
         if(gOptions->wordWrapOn())
         {
             recalcWordWrap();
-            m_pEventLoopForPrinting->exec();
+            if(m_bRecalcWordWrapActive || m_bRecalcWordWrapPosted)
+                m_pEventLoopForPrinting->exec();
             DiffTextWindow::mVScrollBar->setValue(m_pDiffTextWindow1->convertDiff3LineIdxToLine(currentFirstD3LIdx));
         }
         m_pEventLoopForPrinting.clear();

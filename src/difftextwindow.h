@@ -80,6 +80,7 @@ class DiffTextWindow: public QWidget
     void convertLineCoordsToD3LCoords(LineRef line, qsizetype pos, LineType& d3LIdx, qsizetype& d3LPos) const;
 
     void convertSelectionToD3LCoords() const;
+    void stopSelectionScroll();
 
     bool findString(const QString& s, LineRef& d3vLine, qsizetype& posInLine, bool bDirDown, bool bCaseSensitive);
     void setSelection(LineRef firstLine, qsizetype startPos, LineRef lastLine, qsizetype endPos);

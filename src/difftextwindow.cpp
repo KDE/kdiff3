@@ -1685,6 +1685,22 @@ void DiffTextWindow::convertSelectionToD3LCoords() const
     d->m_selection.end(lastD3LIdx, lastD3LPos);
 }
 
+void DiffTextWindow::stopSelectionScroll()
+{
+    const bool selectionInProgress = d->m_bSelectionInProgress;
+    d->m_bSelectionInProgress = false;
+    d->m_scrollDeltaX = 0;
+    d->m_scrollDeltaY = 0;
+    if(d->m_delayedDrawTimer)
+    {
+        killTimer(d->m_delayedDrawTimer);
+        d->m_delayedDrawTimer = 0;
+    }
+    d->m_bMyUpdate = false;
+    if(selectionInProgress && d->m_selection.isValidFirstLine())
+        Q_EMIT selectionEnd();
+}
+
 bool DiffTextWindow::startRunnables()
 {
     assert(RecalcWordWrapRunner::s_maxNofRunnables == 0);
@@ -1771,7 +1787,7 @@ void DiffTextWindow::recalcWordWrapHelper(size_t wrapLineVectorSize, qint32 visi
 {
     if(d->m_bWordWrap)
     {
-        if(ProgressProxy::wasCancelled())
+        if(wrapLineVectorSize == 0 && ProgressProxy::wasCancelled())
             return;
         if(visibleTextWidth < 0)
             visibleTextWidth = getVisibleTextAreaWidth();
@@ -1788,7 +1804,7 @@ void DiffTextWindow::recalcWordWrapHelper(size_t wrapLineVectorSize, qint32 visi
 
         for(i = firstD3LineIdx; i < endIdx; ++i)
         {
-            if(ProgressProxy::wasCancelled())
+            if(wrapLineVectorSize == 0 && ProgressProxy::wasCancelled())
                 return;
 
             LineType linesNeeded = 0;
