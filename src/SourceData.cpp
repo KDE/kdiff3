@@ -222,6 +222,7 @@ bool SourceData::isBinaryEqualWith(const std::shared_ptr<SourceData>& other) con
 */
 void SourceData::FileData::reset()
 {
+    m_unicodeBuf->clear();
     m_pBuf.reset();
     m_v->clear();
     mDataSize = 0;
@@ -618,7 +619,7 @@ bool SourceData::FileData::preprocess(const QByteArray& encoding, bool removeCom
             {
                 if(curChar[0].isNull() || curChar[0].isNonCharacter())
                 {
-                    m_v->clear();
+                    reset();
                     return true;
                 }
 
