@@ -851,6 +851,7 @@ bool FileAccess::writeFile(const void* pSrcBuffer, qint64 length)
     if(isLocal())
     {
         QSaveFile output(absoluteFilePath());
+        output.setDirectWriteFallback(true);
         if(output.open(QIODevice::WriteOnly))
         {
             const qint64 maxChunkSize = 100000;

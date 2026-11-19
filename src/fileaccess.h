@@ -138,6 +138,8 @@ class FileAccess
 
     [[nodiscard]] const QString& errorString() const;
 
+    [[nodiscard]] QDir parentDir() const { return m_fileInfo.dir(); }
+
     //These should be exposed for auto tests
   protected:
 #if HAS_KFKIO && !defined AUTOTEST

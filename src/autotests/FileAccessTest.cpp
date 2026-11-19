@@ -134,6 +134,16 @@ class FileAccessTest: public QObject
         QCOMPARE(QFileInfo(path).size(), 0);
     }
 
+    void parentDir()
+    {
+        QTemporaryDir dir;
+        QVERIFY(dir.isValid());
+
+        FileAccess file(dir.filePath("child.txt"));
+
+        QCOMPARE(file.parentDir().absolutePath(), dir.path());
+    }
+
     void testFileRelPath()
     {
         FileAccessMoc mocFile, mocRoot, mocFile2;

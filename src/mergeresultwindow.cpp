@@ -34,6 +34,7 @@
 #include <QEvent>
 #include <QFile>
 #include <QFileDialog>
+#include <QFileInfo>
 #include <QFocusEvent>
 #include <QHBoxLayout>
 #include <QInputEvent>
@@ -2668,6 +2669,18 @@ bool MergeResultWindow::saveDocument(const QString& fileName, const char* encodi
             KMessageBox::error(this, file.getStatusText() + i18n("\n\nCreating backup failed. File not saved."), i18n("File Save Error"));
             return false;
         }
+    }
+
+    if(file.isLocal())
+    {
+        if(file.isWritable() &&
+           !QFileInfo(file.parentDir().absolutePath()).isWritable() &&
+           KMessageBox::warningContinueCancel(this,
+               i18n("The destination folder is not writable, so the file must be overwritten directly. "
+                    "If saving fails or is canceled, the original contents may be lost. Do you want to proceed?"),
+               i18n("Unsafe Save"), KStandardGuiItem::cont(), KStandardGuiItem::cancel(),
+               QStringLiteral("DirectWriteFallbackWarning"), KMessageBox::Options(KMessageBox::Notify | KMessageBox::Dangerous)) != KMessageBox::Continue)
+            return false;
     }
 
     // Determine the line feed for this file
