@@ -1,0 +1,3728 @@
+# Latvian translation for kdiff3.
+# This file is distributed under the same license as the kdiff3 package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdiff3\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"PO-Revision-Date: 2026-12-13 09:48+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: DefaultFileAccessJobHandler.cpp:56
+#, kde-format
+msgid "Getting file status: %1"
+msgstr "Iegūst datnes statusu: %1"
+
+#: DefaultFileAccessJobHandler.cpp:111
+#, kde-format
+msgctxt "Message for progress dialog %1 = path to file"
+msgid "Reading file: %1"
+msgstr "Lasa datni: %1"
+
+#: DefaultFileAccessJobHandler.cpp:156
+#, kde-format
+msgctxt "Message for progress dialog %1 = path to file"
+msgid "Writing file: %1"
+msgstr "Raksta datni: %1"
+
+#: DefaultFileAccessJobHandler.cpp:192
+#, kde-format
+msgid "Out of memory"
+msgstr "Nepietiek atmiņas"
+
+#: DefaultFileAccessJobHandler.cpp:232
+#, kde-format
+msgctxt "Message for progress dialog %1 = path to file"
+msgid "Making folder: %1"
+msgstr "Veido mapi: %1"
+
+#: DefaultFileAccessJobHandler.cpp:256
+#, kde-format
+msgctxt "Message for progress dialog %1 = path to file"
+msgid "Removing folder: %1"
+msgstr "Izņem mapi: %1"
+
+#: DefaultFileAccessJobHandler.cpp:274
+#, kde-format
+msgctxt "Message for progress dialog %1 = path to file"
+msgid "Removing file: %1"
+msgstr "Izņem datni: %1"
+
+#: DefaultFileAccessJobHandler.cpp:296
+#, kde-format
+msgid "Creating symbolic link: %1 -> %2"
+msgstr "Veido simbolisko saiti: %1 -> %2"
+
+#: DefaultFileAccessJobHandler.cpp:326
+#, kde-format
+msgid "Renaming file: %1 -> %2"
+msgstr "Pārdēvē datni: %1 -> %2"
+
+#: DefaultFileAccessJobHandler.cpp:367
+#, kde-format
+msgid "Copying file: %1 -> %2"
+msgstr "Kopē datni: %1 -> %2"
+
+#: DefaultFileAccessJobHandler.cpp:389
+#, kde-format
+msgctxt "Status message"
+msgid "Reading folder: %1"
+msgstr "Lasa mapi: %1"
+
+#: DefaultFileAccessJobHandler.cpp:447
+#, kde-format
+msgid "Listing directory: %1"
+msgstr "Uzskaita mapi: %1"
+
+#: diff.cpp:1594 diff.cpp:1610
+#, kde-format
+msgid ""
+"Data loss error:\n"
+"If it is reproducible please contact the author.\n"
+msgstr ""
+"Datu zuduma kļūda:\n"
+"Ja to var atkārtot, lūdzu, sazinieties ar autoru.\n"
+
+#: diff.cpp:1596 diff.cpp:1612
+#, kde-format
+msgid "Severe Internal Error"
+msgstr "Nopietna iekšēja kļūda"
+
+#: difftextwindow.cpp:646
+#, kde-format
+msgid "File %1: Line %2"
+msgstr "Datne %1: rinda %2"
+
+#: difftextwindow.cpp:648
+#, kde-format
+msgid "File %1: Line not available"
+msgstr "Datne %1: rinda nav pieejama"
+
+#: difftextwindow.cpp:1976
+#, kde-format
+msgctxt "@label:textbox Encoding for text"
+msgid "Encoding:"
+msgstr "Kodējums:"
+
+#: difftextwindow.cpp:1980
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Line end style:"
+msgstr "Rindu beigu stils:"
+
+#: difftextwindow.cpp:2005
+#, kde-format
+msgid "A (Base)"
+msgstr "A (bāze)"
+
+#: difftextwindow.cpp:2007
+#, kde-format
+msgctxt "@label:textbox Encoding for text, %1 = encoding name"
+msgid "Encoding: %1"
+msgstr "Kodējums: %1"
+
+#: difftextwindow.cpp:2008
+#, kde-format
+msgctxt "@item:intext line ending type"
+msgid "DOS"
+msgstr "DOS"
+
+#: difftextwindow.cpp:2008
+#, kde-format
+msgctxt "@item:intext line ending type"
+msgid "Unix"
+msgstr "Unix"
+
+#: difftextwindow.cpp:2008
+#, kde-format
+msgctxt "@label:textbox %1 = line ending style"
+msgid "Line end style: %1"
+msgstr "Rindu beigu stils: %1"
+
+#: difftextwindow.cpp:2009
+#, kde-format
+msgctxt "@item:intext line ending style not recognized"
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: difftextwindow.cpp:2037 kdiff3.cpp:1056
+#, kde-format
+msgid "Top line"
+msgstr "Augšējā rinda"
+
+#: difftextwindow.cpp:2047
+#, kde-format
+msgid "End"
+msgstr "Beigas"
+
+#: difftextwindow.cpp:2103 smalldialogs.cpp:163
+#, kde-format
+msgid "Open File"
+msgstr "Atvērt datni"
+
+#: difftextwindow.cpp:2149 optiondialog.cpp:387
+#, kde-format
+msgid "Unicode, 8 bit"
+msgstr "Unicode, 8 bitu"
+
+#: difftextwindow.cpp:2150
+#, kde-format
+msgid "Unicode, 8 bit (BOM)"
+msgstr "Unicode, 8 bitu (BOM)"
+
+#: difftextwindow.cpp:2151
+#, kde-format
+msgid "System"
+msgstr "Sistēmas"
+
+#: difftextwindow.cpp:2163
+#, kde-format
+msgid "Other"
+msgstr "Cits"
+
+#: directorymergewindow.cpp:416
+#, kde-format
+msgctxt "Operation column message"
+msgid "Copy A to B"
+msgstr "Kopēt A uz B"
+
+#: directorymergewindow.cpp:419
+#, kde-format
+msgctxt "Operation column message"
+msgid "Copy B to A"
+msgstr "Kopēt B uz A"
+
+#: directorymergewindow.cpp:422
+#, kde-format
+msgctxt "Operation column message"
+msgid "Delete A"
+msgstr "Dzēst A"
+
+#: directorymergewindow.cpp:425
+#, kde-format
+msgctxt "Operation column message"
+msgid "Delete B"
+msgstr "Dzēst B"
+
+#: directorymergewindow.cpp:428
+#, kde-format
+msgctxt "Operation column message"
+msgid "Delete A & B"
+msgstr "Dzēst A un B"
+
+#: directorymergewindow.cpp:431
+#, kde-format
+msgctxt "Operation column message"
+msgid "Merge to A"
+msgstr "Sapludināt uz A"
+
+#: directorymergewindow.cpp:434
+#, kde-format
+msgctxt "Operation column message"
+msgid "Merge to B"
+msgstr "Sapludināt uz B"
+
+#: directorymergewindow.cpp:437
+#, kde-format
+msgctxt "Operation column message"
+msgid "Merge to A & B"
+msgstr "Sapludināt uz A un B"
+
+#: directorymergewindow.cpp:449
+#, kde-format
+msgctxt "Operation column message"
+msgid "Delete (if exists)"
+msgstr "Dzēst (ja pastāv)"
+
+#: directorymergewindow.cpp:453
+#, kde-format
+msgctxt "Operation column message (Directory merge)"
+msgid "Merge"
+msgstr "Sapludināt"
+
+#: directorymergewindow.cpp:453
+#, kde-format
+msgctxt "Operation column message (File merge)"
+msgid "Merge (manual)"
+msgstr "Sapludināt (manuāli)"
+
+#: directorymergewindow.cpp:456
+#, kde-format
+msgctxt "Operation column message"
+msgid "Error: Conflicting File Types"
+msgstr "Kļūda: konfliktējoši datņu tipi"
+
+#: directorymergewindow.cpp:459
+#, kde-format
+msgctxt "Operation column message"
+msgid "Error: Changed and Deleted"
+msgstr "Kļūda: mainīta un izdzēsta"
+
+#: directorymergewindow.cpp:462
+#, kde-format
+msgctxt "Operation column message"
+msgid "Error: Dates are equal but files are not."
+msgstr "Kļūda: datumi vienādi, bet datnes nav."
+
+#: directorymergewindow.cpp:476
+#, kde-format
+msgctxt "Status column message"
+msgid "Done"
+msgstr "Pabeigts"
+
+#: directorymergewindow.cpp:478
+#, kde-format
+msgctxt "Status column message"
+msgid "Error"
+msgstr "Kļūda"
+
+#: directorymergewindow.cpp:480
+#, kde-format
+msgctxt "Status column message"
+msgid "Skipped."
+msgstr "Izlaists."
+
+#: directorymergewindow.cpp:482
+#, kde-format
+msgctxt "Status column message"
+msgid "Not saved."
+msgstr "Nav saglabāts."
+
+#: directorymergewindow.cpp:484
+#, kde-format
+msgctxt "Status column message"
+msgid "In progress..."
+msgstr "Notiek…"
+
+#: directorymergewindow.cpp:486
+#, kde-format
+msgctxt "Status column message"
+msgid "To do."
+msgstr "Jāizdara."
+
+#: directorymergewindow.cpp:526
+#, kde-format
+msgctxt "Column title"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: directorymergewindow.cpp:534
+#, kde-format
+msgctxt "Column title"
+msgid "Operation"
+msgstr "Darbība"
+
+#: directorymergewindow.cpp:536
+#, kde-format
+msgctxt "Column title"
+msgid "Status"
+msgstr "Statuss"
+
+#: directorymergewindow.cpp:538
+#, kde-format
+msgctxt "Column title"
+msgid "Unsolved"
+msgstr "Neatrisināti"
+
+#: directorymergewindow.cpp:540
+#, kde-format
+msgctxt "Column title"
+msgid "Solved"
+msgstr "Atrisināti"
+
+#: directorymergewindow.cpp:542
+#, kde-format
+msgctxt "Column title"
+msgid "Nonwhite"
+msgstr "Ne atstarpes"
+
+#: directorymergewindow.cpp:544
+#, kde-format
+msgctxt "Column title"
+msgid "White"
+msgstr "Atstarpes"
+
+#: directorymergewindow.cpp:691
+#, kde-format
+msgid ""
+"You are currently doing a folder merge. Are you sure, you want to abort the "
+"merge and rescan the folder?"
+msgstr ""
+"Pašlaik notiek mapju sapludināšana. Vai tiešām vēlaties pārtraukt "
+"sapludināšanu un pārskenēt mapi?"
+
+#: directorymergewindow.cpp:692 kdiff3.cpp:913 kdiff3.cpp:923 kdiff3.cpp:935
+#: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1542 pdiff.cpp:1552
+#, kde-format
+msgctxt "Error dialog title"
+msgid "Warning"
+msgstr "Brīdinājums"
+
+#: directorymergewindow.cpp:693
+#, kde-format
+msgctxt "Title for rescan button"
+msgid "Rescan"
+msgstr "Pārskenēt"
+
+#: directorymergewindow.cpp:694
+#, kde-format
+msgctxt "Title for continue button"
+msgid "Continue Merging"
+msgstr "Turpināt sapludināšanu"
+
+#: directorymergewindow.cpp:843
+#, kde-format
+msgid "Opening of folders failed:"
+msgstr "Mapju atvēršana neizdevās:"
+
+#: directorymergewindow.cpp:847
+#, kde-format
+msgid "Folder A \"%1\" does not exist or is not a folder.\n"
+msgstr "Mape A „%1“ nepastāv vai nav mape.\n"
+
+#: directorymergewindow.cpp:852
+#, kde-format
+msgid "Folder B \"%1\" does not exist or is not a folder.\n"
+msgstr "Mape B „%1“ nepastāv vai nav mape.\n"
+
+#: directorymergewindow.cpp:857
+#, kde-format
+msgid "Folder C \"%1\" does not exist or is not a folder.\n"
+msgstr "Mape C „%1“ nepastāv vai nav mape.\n"
+
+#: directorymergewindow.cpp:860
+#, kde-format
+msgctxt "Error dialog title"
+msgid "Folder Opening Error"
+msgstr "Mapes atvēršanas kļūda"
+
+#: directorymergewindow.cpp:868
+#, kde-format
+msgid ""
+"The destination folder must not be the same as A or B when three folders are "
+"merged.\n"
+"Check again before continuing."
+msgstr ""
+"Sapludinot trīs mapes, galamērķa mape nedrīkst būt tā pati, kas A vai B.\n"
+"Pirms turpināt, pārbaudiet vēlreiz."
+
+#: directorymergewindow.cpp:870
+#, kde-format
+msgctxt "Error dialog title"
+msgid "Parameter Warning"
+msgstr "Parametru brīdinājums"
+
+#: directorymergewindow.cpp:875
+#, kde-format
+msgid "Scanning folders..."
+msgstr "Skenē mapes…"
+
+#: directorymergewindow.cpp:897
+#, kde-format
+msgctxt "Status message"
+msgid "Reading Folder A"
+msgstr "Lasa mapi A"
+
+#: directorymergewindow.cpp:906
+#, kde-format
+msgctxt "Status message"
+msgid "Reading Folder B"
+msgstr "Lasa mapi B"
+
+#: directorymergewindow.cpp:916
+#, kde-format
+msgctxt "Status message"
+msgid "Reading Folder C"
+msgstr "Lasa mapi C"
+
+#: directorymergewindow.cpp:932
+#, kde-format
+msgctxt "Warning text"
+msgid "Some subfolders were not readable in"
+msgstr "Dažas apakšmapes nebija nolasāmas šeit:"
+
+#: directorymergewindow.cpp:937
+#, kde-format
+msgctxt "Warning text"
+msgid "Check the permissions of the subfolders."
+msgstr "Pārbaudiet apakšmapju atļaujas."
+
+#: directorymergewindow.cpp:960
+#, kde-format
+msgctxt "Status bar idle message."
+msgid "Ready."
+msgstr "Gatavs."
+
+#: directorymergewindow.cpp:975
+#, kde-format
+msgid ""
+"Folder Comparison Status\n"
+"\n"
+"Number of subfolders: %1\n"
+"Number of equal files: %2\n"
+"Number of different files: %3"
+msgstr ""
+"Mapju salīdzināšanas statuss\n"
+"\n"
+"Apakšmapju skaits: %1\n"
+"Vienādu datņu skaits: %2\n"
+"Atšķirīgu datņu skaits: %3"
+
+#: directorymergewindow.cpp:982
+#, kde-format
+msgid "Number of manual merges: %1"
+msgstr "Manuālo sapludināšanu skaits: %1"
+
+#: directorymergewindow.cpp:1260
+#, kde-format
+msgid "This affects all merge operations."
+msgstr "Tas ietekmē visas sapludināšanas darbības."
+
+#: directorymergewindow.cpp:1261
+#, kde-format
+msgid "Changing All Merge Operations"
+msgstr "Visu sapludināšanas darbību maiņa"
+
+#: directorymergewindow.cpp:1338
+#, kde-format
+msgid ""
+"Processing %1 / %2\n"
+"%3"
+msgstr ""
+"Apstrādā %1 / %2\n"
+"%3"
+
+#: directorymergewindow.cpp:1384 directorymergewindow.cpp:1388
+#, kde-format
+msgid "Some files could not be processed."
+msgstr "Dažas datnes neizdevās apstrādāt."
+
+#: directorymergewindow.cpp:1391
+#, kde-format
+msgid "Aborting due to too many errors."
+msgstr "Pārtrauc pārāk daudzo kļūdu dēļ."
+
+#: directorymergewindow.cpp:1914 directorymergewindow.cpp:1939
+#: directorymergewindow.cpp:1964
+#, kde-format
+msgid "This operation is currently not possible."
+msgstr "Šī darbība pašlaik nav iespējama."
+
+#: directorymergewindow.cpp:1914 directorymergewindow.cpp:1939
+#: directorymergewindow.cpp:1964 directorymergewindow.cpp:2246
+#, kde-format
+msgid "Operation Not Possible"
+msgstr "Darbība nav iespējama"
+
+#: directorymergewindow.cpp:2011
+#, kde-format
+msgid "An error occurred while copying."
+msgstr "Kopējot radās kļūda."
+
+#: directorymergewindow.cpp:2012 directorymergewindow.cpp:2452
+#, kde-format
+msgid "Merge Error"
+msgstr "Sapludināšanas kļūda"
+
+#: directorymergewindow.cpp:2090
+#, kde-format
+msgid "Unknown merge operation. (This must never happen!)"
+msgstr "Nezināma sapludināšanas darbība. (Tā nekad nedrīkst notikt!)"
+
+#: directorymergewindow.cpp:2135
+#, kde-format
+msgid "Unknown merge operation."
+msgstr "Nezināma sapludināšanas darbība."
+
+#: directorymergewindow.cpp:2148
+#, kde-format
+msgid ""
+"The merge is about to begin.\n"
+"\n"
+"Choose \"Do it\" if you have read the instructions and know what you are "
+"doing.\n"
+"Choosing \"Simulate it\" will tell you what would happen.\n"
+"\n"
+"Be aware that this program still has beta status and there is NO WARRANTY "
+"whatsoever! Make backups of your vital data!"
+msgstr ""
+"Tūlīt sāksies sapludināšana.\n"
+"\n"
+"Izvēlieties „Darīt“, ja norādījumi ir izlasīti un zināt, ko darāt.\n"
+"Izvēloties „Simulēt“, uzzināsiet, kas notiktu.\n"
+"\n"
+"Ņemiet vērā, ka šai programmai joprojām ir beta statuss un NAV NEKĀDAS "
+"GARANTIJAS! Dublējiet savus svarīgos datus!"
+
+#: directorymergewindow.cpp:2153
+#, kde-format
+msgctxt "Caption"
+msgid "Starting Merge"
+msgstr "Sapludināšanas sākšana"
+
+#: directorymergewindow.cpp:2154
+#, kde-format
+msgctxt "Button title to confirm merge"
+msgid "Do It"
+msgstr "Darīt"
+
+#: directorymergewindow.cpp:2155
+#, kde-format
+msgctxt "Button title to simulate merge"
+msgid "Simulate It"
+msgstr "Simulēt"
+
+#: directorymergewindow.cpp:2181
+#, kde-format
+msgid ""
+"The highlighted item has a different type in the different folders. Select "
+"what to do."
+msgstr ""
+"Iezīmētajam vienumam dažādās mapēs ir atšķirīgs tips. Izvēlieties, ko darīt."
+
+#: directorymergewindow.cpp:2185
+#, kde-format
+msgid ""
+"The modification dates of the file are equal but the files are not. Select "
+"what to do."
+msgstr ""
+"Datnes modificēšanas datumi ir vienādi, bet datnes nav. Izvēlieties, ko "
+"darīt."
+
+#: directorymergewindow.cpp:2189
+#, kde-format
+msgid ""
+"The highlighted item was changed in one folder and deleted in the other. "
+"Select what to do."
+msgstr ""
+"Iezīmētais vienums vienā mapē ir mainīts, bet otrā izdzēsts. Izvēlieties, ko "
+"darīt."
+
+#: directorymergewindow.cpp:2246
+#, kde-format
+msgid ""
+"This operation is currently not possible because folder merge is currently "
+"running."
+msgstr "Šī darbība pašlaik nav iespējama, jo notiek mapju sapludināšana."
+
+#: directorymergewindow.cpp:2303
+#, kde-format
+msgid ""
+"There was an error in the last step.\n"
+"Do you want to continue with the item that caused the error or do you want "
+"to skip this item?"
+msgstr ""
+"Pēdējā solī radās kļūda.\n"
+"Vai vēlaties turpināt ar vienumu, kas izraisīja kļūdu, vai izlaist šo "
+"vienumu?"
+
+#: directorymergewindow.cpp:2305
+#, kde-format
+msgctxt "Caption for message dialog"
+msgid "Continue merge after an error"
+msgstr "Turpināt sapludināšanu pēc kļūdas"
+
+#: directorymergewindow.cpp:2306
+#, kde-format
+msgctxt "Continue button title"
+msgid "Continue With Last Item"
+msgstr "Turpināt ar pēdējo vienumu"
+
+#: directorymergewindow.cpp:2307
+#, kde-format
+msgctxt "Skip button title"
+msgid "Skip Item"
+msgstr "Izlaist vienumu"
+
+#: directorymergewindow.cpp:2401
+#, kde-format
+msgid "Merge operation complete."
+msgstr "Sapludināšanas darbība pabeigta."
+
+#: directorymergewindow.cpp:2401 directorymergewindow.cpp:2404
+#, kde-format
+msgid "Merge Complete"
+msgstr "Sapludināšana pabeigta"
+
+#: directorymergewindow.cpp:2415
+#, kde-format
+msgid ""
+"Simulated merge complete: Check if you agree with the proposed operations."
+msgstr ""
+"Simulētā sapludināšana pabeigta: pārbaudiet, vai piekrītat ierosinātajām "
+"darbībām."
+
+#: directorymergewindow.cpp:2451
+#, kde-format
+msgid "An error occurred. Press OK to see detailed information."
+msgstr "Radās kļūda. Lai redzētu sīkāku informāciju, nospiediet „Labi“."
+
+#: directorymergewindow.cpp:2484
+#, kde-format
+msgid "Error: While deleting %1: Creating backup failed."
+msgstr "Kļūda, dzēšot %1: neizdevās izveidot dublējumu."
+
+#: directorymergewindow.cpp:2491
+#, kde-format
+msgid "delete folder recursively( %1 )"
+msgstr "dzēst mapi rekursīvi( %1 )"
+
+#: directorymergewindow.cpp:2493
+#, kde-format
+msgid "delete( %1 )"
+msgstr "dzēst( %1 )"
+
+#: directorymergewindow.cpp:2509
+#, kde-format
+msgid "Error: delete folder operation failed while trying to read the folder."
+msgstr "Kļūda: mapes dzēšanas darbība neizdevās, mēģinot nolasīt mapi."
+
+#: directorymergewindow.cpp:2525
+#, kde-format
+msgid "Error: rmdir( %1 ) operation failed."
+msgstr "Kļūda: darbība rmdir( %1 ) neizdevās."
+
+#: directorymergewindow.cpp:2535
+#, kde-format
+msgid "Error: delete operation failed."
+msgstr "Kļūda: dzēšanas darbība neizdevās."
+
+#: directorymergewindow.cpp:2562
+#, kde-format
+msgid "manual merge( %1, %2, %3 -> %4)"
+msgstr "manuāla sapludināšana( %1, %2, %3 -> %4)"
+
+#: directorymergewindow.cpp:2565
+#, kde-format
+msgid ""
+"     Note: After a manual merge the user should continue by pressing F7."
+msgstr "     Piezīme: pēc manuālas sapludināšanas jāturpina, nospiežot F7."
+
+#: directorymergewindow.cpp:2592
+#, kde-format
+msgid "Error: copy( %1 -> %2 ) failed.Deleting existing destination failed."
+msgstr "Kļūda: copy( %1 -> %2 ) neizdevās. Neizdevās izdzēst esošo galamērķi."
+
+#: directorymergewindow.cpp:2601
+#, kde-format
+msgid "copyLink( %1 -> %2 )"
+msgstr "copyLink( %1 -> %2 )"
+
+#: directorymergewindow.cpp:2610
+#, kde-format
+msgid "Error: copyLink failed: Remote links are not yet supported."
+msgstr "Kļūda: copyLink neizdevās: attālās saites vēl netiek atbalstītas."
+
+#: directorymergewindow.cpp:2620
+#, kde-format
+msgid "Error: copyLink failed."
+msgstr "Kļūda: copyLink neizdevās."
+
+#: directorymergewindow.cpp:2643
+#, kde-format
+msgid "copy( %1 -> %2 )"
+msgstr "copy( %1 -> %2 )"
+
+#: directorymergewindow.cpp:2669
+#, kde-format
+msgid "Error during rename( %1 -> %2 ): Cannot delete existing destination."
+msgstr "Kļūda, izpildot rename( %1 -> %2 ): nevar izdzēst esošo galamērķi."
+
+#: directorymergewindow.cpp:2676
+#, kde-format
+msgid "rename( %1 -> %2 )"
+msgstr "rename( %1 -> %2 )"
+
+#: directorymergewindow.cpp:2685
+#, kde-format
+msgid "Error: Rename failed."
+msgstr "Kļūda: pārdēvēšana neizdevās."
+
+#: directorymergewindow.cpp:2703
+#, kde-format
+msgid "Error during makeDir of %1. Cannot delete existing file."
+msgstr "Kļūda, izpildot makeDir %1. Nevar izdzēst esošo datni."
+
+#: directorymergewindow.cpp:2720
+#, kde-format
+msgid "makeDir( %1 )"
+msgstr "makeDir( %1 )"
+
+#: directorymergewindow.cpp:2730
+#, kde-format
+msgid "Error while creating folder."
+msgstr "Kļūda, veidojot mapi."
+
+#: directorymergewindow.cpp:2766 directorymergewindow.cpp:2848
+#: directorymergewindow.cpp:2879
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Dest: "
+msgstr "Mērķis: "
+
+#: directorymergewindow.cpp:2774 directorymergewindow.cpp:2802
+#, kde-format
+msgctxt "Header label"
+msgid "Folder"
+msgstr "Mape"
+
+#: directorymergewindow.cpp:2774
+#, kde-format
+msgctxt "Header label"
+msgid "Type"
+msgstr "Tips"
+
+#: directorymergewindow.cpp:2774
+#, kde-format
+msgctxt "Header label"
+msgid "Size"
+msgstr "Izmērs"
+
+#: directorymergewindow.cpp:2775
+#, kde-format
+msgctxt "Header label"
+msgid "Attr"
+msgstr "Atrib."
+
+#: directorymergewindow.cpp:2775
+#, kde-format
+msgctxt "Header label"
+msgid "Last Modification"
+msgstr "Pēdējās izmaiņas"
+
+#: directorymergewindow.cpp:2775
+#, kde-format
+msgctxt "Header label"
+msgid "Link-Destination"
+msgstr "Saites mērķis"
+
+#: directorymergewindow.cpp:2802
+#, kde-format
+msgctxt "Header label"
+msgid "File"
+msgstr "Datne"
+
+#: directorymergewindow.cpp:2802
+#, kde-format
+msgctxt "Header label ending"
+msgid "-Link"
+msgstr "-saite"
+
+#: directorymergewindow.cpp:2808
+#, kde-format
+msgctxt "Header label"
+msgid "not available"
+msgstr "nav pieejams"
+
+#: directorymergewindow.cpp:2822
+#, kde-format
+msgid "A (Dest): "
+msgstr "A (mērķis): "
+
+#: directorymergewindow.cpp:2826
+#, kde-format
+msgid "A:    "
+msgstr "A:    "
+
+#: directorymergewindow.cpp:2826
+#, kde-format
+msgid "A (Base): "
+msgstr "A (bāze): "
+
+#: directorymergewindow.cpp:2832
+#, kde-format
+msgid "B (Dest): "
+msgstr "B (mērķis): "
+
+#: directorymergewindow.cpp:2836
+#, kde-format
+msgid "B:    "
+msgstr "B:    "
+
+#: directorymergewindow.cpp:2841
+#, kde-format
+msgid "C (Dest): "
+msgstr "C (mērķis): "
+
+#: directorymergewindow.cpp:2845
+#, kde-format
+msgid "C:    "
+msgstr "C:    "
+
+#. i18n("Saving Directory Merge State ..."));
+#: directorymergewindow.cpp:2889
+#, kde-format
+msgid "Save Folder Merge State As..."
+msgstr "Saglabāt mapju sapludināšanas stāvokli kā…"
+
+#: directorymergewindow.cpp:2994
+#, kde-format
+msgid "Start/Continue Folder Merge"
+msgstr "Sākt/turpināt mapju sapludināšanu"
+
+#: directorymergewindow.cpp:2995
+#, kde-format
+msgid "Run Operation for Current Item"
+msgstr "Izpildīt darbību pašreizējam vienumam"
+
+#: directorymergewindow.cpp:2996
+#, kde-format
+msgid "Compare Selected File"
+msgstr "Salīdzināt izvēlēto datni"
+
+#: directorymergewindow.cpp:2997
+#, kde-format
+msgid "Merge Current File"
+msgstr "Sapludināt pašreizējo datni"
+
+#: directorymergewindow.cpp:2997
+#, kde-format
+msgid ""
+"Merge\n"
+"File"
+msgstr ""
+"Sapludināt\n"
+"datni"
+
+#: directorymergewindow.cpp:2998
+#, kde-format
+msgid "Fold All Subfolders"
+msgstr "Sakļaut visas apakšmapes"
+
+#: directorymergewindow.cpp:2999
+#, kde-format
+msgid "Unfold All Subfolders"
+msgstr "Izvērst visas apakšmapes"
+
+#: directorymergewindow.cpp:3000
+#, kde-format
+msgid "Rescan"
+msgstr "Pārskenēt"
+
+#. i18n("Save Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotSaveMergeState, ac, "dir_save_merge_state");
+#. i18n("Load Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotLoadMergeState, ac, "dir_load_merge_state");
+#: directorymergewindow.cpp:3003
+#, kde-format
+msgid "Choose A for All Items"
+msgstr "Izvēlēties A visiem vienumiem"
+
+#: directorymergewindow.cpp:3004
+#, kde-format
+msgid "Choose B for All Items"
+msgstr "Izvēlēties B visiem vienumiem"
+
+#: directorymergewindow.cpp:3005
+#, kde-format
+msgid "Choose C for All Items"
+msgstr "Izvēlēties C visiem vienumiem"
+
+#: directorymergewindow.cpp:3006
+#, kde-format
+msgid "Auto-Choose Operation for All Items"
+msgstr "Automātiski izvēlēties darbību visiem vienumiem"
+
+#: directorymergewindow.cpp:3007
+#, kde-format
+msgid "No Operation for All Items"
+msgstr "Nekādas darbības visiem vienumiem"
+
+#. i18n("Synchronize Directories"), 0, this, &DirectoryMergeWindow::slotSynchronizeDirectories, ac, "dir_synchronize_directories");
+#. d->m_pDirChooseNewerFiles = GuiUtils::createAction< KToggleAction >(i18n("Copy Newer Files Instead of Merging"), 0, this, &DirectoryMergeWindow::slotChooseNewerFiles, ac, "dir_choose_newer_files");
+#: directorymergewindow.cpp:3012
+#, kde-format
+msgid "Show Identical Files"
+msgstr "Rādīt identiskās datnes"
+
+#: directorymergewindow.cpp:3012
+#, kde-format
+msgid ""
+"Identical\n"
+"Files"
+msgstr ""
+"Identiskās\n"
+"datnes"
+
+#: directorymergewindow.cpp:3013
+#, kde-format
+msgid "Show Different Files"
+msgstr "Rādīt atšķirīgās datnes"
+
+#: directorymergewindow.cpp:3014
+#, kde-format
+msgid "Show Files only in A"
+msgstr "Rādīt datnes, kas ir tikai A"
+
+#: directorymergewindow.cpp:3014
+#, kde-format
+msgid ""
+"Files\n"
+"only in A"
+msgstr ""
+"Datnes\n"
+"tikai A"
+
+#: directorymergewindow.cpp:3015
+#, kde-format
+msgid "Show Files only in B"
+msgstr "Rādīt datnes, kas ir tikai B"
+
+#: directorymergewindow.cpp:3015
+#, kde-format
+msgid ""
+"Files\n"
+"only in B"
+msgstr ""
+"Datnes\n"
+"tikai B"
+
+#: directorymergewindow.cpp:3016
+#, kde-format
+msgid "Show Files only in C"
+msgstr "Rādīt datnes, kas ir tikai C"
+
+#: directorymergewindow.cpp:3016
+#, kde-format
+msgid ""
+"Files\n"
+"only in C"
+msgstr ""
+"Datnes\n"
+"tikai C"
+
+#: directorymergewindow.cpp:3020
+#, kde-format
+msgid "Compare Explicitly Selected Files"
+msgstr "Salīdzināt tieši izvēlētās datnes"
+
+#: directorymergewindow.cpp:3021
+#, kde-format
+msgid "Merge Explicitly Selected Files"
+msgstr "Sapludināt tieši izvēlētās datnes"
+
+#: directorymergewindow.cpp:3023 directorymergewindow.cpp:3030
+#, kde-format
+msgid "Do Nothing"
+msgstr "Neko nedarīt"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mergeCheckBox)
+#: directorymergewindow.cpp:3027 opendialog.ui:68
+#, kde-format
+msgid "Merge"
+msgstr "Sapludināt"
+
+#: directorymergewindow.cpp:3028
+#, kde-format
+msgid "Delete (if exists)"
+msgstr "Dzēst (ja pastāv)"
+
+#: directorymergewindow.cpp:3031
+#, kde-format
+msgid "Copy A to B"
+msgstr "Kopēt A uz B"
+
+#: directorymergewindow.cpp:3032
+#, kde-format
+msgid "Copy B to A"
+msgstr "Kopēt B uz A"
+
+#: directorymergewindow.cpp:3033
+#, kde-format
+msgid "Delete A"
+msgstr "Dzēst A"
+
+#: directorymergewindow.cpp:3034
+#, kde-format
+msgid "Delete B"
+msgstr "Dzēst B"
+
+#: directorymergewindow.cpp:3035
+#, kde-format
+msgid "Delete A && B"
+msgstr "Dzēst A un B"
+
+#: directorymergewindow.cpp:3036
+#, kde-format
+msgid "Merge to A"
+msgstr "Sapludināt uz A"
+
+#: directorymergewindow.cpp:3037
+#, kde-format
+msgid "Merge to B"
+msgstr "Sapludināt uz B"
+
+#: directorymergewindow.cpp:3038
+#, kde-format
+msgid "Merge to A && B"
+msgstr "Sapludināt uz A un B"
+
+#: fileaccess.cpp:527
+#, kde-format
+msgctxt "@info:shell"
+msgid "Unable to determine full url. No parent specified."
+msgstr "Nevar noteikt pilnu URL. Nav norādīts vecākelements."
+
+#: fileaccess.cpp:539
+#, kde-format
+msgctxt "@info:shell"
+msgid "Parent and child could not be distinguished."
+msgstr "Vecākelementu un bērnelementu nevarēja atšķirt."
+
+#: fileaccess.cpp:543
+#, kde-format
+msgctxt "@info:shell"
+msgid "Computed url is: "
+msgstr "Aprēķinātais URL ir: "
+
+#: fileaccess.cpp:801
+#, kde-format
+msgctxt "@info %1 is a path"
+msgid "Failed to read file: %1"
+msgstr "Neizdevās nolasīt datni: %1"
+
+#: fileaccess.cpp:809 fileaccess.cpp:837
+#, kde-format
+msgctxt "@info %1 is a path"
+msgid "User cancelled read operation on %1"
+msgstr "Lasīšanas darbība ar %1 tika atcelta"
+
+#: fileaccess.cpp:873
+#, kde-format
+msgctxt "@info:status"
+msgid "User cancelled write operation."
+msgstr "Rakstīšanas darbība tika atcelta."
+
+#: fileaccess.cpp:954
+#, kde-format
+msgctxt "@info:status %1 is the destination path"
+msgid "Creating temp copy of %1 failed."
+msgstr "Neizdevās izveidot %1 pagaidu kopiju."
+
+#: fileaccess.cpp:963 fileaccess.cpp:969
+#, kde-format
+msgctxt "@info:status %1 is the path, %2 is the error message"
+msgid "Opening %1 failed. %2"
+msgstr "Neizdevās atvērt %1. %2"
+
+#: fileaccess.cpp:989 fileaccess.cpp:997
+#, kde-format
+msgctxt "@info:status %1 is the path, %2 is the error message"
+msgid "Error reading from %1. %2"
+msgstr "Kļūda, lasot no %1. %2"
+
+#: fileaccess.cpp:1128
+#, kde-format
+msgctxt "@info %1 is the path that failed"
+msgid ""
+"While trying to make a backup, deleting an older backup failed.\n"
+"Filename: %1"
+msgstr ""
+"Mēģinot izveidot dublējumu, neizdevās izdzēst vecāko dublējumu.\n"
+"Datnes nosaukums: %1"
+
+#: fileaccess.cpp:1135
+#, kde-format
+msgctxt "@info %1 is the current path, %2 is the failed path"
+msgid ""
+"While trying to make a backup, renaming failed.\n"
+"Filenames: %1 -> %2"
+msgstr ""
+"Mēģinot izveidot dublējumu, neizdevās pārdēvēt.\n"
+"Datņu nosaukumi: %1 -> %2"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: FontChooser.ui:23
+#, kde-format
+msgid "TextLabel"
+msgstr "Teksta etiķete"
+
+#. i18n: ectx: property (plainText), widget (QPlainTextEdit, exampleTextEdit)
+#: FontChooser.ui:36
+#, kde-format
+msgid ""
+"The quick brown fox jumps over the river\n"
+"but the little red hen escapes with a shiver\n"
+":-)\n"
+msgstr ""
+"Ātrā brūnā lapsa pārlec pār upi,\n"
+"bet mazā sarkanā vistiņa drebot aizmūk\n"
+":-)\n"
+
+#. i18n: ectx: property (text), widget (QPushButton, selectFont)
+#: FontChooser.ui:49
+#, kde-format
+msgctxt "Button Title"
+msgid "Change Font"
+msgstr "Mainīt fontu"
+
+#: kdiff3.cpp:172
+#, kde-format
+msgid "Current Configuration:"
+msgstr "Pašreizējā konfigurācija:"
+
+#: kdiff3.cpp:177
+#, kde-format
+msgid "Config Option Error:"
+msgstr "Konfigurācijas opcijas kļūda:"
+
+#: kdiff3.cpp:232
+#, kde-format
+msgid "Option --auto used, but no output file specified."
+msgstr "Izmantota opcija --auto, bet nav norādīta izvades datne."
+
+#: kdiff3.cpp:368
+#, kde-format
+msgid "Directory merge"
+msgstr "Mapju sapludināšana"
+
+#: kdiff3.cpp:373
+#, kde-format
+msgid "Merge info"
+msgstr "Sapludināšanas informācija"
+
+#: kdiff3.cpp:613
+#, kde-format
+msgctxt "Error message"
+msgid "Can't compare file with folder."
+msgstr "Datni nevar salīdzināt ar mapi."
+
+#: kdiff3.cpp:614
+#, kde-format
+msgctxt "Title error message box"
+msgid "Bad comparison attempt"
+msgstr "Nederīgs salīdzināšanas mēģinājums"
+
+#: kdiff3.cpp:623
+#, kde-format
+msgid "Option --auto ignored for folder comparison."
+msgstr "Mapju salīdzināšanai opcija --auto tiek ignorēta."
+
+#: kdiff3.cpp:676
+#, kde-format
+msgid "Saving failed."
+msgstr "Saglabāšana neizdevās."
+
+#: kdiff3.cpp:710 pdiff.cpp:795
+#, kde-format
+msgid "Opening of these files failed:"
+msgstr "Šo datņu atvēršana neizdevās:"
+
+#: kdiff3.cpp:719 pdiff.cpp:804
+#, kde-format
+msgid "File open error"
+msgstr "Datņu atvēršanas kļūda"
+
+#: kdiff3.cpp:759
+#, kde-format
+msgid "Enables/disables the statusbar"
+msgstr "Ieslēdz/izslēdz statusa joslu"
+
+#: kdiff3.cpp:762
+#, kde-format
+msgid "Configure KDiff3..."
+msgstr "Konfigurēt KDiff3…"
+
+#: kdiff3.cpp:768
+#, kde-format
+msgid "Search for a string"
+msgstr "Meklēt virkni"
+
+#: kdiff3.cpp:770
+#, kde-format
+msgid "Search again for the string"
+msgstr "Vēlreiz meklēt virkni"
+
+#: kdiff3.cpp:789
+#, kde-format
+msgid "Go to Current Delta"
+msgstr "Iet uz pašreizējo atšķirību"
+
+#: kdiff3.cpp:789
+#, kde-format
+msgid ""
+"Current\n"
+"Delta"
+msgstr ""
+"Pašreizējā\n"
+"atšķirība"
+
+#: kdiff3.cpp:791
+#, kde-format
+msgid "Go to First Delta"
+msgstr "Iet uz pirmo atšķirību"
+
+#: kdiff3.cpp:791
+#, kde-format
+msgid ""
+"First\n"
+"Delta"
+msgstr ""
+"Pirmā\n"
+"atšķirība"
+
+#: kdiff3.cpp:793
+#, kde-format
+msgid "Go to Last Delta"
+msgstr "Iet uz pēdējo atšķirību"
+
+#: kdiff3.cpp:793
+#, kde-format
+msgid ""
+"Last\n"
+"Delta"
+msgstr ""
+"Pēdējā\n"
+"atšķirība"
+
+#: kdiff3.cpp:795
+#, kde-format
+msgctxt "Tooltip explanation text"
+msgid "(Skips white space differences when \"Show White Space\" is disabled.)"
+msgstr "(Izlaiž atstarpju atšķirības, ja „Rādīt atstarpes“ ir izslēgts.)"
+
+#: kdiff3.cpp:796
+#, kde-format
+msgctxt "Tooltip explanation text"
+msgid ""
+"(Does not skip white space differences even when \"Show White Space\" is "
+"disabled.)"
+msgstr "(Neizlaiž atstarpju atšķirības, arī ja „Rādīt atstarpes“ ir izslēgts.)"
+
+#: kdiff3.cpp:797
+#, kde-format
+msgid "Go to Previous Delta"
+msgstr "Iet uz iepriekšējo atšķirību"
+
+#: kdiff3.cpp:797
+#, kde-format
+msgid ""
+"Prev\n"
+"Delta"
+msgstr ""
+"Iepr.\n"
+"atšķirība"
+
+#: kdiff3.cpp:799
+#, kde-format
+msgid "Go to Next Delta"
+msgstr "Iet uz nākamo atšķirību"
+
+#: kdiff3.cpp:799
+#, kde-format
+msgid ""
+"Next\n"
+"Delta"
+msgstr ""
+"Nākamā\n"
+"atšķirība"
+
+#: kdiff3.cpp:801
+#, kde-format
+msgid "Go to Previous Conflict"
+msgstr "Iet uz iepriekšējo konfliktu"
+
+#: kdiff3.cpp:801
+#, kde-format
+msgid ""
+"Prev\n"
+"Conflict"
+msgstr ""
+"Iepr.\n"
+"konflikts"
+
+#: kdiff3.cpp:803
+#, kde-format
+msgid "Go to Next Conflict"
+msgstr "Iet uz nākamo konfliktu"
+
+#: kdiff3.cpp:803
+#, kde-format
+msgid ""
+"Next\n"
+"Conflict"
+msgstr ""
+"Nākamais\n"
+"konflikts"
+
+#: kdiff3.cpp:805
+#, kde-format
+msgid "Go to Previous Unsolved Conflict"
+msgstr "Iet uz iepriekšējo neatrisināto konfliktu"
+
+#: kdiff3.cpp:805
+#, kde-format
+msgid ""
+"Prev\n"
+"Unsolved"
+msgstr ""
+"Iepr.\n"
+"neatrisin."
+
+#: kdiff3.cpp:807
+#, kde-format
+msgid "Go to Next Unsolved Conflict"
+msgstr "Iet uz nākamo neatrisināto konfliktu"
+
+#: kdiff3.cpp:807
+#, kde-format
+msgid ""
+"Next\n"
+"Unsolved"
+msgstr ""
+"Nākamais\n"
+"neatrisin."
+
+#: kdiff3.cpp:809
+#, kde-format
+msgctxt "Title for menu item"
+msgid "Go to Line"
+msgstr "Iet uz rindu"
+
+#: kdiff3.cpp:809
+#, kde-format
+msgctxt "Text used for toolbar button."
+msgid ""
+"Go\n"
+"Line"
+msgstr ""
+"Iet uz\n"
+"rindu"
+
+#: kdiff3.cpp:810
+#, kde-format
+msgctxt "Tooltip Text"
+msgid "Goto specified line."
+msgstr "Iet uz norādīto rindu."
+
+#: kdiff3.cpp:811
+#, kde-format
+msgctxt "Title for menu item"
+msgid "Select Line(s) From A"
+msgstr "Izvēlēties rindu(-as) no A"
+
+#: kdiff3.cpp:811
+#, kde-format
+msgctxt "Text used for select A toolbar button."
+msgid ""
+"Choose\n"
+"A"
+msgstr ""
+"Izvēlēties\n"
+"A"
+
+#: kdiff3.cpp:812
+#, kde-format
+msgctxt "Title for menu item"
+msgid "Select Line(s) From B"
+msgstr "Izvēlēties rindu(-as) no B"
+
+#: kdiff3.cpp:812
+#, kde-format
+msgctxt "Text used for select B when toolbar button."
+msgid ""
+"Choose\n"
+"B"
+msgstr ""
+"Izvēlēties\n"
+"B"
+
+#: kdiff3.cpp:813
+#, kde-format
+msgctxt "Title for menu item"
+msgid "Select Line(s) From C"
+msgstr "Izvēlēties rindu(-as) no C"
+
+#: kdiff3.cpp:813
+#, kde-format
+msgctxt "Text used for select C toolbar button."
+msgid ""
+"Choose\n"
+"C"
+msgstr ""
+"Izvēlēties\n"
+"C"
+
+#: kdiff3.cpp:814
+#, kde-format
+msgctxt "Title for menu item"
+msgid "Automatically Go to Next Unsolved Conflict After Source Selection"
+msgstr "Pēc avota izvēles automātiski iet uz nākamo neatrisināto konfliktu"
+
+#: kdiff3.cpp:814
+#, kde-format
+msgctxt "Auto goto next unsolved toolbar text."
+msgid ""
+"Auto\n"
+"Next"
+msgstr ""
+"Automātiski\n"
+"uz nākamo"
+
+#: kdiff3.cpp:816
+#, kde-format
+msgid "Show Space && Tabulator Characters"
+msgstr "Rādīt atstarpes un tabulācijas rakstzīmes"
+
+#: kdiff3.cpp:816
+#, kde-format
+msgctxt "Show whitespace toolbar text."
+msgid ""
+"White\n"
+"Characters"
+msgstr ""
+"Atstarpju\n"
+"rakstzīmes"
+
+#: kdiff3.cpp:817
+#, kde-format
+msgid "Show White Space"
+msgstr "Rādīt atstarpes"
+
+#: kdiff3.cpp:817
+#, kde-format
+msgctxt "Show whitespace changes toolbar text."
+msgid ""
+"White\n"
+"Deltas"
+msgstr ""
+"Atstarpju\n"
+"atšķirības"
+
+#: kdiff3.cpp:819
+#, kde-format
+msgid "Show Line Numbers"
+msgstr "Rādīt rindu numurus"
+
+#: kdiff3.cpp:819
+#, kde-format
+msgctxt "Show line numbers toolbar text"
+msgid ""
+"Line\n"
+"Numbers"
+msgstr ""
+"Rindu\n"
+"numuri"
+
+#: kdiff3.cpp:821
+#, kde-format
+msgid "Automatically Solve Simple Conflicts"
+msgstr "Automātiski atrisināt vienkāršus konfliktus"
+
+#: kdiff3.cpp:822
+#, kde-format
+msgid "Set Deltas to Conflicts"
+msgstr "Pārvērst atšķirības par konfliktiem"
+
+#: kdiff3.cpp:823
+#, kde-format
+msgid "Run Regular Expression Auto Merge"
+msgstr "Palaist automātisko sapludināšanu ar regulārajām izteiksmēm"
+
+#: kdiff3.cpp:824
+#, kde-format
+msgid "Automatically Solve History Conflicts"
+msgstr "Automātiski atrisināt vēstures konfliktus"
+
+#: kdiff3.cpp:825
+#, kde-format
+msgid "Split Diff At Selection"
+msgstr "Sadalīt atšķirību pie atlases"
+
+#: kdiff3.cpp:826
+#, kde-format
+msgid "Join Selected Diffs"
+msgstr "Apvienot izvēlētās atšķirības"
+
+#: kdiff3.cpp:828
+#, kde-format
+msgid "Show Window A"
+msgstr "Rādīt logu A"
+
+#: kdiff3.cpp:829
+#, kde-format
+msgid "Show Window B"
+msgstr "Rādīt logu B"
+
+#: kdiff3.cpp:830
+#, kde-format
+msgid "Show Window C"
+msgstr "Rādīt logu C"
+
+#: kdiff3.cpp:832
+#, kde-format
+msgid "Normal Overview"
+msgstr "Parastais pārskats"
+
+#: kdiff3.cpp:833
+#, kde-format
+msgid "A vs. B Overview"
+msgstr "Pārskats A pret B"
+
+#: kdiff3.cpp:834
+#, kde-format
+msgid "A vs. C Overview"
+msgstr "Pārskats A pret C"
+
+#: kdiff3.cpp:835
+#, kde-format
+msgid "B vs. C Overview"
+msgstr "Pārskats B pret C"
+
+#: kdiff3.cpp:836
+#, kde-format
+msgid "Word Wrap Diff Windows"
+msgstr "Aplauzt rindas atšķirību logos"
+
+#: kdiff3.cpp:837
+#, kde-format
+msgid "Add Manual Diff Alignment"
+msgstr "Pievienot manuālu atšķirību izlīdzināšanu"
+
+#: kdiff3.cpp:838
+#, kde-format
+msgid "Clear All Manual Diff Alignments"
+msgstr "Notīrīt visas manuālās atšķirību izlīdzināšanas"
+
+#: kdiff3.cpp:840
+#, kde-format
+msgid "Focus Next Window"
+msgstr "Fokusēt nākamo logu"
+
+#: kdiff3.cpp:841
+#, kde-format
+msgid "Focus Prev Window"
+msgstr "Fokusēt iepriekšējo logu"
+
+#: kdiff3.cpp:842
+#, kde-format
+msgid "Toggle Split Orientation"
+msgstr "Pārslēgt sadalījuma orientāciju"
+
+#: kdiff3.cpp:844
+#, kde-format
+msgid "Folder && Text Split Screen View"
+msgstr "Mapju un teksta dalītā ekrāna skats"
+
+#: kdiff3.cpp:846
+#, kde-format
+msgid "Toggle Between Folder && Text View"
+msgstr "Pārslēgt starp mapju un teksta skatu"
+
+#: kdiff3.cpp:866 kdiff3.cpp:968 kdiff3.cpp:993 kdiff3.cpp:1250 pdiff.cpp:814
+#: pdiff.cpp:883 pdiff.cpp:919 pdiff.cpp:928 pdiff.cpp:986 pdiff.cpp:994
+#, kde-format
+msgid "Ready."
+msgstr "Gatavs."
+
+#: kdiff3.cpp:912 pdiff.cpp:1541
+#, kde-format
+msgid "The merge result has not been saved."
+msgstr "Sapludināšanas rezultāts nav saglabāts."
+
+#: kdiff3.cpp:914
+#, kde-format
+msgid "Save && Quit"
+msgstr "Saglabāt un iziet"
+
+#: kdiff3.cpp:915
+#, kde-format
+msgid "Quit Without Saving"
+msgstr "Iziet bez saglabāšanas"
+
+#: kdiff3.cpp:923 pdiff.cpp:1552
+#, kde-format
+msgid "Saving the merge result failed."
+msgstr "Sapludināšanas rezultātu neizdevās saglabāt."
+
+#: kdiff3.cpp:934 pdiff.cpp:729
+#, kde-format
+msgid ""
+"You are currently doing a folder merge. Are you sure, you want to abort?"
+msgstr "Pašlaik notiek mapju sapludināšana. Vai tiešām vēlaties pārtraukt?"
+
+#: kdiff3.cpp:957
+#, kde-format
+msgid "Saving file..."
+msgstr "Saglabā datni…"
+
+#: kdiff3.cpp:974
+#, kde-format
+msgid "Saving file with a new filename..."
+msgstr "Saglabā datni ar jaunu nosaukumu…"
+
+#: kdiff3.cpp:976
+#, kde-format
+msgid "Save As..."
+msgstr "Saglabāt kā…"
+
+#: kdiff3.cpp:999
+#, kde-format
+msgid "Printing not implemented."
+msgstr "Drukāšana nav ieviesta."
+
+#: kdiff3.cpp:1040
+#, kde-format
+msgid "Printing..."
+msgstr "Drukā…"
+
+#: kdiff3.cpp:1138
+#, kde-format
+msgctxt "Status message"
+msgid "Printing page %1 of %2"
+msgstr "Drukā %1. lappusi no %2"
+
+#: kdiff3.cpp:1185
+#, kde-format
+msgid " (Selection)"
+msgstr " (atlase)"
+
+#: kdiff3.cpp:1214
+#, kde-format
+msgid "Printing completed."
+msgstr "Drukāšana pabeigta."
+
+#: kdiff3.cpp:1218
+#, kde-format
+msgid "Printing aborted."
+msgstr "Drukāšana pārtraukta."
+
+#: kdiff3.cpp:1225
+#, kde-format
+msgid "Exiting..."
+msgstr "Iziet…"
+
+#: kdiff3.cpp:1235
+#, kde-format
+msgid "Toggle the statusbar..."
+msgstr "Pārslēdz statusa joslu…"
+
+#. i18n: ectx: Menu (file)
+#: kdiff3_shell.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Datne"
+
+#. i18n: ectx: Menu (directory)
+#: kdiff3_shell.rc:7
+#, kde-format
+msgid "F&older"
+msgstr "&Mape"
+
+#. i18n: ectx: Menu (dir_current_merge_menu)
+#: kdiff3_shell.rc:30
+#, kde-format
+msgid "Current Item Merge Operation"
+msgstr "Pašreizējā vienuma sapludināšanas darbība"
+
+#. i18n: ectx: Menu (dir_current_sync_menu)
+#: kdiff3_shell.rc:38
+#, kde-format
+msgid "Current Item Sync Operation"
+msgstr "Pašreizējā vienuma sinhronizēšanas darbība"
+
+#. i18n: ectx: Menu (movement)
+#: kdiff3_shell.rc:50
+#, kde-format
+msgid "M&ovement"
+msgstr "&Pārvietošanās"
+
+#. i18n: ectx: Menu (diff)
+#: kdiff3_shell.rc:61
+#, kde-format
+msgid "D&iffview"
+msgstr "&Atšķirību skats"
+
+#. i18n: ectx: Menu (merge)
+#: kdiff3_shell.rc:73
+#, kde-format
+msgid "M&erge"
+msgstr "&Sapludināšana"
+
+#. i18n: ectx: Menu (window)
+#: kdiff3_shell.rc:95
+#, kde-format
+msgid "&Window"
+msgstr "&Logs"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kdiff3_shell.rc:106
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Galvenā rīkjosla"
+
+#: main.cpp:67 main.cpp:71
+#, kde-format
+msgid "Ignored. (User defined.)"
+msgstr "Ignorēts. (Lietotāja definēts.)"
+
+#: main.cpp:88
+#, kde-format
+msgid "KDiff3"
+msgstr "KDiff3"
+
+#: main.cpp:91
+#, kde-format
+msgctxt "Program version info."
+msgid " (64 bit)"
+msgstr " (64 bitu)"
+
+#: main.cpp:93
+#, kde-format
+msgid "Tool for Comparison and Merge of Files and Folders"
+msgstr "Datņu un mapju salīdzināšanas un sapludināšanas rīks"
+
+#: main.cpp:94
+#, kde-format
+msgid "©2002-2014 Joachim Eibl, ©2017 Michael Reeves KF5/Qt5 port"
+msgstr "©2002–2014 Joachim Eibl, ©2017 Michael Reeves (KF5/Qt5 pārnese)"
+
+#: main.cpp:115
+#, kde-format
+msgid "Merge the input."
+msgstr "Sapludināt ievadi."
+
+#: main.cpp:116
+#, kde-format
+msgid "Explicit base file. For compatibility with certain tools."
+msgstr "Tieši norādīta bāzes datne. Saderībai ar dažiem rīkiem."
+
+#: main.cpp:117
+#, kde-format
+msgid "Output file. Implies -m. E.g.: -o newfile.txt"
+msgstr "Izvades datne. Ietver -m. Piem.: -o newfile.txt"
+
+#: main.cpp:118
+#, kde-format
+msgid "Output file, again. (For compatibility with certain tools.)"
+msgstr "Izvades datne vēlreiz. (Saderībai ar dažiem rīkiem.)"
+
+#: main.cpp:120
+#, kde-format
+msgid "No GUI if all conflicts are auto-solvable. (Needs -o file)"
+msgstr ""
+"Bez grafiskās saskarnes, ja visus konfliktus var atrisināt automātiski. "
+"(Nepieciešams -o datne)"
+
+#: main.cpp:121
+#, kde-format
+msgid "Ignore --auto and always show GUI."
+msgstr "Ignorēt --auto un vienmēr rādīt grafisko saskarni."
+
+#: main.cpp:123 main.cpp:124
+#, kde-format
+msgid "Ignored."
+msgstr "Ignorēts."
+
+#: main.cpp:126
+#, kde-format
+msgid "Visible name replacement for input file 1 (base)."
+msgstr "Redzamais nosaukums 1. ievades datnei (bāzei)."
+
+#: main.cpp:127
+#, kde-format
+msgid "Visible name replacement for input file 2."
+msgstr "Redzamais nosaukums 2. ievades datnei."
+
+#: main.cpp:128
+#, kde-format
+msgid "Visible name replacement for input file 3."
+msgstr "Redzamais nosaukums 3. ievades datnei."
+
+#: main.cpp:129
+#, kde-format
+msgid "Alternative visible name replacement. Supply this once for every input."
+msgstr ""
+"Alternatīvs redzamā nosaukuma aizstājējs. Norādiet to vienreiz katrai "
+"ievadei."
+
+#: main.cpp:130
+#, kde-format
+msgid ""
+"Override a config setting. Use once for every setting. E.g.: --cs "
+"\"AutoAdvance=1\""
+msgstr ""
+"Pārrakstīt konfigurācijas iestatījumu. Izmantojiet vienreiz katram "
+"iestatījumam. Piem.: --cs \"AutoAdvance=1\""
+
+#: main.cpp:131
+#, kde-format
+msgid "Show list of config settings and current values."
+msgstr "Parādīt konfigurācijas iestatījumu sarakstu un pašreizējās vērtības."
+
+#: main.cpp:132
+#, kde-format
+msgid "Use a different config file."
+msgstr "Izmantot citu konfigurācijas datni."
+
+#: main.cpp:135
+#, kde-format
+msgid "file1 to open (base, if not specified via --base)"
+msgstr "atveramā datne1 (bāze, ja nav norādīta ar --base)"
+
+#: main.cpp:136
+#, kde-format
+msgid "file2 to open"
+msgstr "atveramā datne2"
+
+#: main.cpp:137
+#, kde-format
+msgid "file3 to open"
+msgstr "atveramā datne3"
+
+#: main.cpp:161
+#, kde-format
+msgid "See kdiff3 --help for supported options."
+msgstr "Atbalstītās opcijas skatiet ar kdiff3 --help."
+
+#: MergeFileInfos.cpp:398
+#, kde-format
+msgid "Unable to compare non-normal file with normal file."
+msgstr "Nevar salīdzināt neparastu datni ar parastu datni."
+
+#: MergeFileInfos.cpp:421
+#, kde-format
+msgid "Mix of links and normal files."
+msgstr "Saišu un parastu datņu sajaukums."
+
+#: MergeFileInfos.cpp:429
+#, kde-format
+msgid "Link: "
+msgstr "Saite: "
+
+#: MergeFileInfos.cpp:439
+#, kde-format
+msgid "Size. "
+msgstr "Izmērs. "
+
+#: MergeFileInfos.cpp:455 MergeFileInfos.cpp:465
+#, kde-format
+msgid "Date & Size: "
+msgstr "Datums un izmērs: "
+
+#: MergeFileInfos.cpp:486
+#, kde-format
+msgctxt "Status message"
+msgid "Comparing file..."
+msgstr "Salīdzina datni…"
+
+#: mergeresultwindow.cpp:135
+#, kde-format
+msgid "Choose A Everywhere"
+msgstr "Visur izvēlēties A"
+
+#: mergeresultwindow.cpp:136
+#, kde-format
+msgid "Choose B Everywhere"
+msgstr "Visur izvēlēties B"
+
+#: mergeresultwindow.cpp:137
+#, kde-format
+msgid "Choose C Everywhere"
+msgstr "Visur izvēlēties C"
+
+#: mergeresultwindow.cpp:138
+#, kde-format
+msgid "Choose A for All Unsolved Conflicts"
+msgstr "Izvēlēties A visiem neatrisinātajiem konfliktiem"
+
+#: mergeresultwindow.cpp:139
+#, kde-format
+msgid "Choose B for All Unsolved Conflicts"
+msgstr "Izvēlēties B visiem neatrisinātajiem konfliktiem"
+
+#: mergeresultwindow.cpp:140
+#, kde-format
+msgid "Choose C for All Unsolved Conflicts"
+msgstr "Izvēlēties C visiem neatrisinātajiem konfliktiem"
+
+#: mergeresultwindow.cpp:141
+#, kde-format
+msgid "Choose A for All Unsolved Whitespace Conflicts"
+msgstr "Izvēlēties A visiem neatrisinātajiem atstarpju konfliktiem"
+
+#: mergeresultwindow.cpp:142
+#, kde-format
+msgid "Choose B for All Unsolved Whitespace Conflicts"
+msgstr "Izvēlēties B visiem neatrisinātajiem atstarpju konfliktiem"
+
+#: mergeresultwindow.cpp:143
+#, kde-format
+msgid "Choose C for All Unsolved Whitespace Conflicts"
+msgstr "Izvēlēties C visiem neatrisinātajiem atstarpju konfliktiem"
+
+#: mergeresultwindow.cpp:239
+#, kde-format
+msgid "Number of remaining unsolved conflicts: %1 (of which %2 are whitespace)"
+msgstr "Atlikušo neatrisināto konfliktu skaits: %1 (no tiem atstarpju: %2)"
+
+#: mergeresultwindow.cpp:303
+#, kde-format
+msgid ""
+"The output has been modified.\n"
+"If you continue your changes will be lost."
+msgstr ""
+"Izvade ir mainīta.\n"
+"Ja turpināsiet, Jūsu izmaiņas tiks zaudētas."
+
+#: mergeresultwindow.cpp:744 pdiff.cpp:605
+#, kde-format
+msgid "All input files are binary equal."
+msgstr "Visas ievades datnes ir bināri vienādas."
+
+#: mergeresultwindow.cpp:746
+#, kde-format
+msgid "All input files contain the same text."
+msgstr "Visās ievades datnēs ir vienāds teksts."
+
+#: mergeresultwindow.cpp:750 mergeresultwindow.cpp:754
+#: mergeresultwindow.cpp:758 pdiff.cpp:611 pdiff.cpp:615 pdiff.cpp:619
+#, kde-format
+msgid "Files %1 and %2 are binary equal.\n"
+msgstr "Datnes %1 un %2 ir bināri vienādas.\n"
+
+#: mergeresultwindow.cpp:752 mergeresultwindow.cpp:756
+#: mergeresultwindow.cpp:760
+#, kde-format
+msgid "Files %1 and %2 have equal text.\n"
+msgstr "Datnēm %1 un %2 ir vienāds teksts.\n"
+
+#: mergeresultwindow.cpp:764
+#, kde-format
+msgid ""
+"Total number of conflicts: %1\n"
+"Number of automatically solved conflicts: %2\n"
+"Number of unsolved conflicts: %3\n"
+"%4"
+msgstr ""
+"Kopējais konfliktu skaits: %1\n"
+"Automātiski atrisināto konfliktu skaits: %2\n"
+"Neatrisināto konfliktu skaits: %3\n"
+"%4"
+
+#: mergeresultwindow.cpp:770
+#, kde-format
+msgid "Conflicts"
+msgstr "Konflikti"
+
+#: mergeresultwindow.cpp:1511
+#, kde-format
+msgid "<No src line>"
+msgstr "<Nav avota rindas>"
+
+#: mergeresultwindow.cpp:1519
+#, kde-format
+msgid "<Merge Conflict (Whitespace only)>"
+msgstr "<Sapludināšanas konflikts (tikai atstarpes)>"
+
+#: mergeresultwindow.cpp:1521 mergeresultwindow.cpp:2421
+#, kde-format
+msgid "<Merge Conflict>"
+msgstr "<Sapludināšanas konflikts>"
+
+#: mergeresultwindow.cpp:2645
+#, kde-format
+msgid ""
+"Not all conflicts are solved yet.\n"
+"File not saved."
+msgstr ""
+"Vēl nav atrisināti visi konflikti.\n"
+"Datne nav saglabāta."
+
+#: mergeresultwindow.cpp:2647 mergeresultwindow.cpp:2656
+#, kde-format
+msgctxt "Dialog title"
+msgid "Conflicts Left"
+msgstr "Atlikuši konflikti"
+
+#: mergeresultwindow.cpp:2654
+#, kde-format
+msgid ""
+"There is a line end style conflict. Please choose the line end style "
+"manually.\n"
+"File not saved."
+msgstr ""
+"Ir rindu beigu stila konflikts. Lūdzu, izvēlieties rindu beigu stilu "
+"manuāli.\n"
+"Datne nav saglabāta."
+
+#: mergeresultwindow.cpp:2668
+#, kde-format
+msgid ""
+"\n"
+"\n"
+"Creating backup failed. File not saved."
+msgstr ""
+"\n"
+"\n"
+"Neizdevās izveidot dublējumu. Datne nav saglabāta."
+
+#: mergeresultwindow.cpp:2668 mergeresultwindow.cpp:2684
+#, kde-format
+msgid "File Save Error"
+msgstr "Datnes saglabāšanas kļūda"
+
+#: mergeresultwindow.cpp:2680
+#, kde-format
+msgid ""
+"Output file may contain replacement characters for unrecognized code points."
+msgstr "Izvades datnē var būt aizstājējrakstzīmes neatpazītiem koda punktiem."
+
+#: mergeresultwindow.cpp:2684
+#, kde-format
+msgid "Error while writing."
+msgstr "Kļūda, rakstot."
+
+#: mergeresultwindow.cpp:2764
+#, kde-format
+msgid "Output:"
+msgstr "Izvade:"
+
+#: mergeresultwindow.cpp:2777 mergeresultwindow.cpp:2958
+#, kde-format
+msgid "[Modified]"
+msgstr "[Mainīta]"
+
+#: mergeresultwindow.cpp:2784
+#, kde-format
+msgid "Encoding for saving:"
+msgstr "Kodējums saglabāšanai:"
+
+#: mergeresultwindow.cpp:2792 optiondialog.cpp:787
+#, kde-format
+msgid "Line end style:"
+msgstr "Rindu beigu stils:"
+
+#: mergeresultwindow.cpp:2837
+#, kde-format
+msgid "Unix"
+msgstr "Unix"
+
+#: mergeresultwindow.cpp:2838
+#, kde-format
+msgid "DOS"
+msgstr "DOS"
+
+#: mergeresultwindow.cpp:2884
+#, kde-format
+msgid "Conflict"
+msgstr "Konflikts"
+
+#: mergeresultwindow.cpp:2907
+#, kde-format
+msgid "Codec from A: %1"
+msgstr "Kodeks no A: %1"
+
+#: mergeresultwindow.cpp:2909
+#, kde-format
+msgid "Codec from B: %1"
+msgstr "Kodeks no B: %1"
+
+#: mergeresultwindow.cpp:2911
+#, kde-format
+msgid "Codec from C: %1"
+msgstr "Kodeks no C: %1"
+
+#: mergeresultwindow.cpp:2951
+#, kde-format
+msgid "Select file (not saving yet)"
+msgstr "Izvēlieties datni (vēl netiek saglabāta)"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, OpenDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, ProgressDialog)
+#: opendialog.ui:24 progressdialog.ui:23
+#, kde-format
+msgid "Dialog"
+msgstr "Dialoglodziņš"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: opendialog.ui:47
+#, kde-format
+msgid "B:"
+msgstr "B:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: opendialog.ui:54
+#, kde-format
+msgid "A (Base):"
+msgstr "A (bāze):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: opendialog.ui:61
+#, kde-format
+msgid "Output (Optional):"
+msgstr "Izvade (nav obligāta):"
+
+#. i18n: ectx: property (text), widget (QPushButton, fileSelectC)
+#. i18n: ectx: property (text), widget (QPushButton, fileSelectB)
+#. i18n: ectx: property (text), widget (QPushButton, fileSelectA)
+#. i18n: ectx: property (text), widget (QPushButton, selectOutputFile)
+#: opendialog.ui:75 opendialog.ui:202 opendialog.ui:246 opendialog.ui:257
+#, kde-format
+msgid "File..."
+msgstr "Datne…"
+
+#. i18n: ectx: property (text), widget (QPushButton, swapCopy)
+#: opendialog.ui:107
+#, kde-format
+msgid "Swap/Copy Names..."
+msgstr "Samainīt/kopēt nosaukumus…"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: opendialog.ui:129
+#, kde-format
+msgid "C (Optional):"
+msgstr "C (nav obligāta):"
+
+#. i18n: ectx: property (text), widget (QPushButton, folderSelectB)
+#. i18n: ectx: property (text), widget (QPushButton, folderSelectC)
+#. i18n: ectx: property (text), widget (QPushButton, folderSelectA)
+#. i18n: ectx: property (text), widget (QPushButton, selectOutputFolder)
+#: opendialog.ui:213 opendialog.ui:224 opendialog.ui:235 opendialog.ui:290
+#, kde-format
+msgid "Folder..."
+msgstr "Mape…"
+
+#: optiondialog.cpp:105 optiondialog.cpp:117
+#, kde-format
+msgctxt "No text styling"
+msgid "none"
+msgstr "nav"
+
+#: optiondialog.cpp:107 optiondialog.cpp:119
+#, kde-format
+msgctxt "Font sample display, %1 = family, %2 = style, %3 = size"
+msgid ""
+"Font: %1, %2, %3\n"
+"\n"
+"Example:"
+msgstr ""
+"Fonts: %1, %2, %3\n"
+"\n"
+"Piemērs:"
+
+#: optiondialog.cpp:388
+#, kde-format
+msgid "Latin1"
+msgstr "Latin1"
+
+#: optiondialog.cpp:398
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Change this if non-ASCII characters are not displayed correctly."
+msgstr "Mainiet šo, ja ne-ASCII rakstzīmes netiek parādītas pareizi."
+
+#: optiondialog.cpp:482
+#, kde-format
+msgid "Configure"
+msgstr "Konfigurēt"
+
+#: optiondialog.cpp:521
+#, kde-format
+msgid "Font"
+msgstr "Fonts"
+
+#: optiondialog.cpp:523
+#, kde-format
+msgid "Editor & Diff Output Font"
+msgstr "Redaktora un atšķirību izvades fonts"
+
+#: optiondialog.cpp:541
+#, kde-format
+msgid "Application font"
+msgstr "Lietotnes fonts"
+
+#: optiondialog.cpp:546
+#, kde-format
+msgid "File view font"
+msgstr "Datņu skata fonts"
+
+#: optiondialog.cpp:565
+#, kde-format
+msgctxt "Title for color settings page"
+msgid "Color"
+msgstr "Krāsa"
+
+#: optiondialog.cpp:566
+#, kde-format
+msgid "Colors Settings"
+msgstr "Krāsu iestatījumi"
+
+#: optiondialog.cpp:591
+#, kde-format
+msgid "Editor and Diff Views:"
+msgstr "Redaktors un atšķirību skati:"
+
+#: optiondialog.cpp:599
+#, kde-format
+msgid "Foreground color:"
+msgstr "Priekšplāna krāsa:"
+
+#: optiondialog.cpp:607
+#, kde-format
+msgid "Background color:"
+msgstr "Fona krāsa:"
+
+#: optiondialog.cpp:617
+#, kde-format
+msgid "Diff background color:"
+msgstr "Atšķirību fona krāsa:"
+
+#: optiondialog.cpp:626
+#, kde-format
+msgid "Color A:"
+msgstr "Krāsa A:"
+
+#: optiondialog.cpp:635
+#, kde-format
+msgid "Color B:"
+msgstr "Krāsa B:"
+
+#: optiondialog.cpp:644
+#, kde-format
+msgid "Color C:"
+msgstr "Krāsa C:"
+
+#: optiondialog.cpp:652
+#, kde-format
+msgid "Conflict color:"
+msgstr "Konfliktu krāsa:"
+
+#: optiondialog.cpp:661
+#, kde-format
+msgid "Current range background color:"
+msgstr "Pašreizējā diapazona fona krāsa:"
+
+#: optiondialog.cpp:670
+#, kde-format
+msgid "Current range diff background color:"
+msgstr "Pašreizējā diapazona atšķirību fona krāsa:"
+
+#: optiondialog.cpp:678
+#, kde-format
+msgid "Color for manually aligned difference ranges:"
+msgstr "Manuāli izlīdzināto atšķirību diapazonu krāsa:"
+
+#: optiondialog.cpp:685
+#, kde-format
+msgid "Folder Comparison View:"
+msgstr "Mapju salīdzināšanas skats:"
+
+#: optiondialog.cpp:691
+#, kde-format
+msgid "Newest file color:"
+msgstr "Jaunākās datnes krāsa:"
+
+#: optiondialog.cpp:696
+#, kde-format
+msgid ""
+"Changing this color will only be effective when starting the next folder "
+"comparison."
+msgstr "Šīs krāsas maiņa iedarbosies tikai nākamajā mapju salīdzināšanā."
+
+#: optiondialog.cpp:701
+#, kde-format
+msgid "Oldest file color:"
+msgstr "Vecākās datnes krāsa:"
+
+#: optiondialog.cpp:710
+#, kde-format
+msgid "Middle age file color:"
+msgstr "Vidēja vecuma datnes krāsa:"
+
+#: optiondialog.cpp:719
+#, kde-format
+msgid "Color for missing files:"
+msgstr "Trūkstošo datņu krāsa:"
+
+#: optiondialog.cpp:733
+#, kde-format
+msgid "Editor"
+msgstr "Redaktors"
+
+#: optiondialog.cpp:734
+#, kde-format
+msgid "Editor Behavior"
+msgstr "Redaktora uzvedība"
+
+#: optiondialog.cpp:756
+#, kde-format
+msgid "Tab inserts spaces"
+msgstr "Tabulācija ievieto atstarpes"
+
+#: optiondialog.cpp:760
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Pressing tab generates the appropriate number of spaces.\n"
+"Off: A tab character will be inserted."
+msgstr ""
+"Ieslēgts: nospiežot tabulācijas taustiņu, tiek ievietots atbilstošs "
+"atstarpju skaits.\n"
+"Izslēgts: tiek ievietota tabulācijas rakstzīme."
+
+#: optiondialog.cpp:765
+#, kde-format
+msgid "Tab size:"
+msgstr "Tabulācijas izmērs:"
+
+#: optiondialog.cpp:772
+#, kde-format
+msgid "Auto indentation"
+msgstr "Automātiska atkāpe"
+
+#: optiondialog.cpp:776
+#, kde-format
+msgctxt "Tool Tip"
+msgid "On: The indentation of the previous line is used for a new line.\n"
+msgstr "Ieslēgts: jaunai rindai tiek izmantota iepriekšējās rindas atkāpe.\n"
+
+#: optiondialog.cpp:779
+#, kde-format
+msgid "Auto copy selection"
+msgstr "Automātiski kopēt atlasi"
+
+#: optiondialog.cpp:783
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Any selection is immediately written to the clipboard.\n"
+"Off: You must explicitly copy e.g. via Ctrl-C."
+msgstr ""
+"Ieslēgts: jebkura atlase uzreiz tiek ierakstīta starpliktuvē.\n"
+"Izslēgts: jākopē tieši, piem., ar Ctrl-C."
+
+#: optiondialog.cpp:793
+#, kde-format
+msgctxt "Unix line ending"
+msgid "Unix"
+msgstr "Unix"
+
+#: optiondialog.cpp:794
+#, kde-format
+msgctxt "Dos/Windows line ending"
+msgid "Dos/Windows"
+msgstr "Dos/Windows"
+
+#: optiondialog.cpp:795
+#, kde-format
+msgctxt "Automatically detected line ending"
+msgid "Autodetect"
+msgstr "Noteikt automātiski"
+
+#: optiondialog.cpp:798
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Sets the line endings for when an edited file is saved.\n"
+"DOS/Windows: CR+LF; UNIX: LF; with CR=0D, LF=0A"
+msgstr ""
+"Iestata rindu beigas, ko izmantot, saglabājot rediģētu datni.\n"
+"DOS/Windows: CR+LF; UNIX: LF; kur CR=0D, LF=0A"
+
+#: optiondialog.cpp:808
+#, kde-format
+msgid "Diff"
+msgstr "Atšķirības"
+
+#: optiondialog.cpp:809
+#, kde-format
+msgid "Diff Settings"
+msgstr "Atšķirību iestatījumi"
+
+#: optiondialog.cpp:832
+#, kde-format
+msgid "Ignore numbers (treat as white space)"
+msgstr "Ignorēt skaitļus (uzskatīt par atstarpēm)"
+
+#: optiondialog.cpp:836
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Ignore number characters during line matching phase. (Similar to Ignore "
+"white space.)\n"
+"Might help to compare files with numeric data."
+msgstr ""
+"Rindu saskaņošanas fāzē ignorēt ciparu rakstzīmes. (Līdzīgi kā „Ignorēt "
+"atstarpes“.)\n"
+"Var palīdzēt salīdzināt datnes ar skaitliskiem datiem."
+
+#: optiondialog.cpp:840
+#, kde-format
+msgid "Ignore C/C++ comments (treat as white space)"
+msgstr "Ignorēt C/C++ komentārus (uzskatīt par atstarpēm)"
+
+#: optiondialog.cpp:843
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Treat C/C++ comments like white space."
+msgstr "Uzskatīt C/C++ komentārus par atstarpēm."
+
+#: optiondialog.cpp:846
+#, kde-format
+msgid "Ignore case (treat as white space)"
+msgstr "Ignorēt reģistru (uzskatīt par atstarpēm)"
+
+#: optiondialog.cpp:850
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Treat case differences like white space changes. ('a'<=>'A')"
+msgstr "Uzskatīt reģistra atšķirības par atstarpju izmaiņām. ('a'<=>'A')"
+
+#: optiondialog.cpp:853
+#, kde-format
+msgid "Preprocessor command:"
+msgstr "Priekšapstrādes komanda:"
+
+#: optiondialog.cpp:858
+#, kde-format
+msgctxt "Tool Tip"
+msgid "User defined pre-processing. (See the docs for details.)"
+msgstr ""
+"Lietotāja definēta priekšapstrāde. (Sīkāka informācija ir dokumentācijā.)"
+
+#: optiondialog.cpp:861
+#, kde-format
+msgid "Line-matching preprocessor command:"
+msgstr "Rindu saskaņošanas priekšapstrādes komanda:"
+
+#: optiondialog.cpp:866
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"This pre-processor is only used during line matching.\n"
+"(See the docs for details.)"
+msgstr ""
+"Šo priekšapstrādātāju izmanto tikai rindu saskaņošanas laikā.\n"
+"(Sīkāka informācija ir dokumentācijā.)"
+
+#: optiondialog.cpp:869
+#, kde-format
+msgid "Try hard (slower)"
+msgstr "Censties vairāk (lēnāk)"
+
+#: optiondialog.cpp:873
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Enables the --minimal option for the external diff.\n"
+"The analysis of big files will be much slower."
+msgstr ""
+"Ieslēdz ārējā diff opciju --minimal.\n"
+"Lielu datņu analīze būs daudz lēnāka."
+
+#: optiondialog.cpp:877
+#, kde-format
+msgid "Align B and C for 3 input files"
+msgstr "Izlīdzināt B un C, ja ir 3 ievades datnes"
+
+#: optiondialog.cpp:881
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Try to align B and C when comparing or merging three input files.\n"
+"Not recommended for merging because merge might get more complicated.\n"
+"(Default is off.)"
+msgstr ""
+"Mēģināt izlīdzināt B un C, salīdzinot vai sapludinot trīs ievades datnes.\n"
+"Sapludināšanai nav ieteicams, jo sapludināšana var kļūt sarežģītāka.\n"
+"(Pēc noklusējuma izslēgts.)"
+
+#: optiondialog.cpp:892
+#, kde-format
+msgctxt "Settings page"
+msgid "Merge"
+msgstr "Sapludināšana"
+
+#: optiondialog.cpp:893
+#, kde-format
+msgid "Merge Settings"
+msgstr "Sapludināšanas iestatījumi"
+
+#: optiondialog.cpp:916
+#, kde-format
+msgid "Auto advance delay (ms):"
+msgstr "Automātiskās pārejas aizture (ms):"
+
+#: optiondialog.cpp:922
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"When in Auto-Advance mode the result of the current selection is shown \n"
+"for the specified time, before jumping to the next conflict. Range: 0-2000 ms"
+msgstr ""
+"Automātiskās pārejas režīmā pašreizējās izvēles rezultāts tiek rādīts \n"
+"norādīto laiku, pirms pārlēkt uz nākamo konfliktu. Diapazons: 0–2000 ms"
+
+#: optiondialog.cpp:926
+#, kde-format
+msgid "Show info dialogs"
+msgstr "Rādīt informācijas dialoglodziņus"
+
+#: optiondialog.cpp:929
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Show a dialog with information about the number of conflicts."
+msgstr "Rādīt dialoglodziņu ar informāciju par konfliktu skaitu."
+
+#: optiondialog.cpp:932
+#, kde-format
+msgid "White space 2-file merge default:"
+msgstr "Noklusējums atstarpēm 2 datņu sapludināšanā:"
+
+#: optiondialog.cpp:937 optiondialog.cpp:950
+#, kde-format
+msgid "Manual Choice"
+msgstr "Manuāla izvēle"
+
+#: optiondialog.cpp:941 optiondialog.cpp:955
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Allow the merge algorithm to automatically select an input for white-space-"
+"only changes."
+msgstr ""
+"Ļaut sapludināšanas algoritmam automātiski izvēlēties ievadi izmaiņām, kas "
+"skar tikai atstarpes."
+
+#: optiondialog.cpp:945
+#, kde-format
+msgid "White space 3-file merge default:"
+msgstr "Noklusējums atstarpēm 3 datņu sapludināšanā:"
+
+#: optiondialog.cpp:959
+#, kde-format
+msgid "Automatic Merge Regular Expression"
+msgstr "Automātiskās sapludināšanas regulārā izteiksme"
+
+#: optiondialog.cpp:967 smalldialogs.cpp:372
+#, kde-format
+msgid "Auto merge regular expression:"
+msgstr "Automātiskās sapludināšanas regulārā izteiksme:"
+
+#: optiondialog.cpp:975
+#, kde-format
+msgid "Run regular expression auto merge on merge start"
+msgstr ""
+"Sapludināšanas sākumā palaist automātisko sapludināšanu ar regulārajām "
+"izteiksmēm"
+
+#: optiondialog.cpp:978
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Run the merge for auto merge regular expressions\n"
+"immediately when a merge starts.\n"
+msgstr ""
+"Palaist sapludināšanu ar automātiskās sapludināšanas regulārajām izteiksmēm\n"
+"uzreiz, kad sākas sapludināšana.\n"
+
+#: optiondialog.cpp:983
+#, kde-format
+msgid "Version Control History Merging"
+msgstr "Versiju kontroles vēstures sapludināšana"
+
+#: optiondialog.cpp:991 smalldialogs.cpp:399
+#, kde-format
+msgid "History start regular expression:"
+msgstr "Vēstures sākuma regulārā izteiksme:"
+
+#: optiondialog.cpp:999 smalldialogs.cpp:427
+#, kde-format
+msgid "History entry start regular expression:"
+msgstr "Vēstures ieraksta sākuma regulārā izteiksme:"
+
+#: optiondialog.cpp:1015
+#, kde-format
+msgid "History merge sorting"
+msgstr "Vēstures sapludināšanas kārtošana"
+
+#: optiondialog.cpp:1018
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Sort version control history by a key."
+msgstr "Kārtot versiju kontroles vēsturi pēc atslēgas."
+
+#: optiondialog.cpp:1028
+#, kde-format
+msgid "History entry start sort key order:"
+msgstr "Vēstures ieraksta sākuma kārtošanas atslēgu secība:"
+
+#: optiondialog.cpp:1038
+#, kde-format
+msgid "Merge version control history on merge start"
+msgstr "Sapludināšanas sākumā sapludināt versiju kontroles vēsturi"
+
+#: optiondialog.cpp:1041
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Run version control history auto-merge on merge start."
+msgstr ""
+"Sapludināšanas sākumā palaist versiju kontroles vēstures automātisko "
+"sapludināšanu."
+
+#: optiondialog.cpp:1045
+#, kde-format
+msgid "Max number of history entries:"
+msgstr "Maksimālais vēstures ierakstu skaits:"
+
+#: optiondialog.cpp:1049
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Cut off after specified number. Use -1 for infinite number of entries."
+msgstr ""
+"Nogriezt pēc norādītā skaita. Neierobežotam ierakstu skaitam izmantojiet -1."
+
+#: optiondialog.cpp:1053
+#, kde-format
+msgid "Test your regular expressions"
+msgstr "Pārbaudiet savas regulārās izteiksmes"
+
+#: optiondialog.cpp:1058
+#, kde-format
+msgid "Irrelevant merge command:"
+msgstr "Nebūtiskas sapludināšanas komanda:"
+
+#: optiondialog.cpp:1063
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"If specified this script is run after auto-merge\n"
+"when no other relevant changes were detected.\n"
+"Called with the parameters: filename1 filename2 filename3"
+msgstr ""
+"Ja norādīts, šis skripts tiek palaists pēc automātiskās sapludināšanas,\n"
+"ja nav atrastas citas būtiskas izmaiņas.\n"
+"Tiek izsaukts ar parametriem: filename1 filename2 filename3"
+
+#: optiondialog.cpp:1068
+#, kde-format
+msgid "Auto save and quit on merge without conflicts"
+msgstr "Sapludinot bez konfliktiem, automātiski saglabāt un iziet"
+
+#: optiondialog.cpp:1072
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"If KDiff3 was started for a file-merge from the command line and all\n"
+"conflicts are solvable without user interaction then automatically save and "
+"quit.\n"
+"(Similar to command line option \"--auto\".)"
+msgstr ""
+"Ja KDiff3 tika palaists datņu sapludināšanai no komandrindas un visus\n"
+"konfliktus var atrisināt bez lietotāja iejaukšanās, automātiski saglabāt un "
+"iziet.\n"
+"(Līdzīgi komandrindas opcijai „--auto“.)"
+
+#: optiondialog.cpp:1083 optiondialog.cpp:1084
+#, kde-format
+msgctxt "Tab title label"
+msgid "Folder"
+msgstr "Mape"
+
+#: optiondialog.cpp:1104
+#, kde-format
+msgid "Recursive folders"
+msgstr "Rekursīvas mapes"
+
+#: optiondialog.cpp:1107
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Whether to analyze subfolders or not."
+msgstr "Vai analizēt apakšmapes."
+
+#: optiondialog.cpp:1109
+#, kde-format
+msgid "File pattern(s):"
+msgstr "Datņu šablons(-i):"
+
+#: optiondialog.cpp:1115
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Pattern(s) of files to be analyzed. \n"
+"Wildcards: '*' and '?'\n"
+"Several Patterns can be specified by using the separator: ';'"
+msgstr ""
+"Analizējamo datņu šablons(-i). \n"
+"Aizstājējzīmes: '*' un '?'\n"
+"Vairākus šablonus var norādīt, izmantojot atdalītāju ';'"
+
+#: optiondialog.cpp:1120
+#, kde-format
+msgid "File-anti-pattern(s):"
+msgstr "Datņu antišablons(-i):"
+
+#: optiondialog.cpp:1126
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Pattern(s) of files to be excluded from analysis. \n"
+"Wildcards: '*' and '?'\n"
+"Several Patterns can be specified by using the separator: ';'"
+msgstr ""
+"No analīzes izslēdzamo datņu šablons(-i). \n"
+"Aizstājējzīmes: '*' un '?'\n"
+"Vairākus šablonus var norādīt, izmantojot atdalītāju ';'"
+
+#: optiondialog.cpp:1131
+#, kde-format
+msgid "Folder-anti-pattern(s):"
+msgstr "Mapju antišablons(-i):"
+
+#: optiondialog.cpp:1137
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Pattern(s) of folders to be excluded from analysis. \n"
+"Wildcards: '*' and '?'\n"
+"Several Patterns can be specified by using the separator: ';'"
+msgstr ""
+"No analīzes izslēdzamo mapju šablons(-i). \n"
+"Aizstājējzīmes: '*' un '?'\n"
+"Vairākus šablonus var norādīt, izmantojot atdalītāju ';'"
+
+#: optiondialog.cpp:1142
+#, kde-format
+msgid "Use Ignore File"
+msgstr "Izmantot ignorēšanas datni"
+
+#: optiondialog.cpp:1146
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Extends the anti-pattern to anything that would be ignored by source "
+"control.\n"
+"Via local ignore files this can be folder-specific."
+msgstr ""
+"Paplašina antišablonu ar visu, ko ignorētu versiju kontrole.\n"
+"Ar lokālām ignorēšanas datnēm tas var būt atkarīgs no mapes."
+
+#: optiondialog.cpp:1150
+#, kde-format
+msgid "Find hidden files and folders"
+msgstr "Meklēt slēptās datnes un mapes"
+
+#: optiondialog.cpp:1153
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Finds hidden files and folders."
+msgstr "Atrod slēptās datnes un mapes."
+
+#: optiondialog.cpp:1156
+#, kde-format
+msgid "Follow file links"
+msgstr "Sekot datņu saitēm"
+
+#: optiondialog.cpp:1160
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Compare the file the link points to.\n"
+"Off: Compare the links."
+msgstr ""
+"Ieslēgts: salīdzināt datni, uz kuru norāda saite.\n"
+"Izslēgts: salīdzināt saites."
+
+#: optiondialog.cpp:1164
+#, kde-format
+msgid "Follow folder links"
+msgstr "Sekot mapju saitēm"
+
+#: optiondialog.cpp:1168
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Compare the folder the link points to.\n"
+"Off: Compare the links."
+msgstr ""
+"Ieslēgts: salīdzināt mapi, uz kuru norāda saite.\n"
+"Izslēgts: salīdzināt saites."
+
+#: optiondialog.cpp:1177
+#, kde-format
+msgid "Case sensitive filename comparison"
+msgstr "Reģistrjutīga datņu nosaukumu salīdzināšana"
+
+#: optiondialog.cpp:1181
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"The folder comparison will compare files or folders when their names match.\n"
+"Set this option if the case of the names must match. (Default for Windows is "
+"off, otherwise on.)"
+msgstr ""
+"Mapju salīdzināšana salīdzina datnes vai mapes, ja to nosaukumi sakrīt.\n"
+"Iestatiet šo opciju, ja nosaukumu reģistram jāsakrīt. (Windows noklusējums "
+"ir izslēgts, citur ieslēgts.)"
+
+#: optiondialog.cpp:1185
+#, kde-format
+msgid "Unfold all subfolders on load"
+msgstr "Ielādējot izvērst visas apakšmapes"
+
+#: optiondialog.cpp:1189
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Unfold all subfolders when starting a folder diff.\n"
+"Off: Leave subfolders folded."
+msgstr ""
+"Ieslēgts: sākot mapju salīdzināšanu, izvērst visas apakšmapes.\n"
+"Izslēgts: atstāt apakšmapes sakļautas."
+
+#: optiondialog.cpp:1193
+#, kde-format
+msgid "Skip folder status report"
+msgstr "Izlaist mapju statusa pārskatu"
+
+#: optiondialog.cpp:1197
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"On: Do not show the Folder Comparison Status.\n"
+"Off: Show the status dialog on start."
+msgstr ""
+"Ieslēgts: nerādīt mapju salīdzināšanas statusu.\n"
+"Izslēgts: sākumā rādīt statusa dialoglodziņu."
+
+#: optiondialog.cpp:1201
+#, kde-format
+msgid "File Comparison Mode"
+msgstr "Datņu salīdzināšanas režīms"
+
+#: optiondialog.cpp:1206
+#, kde-format
+msgid "Binary comparison"
+msgstr "Binārā salīdzināšana"
+
+#: optiondialog.cpp:1208
+#, kde-format
+msgctxt "Tool Tip"
+msgid "Binary comparison of each file. (Default)"
+msgstr "Katras datnes binārā salīdzināšana. (Noklusējums)"
+
+#: optiondialog.cpp:1211
+#, kde-format
+msgid "Full analysis"
+msgstr "Pilna analīze"
+
+#: optiondialog.cpp:1213
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Do a full analysis and show statistics information in extra columns.\n"
+"(Slower than a binary comparison, much slower for binary files.)"
+msgstr ""
+"Veikt pilnu analīzi un rādīt statistikas informāciju papildu kolonnās.\n"
+"(Lēnāk nekā binārā salīdzināšana, binārām datnēm daudz lēnāk.)"
+
+#: optiondialog.cpp:1217
+#, kde-format
+msgid "Trust the size and modification date (unsafe)"
+msgstr "Uzticēties izmēram un modificēšanas datumam (nedroši)"
+
+#: optiondialog.cpp:1219
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Assume that files are equal if the modification date and file length are "
+"equal.\n"
+"Files with equal contents but different modification dates will appear as "
+"different.\n"
+"Useful for big folders or slow networks."
+msgstr ""
+"Uzskatīt datnes par vienādām, ja modificēšanas datums un datnes garums ir "
+"vienādi.\n"
+"Datnes ar vienādu saturu, bet atšķirīgiem modificēšanas datumiem tiks "
+"parādītas kā atšķirīgas.\n"
+"Noder lielām mapēm vai lēniem tīkliem."
+
+#: optiondialog.cpp:1224
+#, kde-format
+msgid ""
+"Trust the size and date, but use binary comparison if date does not match "
+"(unsafe)"
+msgstr ""
+"Uzticēties izmēram un datumam, bet, ja datums nesakrīt, izmantot bināro "
+"salīdzināšanu (nedroši)"
+
+#: optiondialog.cpp:1226
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Assume that files are equal if the modification date and file length are "
+"equal.\n"
+"If the dates are not equal but the sizes are, use binary comparison.\n"
+"Useful for big folders or slow networks."
+msgstr ""
+"Uzskatīt datnes par vienādām, ja modificēšanas datums un datnes garums ir "
+"vienādi.\n"
+"Ja datumi nav vienādi, bet izmēri ir, izmantot bināro salīdzināšanu.\n"
+"Noder lielām mapēm vai lēniem tīkliem."
+
+#: optiondialog.cpp:1231
+#, kde-format
+msgid "Trust the size (unsafe)"
+msgstr "Uzticēties izmēram (nedroši)"
+
+#: optiondialog.cpp:1233
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Assume that files are equal if their file lengths are equal.\n"
+"Useful for big folders or slow networks when the date is modified during "
+"download."
+msgstr ""
+"Uzskatīt datnes par vienādām, ja to garumi ir vienādi.\n"
+"Noder lielām mapēm vai lēniem tīkliem, ja lejupielādes laikā tiek mainīts "
+"datums."
+
+#: optiondialog.cpp:1240
+#, kde-format
+msgid "Synchronize folders"
+msgstr "Sinhronizēt mapes"
+
+#: optiondialog.cpp:1244
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Offers to store files in both folders so that\n"
+"both folders are the same afterwards.\n"
+"Works only when comparing two folders without specifying a destination."
+msgstr ""
+"Piedāvā saglabāt datnes abās mapēs, lai\n"
+"pēc tam abas mapes būtu vienādas.\n"
+"Darbojas, tikai salīdzinot divas mapes bez galamērķa norādīšanas."
+
+#: optiondialog.cpp:1250
+#, kde-format
+msgid "White space differences considered equal"
+msgstr "Atstarpju atšķirības uzskatīt par vienādām"
+
+#: optiondialog.cpp:1254
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"If files differ only by white space consider them equal.\n"
+"This is only active when full analysis is chosen."
+msgstr ""
+"Ja datnes atšķiras tikai ar atstarpēm, uzskatīt tās par vienādām.\n"
+"Tas darbojas tikai tad, ja izvēlēta pilnā analīze."
+
+#: optiondialog.cpp:1260
+#, kde-format
+msgid "Copy newer instead of merging (unsafe)"
+msgstr "Sapludināšanas vietā kopēt jaunāko (nedroši)"
+
+#: optiondialog.cpp:1264
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Do not look inside, just take the newer file.\n"
+"(Use this only if you know what you are doing!)\n"
+"Only effective when comparing two folders."
+msgstr ""
+"Neskatīties iekšā, vienkārši ņemt jaunāko datni.\n"
+"(Izmantojiet to tikai tad, ja zināt, ko darāt!)\n"
+"Darbojas, tikai salīdzinot divas mapes."
+
+#: optiondialog.cpp:1269
+#, kde-format
+msgid "Backup files (.orig)"
+msgstr "Dublēt datnes (.orig)"
+
+#: optiondialog.cpp:1273
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"If a file would be saved over an old file, then the old file\n"
+"will be renamed with a '.orig' extension instead of being deleted."
+msgstr ""
+"Ja datne tiktu saglabāta pāri vecai datnei, vecā datne tiks\n"
+"pārdēvēta ar paplašinājumu '.orig', nevis izdzēsta."
+
+#: optiondialog.cpp:1282 optiondialog.cpp:1283
+#, kde-format
+msgid "Regional Settings"
+msgstr "Reģionālie iestatījumi"
+
+#: optiondialog.cpp:1306
+#, kde-format
+msgid "Use the same encoding for everything:"
+msgstr "Visam izmantot vienu un to pašu kodējumu:"
+
+#: optiondialog.cpp:1310
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Enable this allows to change all encodings by changing the first only.\n"
+"Disable this if different individual settings are needed."
+msgstr ""
+"Ja ieslēgts, visus kodējumus var mainīt, mainot tikai pirmo.\n"
+"Izslēdziet, ja vajadzīgi atšķirīgi atsevišķi iestatījumi."
+
+#: optiondialog.cpp:1314
+#, kde-format
+msgid "Note: Local Encoding is \"%1\""
+msgstr "Piezīme: lokālais kodējums ir „%1“"
+
+#: optiondialog.cpp:1318
+#, kde-format
+msgid "File Encoding for A:"
+msgstr "Datnes kodējums A:"
+
+#: optiondialog.cpp:1325
+#, kde-format
+msgid ""
+"If enabled then encoding will be automatically detected.\n"
+"If the file's encoding can not be found automatically then the selected "
+"encoding will be used as fallback.\n"
+"(Unicode detection depends on the first bytes of a file.)"
+msgstr ""
+"Ja ieslēgts, kodējums tiks noteikts automātiski.\n"
+"Ja datnes kodējumu nevar noteikt automātiski, kā rezerves variants tiks "
+"izmantots izvēlētais kodējums.\n"
+"(Unicode noteikšana ir atkarīga no datnes pirmajiem baitiem.)"
+
+#: optiondialog.cpp:1328 optiondialog.cpp:1339 optiondialog.cpp:1350
+#, kde-format
+msgid "Auto Detect"
+msgstr "Noteikt automātiski"
+
+#: optiondialog.cpp:1334
+#, kde-format
+msgid "File Encoding for B:"
+msgstr "Datnes kodējums B:"
+
+#: optiondialog.cpp:1345
+#, kde-format
+msgid "File Encoding for C:"
+msgstr "Datnes kodējums C:"
+
+#: optiondialog.cpp:1356
+#, kde-format
+msgid "File Encoding for Merge Output and Saving:"
+msgstr "Datnes kodējums sapludināšanas izvadei un saglabāšanai:"
+
+#: optiondialog.cpp:1361
+#, kde-format
+msgid "Auto Select"
+msgstr "Izvēlēties automātiski"
+
+#: optiondialog.cpp:1365
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"If enabled then the encoding from the input files is used.\n"
+"In ambiguous cases a dialog will ask the user to choose the encoding for "
+"saving."
+msgstr ""
+"Ja ieslēgts, tiek izmantots ievades datņu kodējums.\n"
+"Neviennozīmīgos gadījumos dialoglodziņš lūgs lietotājam izvēlēties "
+"saglabāšanas kodējumu."
+
+#: optiondialog.cpp:1368
+#, kde-format
+msgid "File Encoding for Preprocessor Files:"
+msgstr "Priekšapstrādes datņu kodējums:"
+
+#: optiondialog.cpp:1380
+#, kde-format
+msgid "Right To Left Language"
+msgstr "No labās uz kreiso rakstāma valoda"
+
+#: optiondialog.cpp:1384
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Some languages are read from right to left.\n"
+"This setting will change the viewer and editor accordingly."
+msgstr ""
+"Dažas valodas lasa no labās uz kreiso.\n"
+"Šis iestatījums atbilstoši maina skatītāju un redaktoru."
+
+#: optiondialog.cpp:1394
+#, kde-format
+msgid "Integration"
+msgstr "Integrācija"
+
+#: optiondialog.cpp:1395
+#, kde-format
+msgid "Integration Settings"
+msgstr "Integrācijas iestatījumi"
+
+#: optiondialog.cpp:1416
+#, kde-format
+msgid "Command line options to ignore:"
+msgstr "Ignorējamās komandrindas opcijas:"
+
+#: optiondialog.cpp:1422
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"List of command line options that should be ignored when KDiff3 is used by "
+"other tools.\n"
+"Several values can be specified if separated via ';'\n"
+"This will suppress the \"Unknown option\" error."
+msgstr ""
+"Komandrindas opciju saraksts, kas jāignorē, ja KDiff3 izmanto citi rīki.\n"
+"Vairākas vērtības var norādīt, atdalot tās ar ';'\n"
+"Tas novērsīs kļūdu „Nezināma opcija“."
+
+#: optiondialog.cpp:1427
+#, kde-format
+msgid "Quit also via Escape key"
+msgstr "Iziet arī ar taustiņu Escape"
+
+#: optiondialog.cpp:1431
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Fast method to exit.\n"
+"For those who are used to using the Escape key."
+msgstr ""
+"Ātrs veids, kā iziet.\n"
+"Tiem, kas pieraduši izmantot taustiņu Escape."
+
+#: optiondialog.cpp:1489
+#, kde-format
+msgid "This resets all options. Not only those of the current topic."
+msgstr "Tas atiestata visas opcijas, ne tikai pašreizējās sadaļas opcijas."
+
+#: pdiff.cpp:104
+#, kde-format
+msgid "PreprocessorCmd: "
+msgstr "PreprocessorCmd: "
+
+#: pdiff.cpp:106
+#, kde-format
+msgid "The following option(s) you selected might change data:\n"
+msgstr "Šīs izvēlētās opcijas var mainīt datus:\n"
+
+#: pdiff.cpp:107
+#, kde-format
+msgid ""
+"\n"
+"Most likely this is not wanted during a merge.\n"
+"Do you want to disable these settings or continue with these settings active?"
+msgstr ""
+"\n"
+"Visticamāk, sapludināšanas laikā tas nav vēlams.\n"
+"Vai vēlaties šos iestatījumus izslēgt vai turpināt ar tiem?"
+
+#: pdiff.cpp:109
+#, kde-format
+msgid "Option Unsafe for Merging"
+msgstr "Sapludināšanai nedroša opcija"
+
+#: pdiff.cpp:110
+#, kde-format
+msgid "Use These Options During Merge"
+msgstr "Izmantot šīs opcijas sapludināšanas laikā"
+
+#: pdiff.cpp:111
+#, kde-format
+msgid "Disable Unsafe Options"
+msgstr "Izslēgt nedrošās opcijas"
+
+#: pdiff.cpp:136
+#, kde-format
+msgctxt "Status message"
+msgid "Loading A: %1"
+msgstr "Ielādē A: %1"
+
+#: pdiff.cpp:146
+#, kde-format
+msgctxt "Status message"
+msgid "Loading B: %1"
+msgstr "Ielādē B: %1"
+
+#: pdiff.cpp:182 pdiff.cpp:222
+#, kde-format
+msgctxt "Status message"
+msgid "Diff: A <-> B"
+msgstr "Atšķirības: A <-> B"
+
+#: pdiff.cpp:188 pdiff.cpp:268 pdiff.cpp:291
+#, kde-format
+msgctxt "Status message"
+msgid "Linediff: A <-> B"
+msgstr "Rindu atšķirības: A <-> B"
+
+#: pdiff.cpp:207
+#, kde-format
+msgctxt "Status message"
+msgid "Loading C: %1"
+msgstr "Ielādē C: %1"
+
+#: pdiff.cpp:233
+#, kde-format
+msgctxt "Status message"
+msgid "Diff: A <-> C"
+msgstr "Atšķirības: A <-> C"
+
+#: pdiff.cpp:246
+#, kde-format
+msgctxt "Status message"
+msgid "Diff: B <-> C"
+msgstr "Atšķirības: B <-> C"
+
+#: pdiff.cpp:274 pdiff.cpp:296
+#, kde-format
+msgctxt "Status message"
+msgid "Linediff: B <-> C"
+msgstr "Rindu atšķirības: B <-> C"
+
+#: pdiff.cpp:280 pdiff.cpp:301
+#, kde-format
+msgctxt "Status message"
+msgid "Linediff: A <-> C"
+msgstr "Rindu atšķirības: A <-> C"
+
+#: pdiff.cpp:325
+#, kde-format
+msgctxt "Error message"
+msgid "Not enough memory to complete request."
+msgstr "Pieprasījuma izpildei nepietiek atmiņas."
+
+#: pdiff.cpp:332
+#, kde-format
+msgid "An internal error occurred: %1"
+msgstr "Radās iekšēja kļūda: %1"
+
+#: pdiff.cpp:359
+#, kde-format
+msgid "Too many lines in diff. Skipping file."
+msgstr "Atšķirībās ir pārāk daudz rindu. Datne tiek izlaista."
+
+#: pdiff.cpp:607
+#, kde-format
+msgid "All input files contain the same text, but are not binary equal."
+msgstr "Visās ievades datnēs ir vienāds teksts, bet tās nav bināri vienādas."
+
+#: pdiff.cpp:613 pdiff.cpp:617 pdiff.cpp:621
+#, kde-format
+msgid "Files %1 and %2 have equal text, but are not binary equal. \n"
+msgstr "Datnēm %1 un %2 ir vienāds teksts, bet tās nav bināri vienādas. \n"
+
+#: pdiff.cpp:631
+#, kde-format
+msgid ""
+"Some input files do not seem to be pure text files.\n"
+"Note that the KDiff3 merge was not meant for binary data.\n"
+"Continue at your own risk."
+msgstr ""
+"Dažas ievades datnes, šķiet, nav tīras teksta datnes.\n"
+"Ņemiet vērā, ka KDiff3 sapludināšana nav paredzēta binārajiem datiem.\n"
+"Turpiniet uz savu atbildību."
+
+#: pdiff.cpp:641
+#, kde-format
+msgid ", B"
+msgstr ", B"
+
+#: pdiff.cpp:643
+#, kde-format
+msgid ", C"
+msgstr ", C"
+
+#: pdiff.cpp:645
+#, kde-format
+msgid ""
+"Some input characters could not be converted to valid unicode.\n"
+"You might be using the wrong codec. (e.g. UTF-8 for non UTF-8 files).\n"
+"Do not save the result if unsure. Continue at your own risk.\n"
+"Affected input files are in %1."
+msgstr ""
+"Dažas ievades rakstzīmes neizdevās pārveidot derīgā Unicode.\n"
+"Iespējams, izmantojat nepareizu kodeku (piem., UTF-8 datnēm, kas nav "
+"UTF-8).\n"
+"Ja šaubāties, nesaglabājiet rezultātu. Turpiniet uz savu atbildību.\n"
+"Ietekmētās ievades datnes ir %1."
+
+#: pdiff.cpp:731
+#, kde-format
+msgid "Abort"
+msgstr "Pārtraukt"
+
+#: pdiff.cpp:732
+#, kde-format
+msgid "Continue Merging"
+msgstr "Turpināt sapludināšanu"
+
+#: pdiff.cpp:737 pdiff.cpp:828
+#, kde-format
+msgid "Opening files..."
+msgstr "Atver datnes…"
+
+#: pdiff.cpp:917
+#, kde-format
+msgid "Cutting selection..."
+msgstr "Izgriež atlasi…"
+
+#: pdiff.cpp:924
+#, kde-format
+msgid "Copying selection to clipboard..."
+msgstr "Kopē atlasi starpliktuvē…"
+
+#: pdiff.cpp:933
+#, kde-format
+msgid "Inserting clipboard contents..."
+msgstr "Ievieto starpliktuves saturu…"
+
+#: pdiff.cpp:1018
+#, kde-format
+msgid "Ok"
+msgstr "Labi"
+
+#: pdiff.cpp:1034
+#, kde-format
+msgid "Go to Line"
+msgstr "Iet uz rindu"
+
+#: pdiff.cpp:1304
+#, kde-format
+msgid "Word wrap (Cancel disables word wrap)"
+msgstr "Rindu aplaušana (Atcelt izslēdz rindu aplaušanu)"
+
+#: pdiff.cpp:1304
+#, kde-format
+msgid "Calculating max width for horizontal scrollbar"
+msgstr "Aprēķina horizontālās ritjoslas maksimālo platumu"
+
+#: pdiff.cpp:1543
+#, kde-format
+msgid "Save && Continue"
+msgstr "Saglabāt un turpināt"
+
+#: pdiff.cpp:1544
+#, kde-format
+msgid "Continue Without Saving"
+msgstr "Turpināt bez saglabāšanas"
+
+#: pdiff.cpp:1735
+#, kde-format
+msgid "Search complete."
+msgstr "Meklēšana pabeigta."
+
+#: pdiff.cpp:1735
+#, kde-format
+msgid "Search Complete"
+msgstr "Meklēšana pabeigta"
+
+#: pdiff.cpp:1916
+#, kde-format
+msgid "Nothing is selected in either diff input window."
+msgstr "Nevienā atšķirību ievades logā nekas nav atlasīts."
+
+#: pdiff.cpp:1916
+#, kde-format
+msgid "Error while adding manual diff range"
+msgstr "Kļūda, pievienojot manuālu atšķirību diapazonu"
+
+#. i18n: ectx: property (text), widget (QPushButton, abortButton)
+#: progress.cpp:57 progressdialog.ui:100
+#, kde-format
+msgid "&Cancel"
+msgstr "&Atcelt"
+
+#: smalldialogs.cpp:81 smalldialogs.cpp:82 smalldialogs.cpp:83
+#, kde-format
+msgid "Swap %1<->%2"
+msgstr "Samainīt %1<->%2"
+
+#: smalldialogs.cpp:84 smalldialogs.cpp:85 smalldialogs.cpp:86
+#, kde-format
+msgid "Copy %1->Output"
+msgstr "Kopēt %1->izvadi"
+
+#: smalldialogs.cpp:87 smalldialogs.cpp:88 smalldialogs.cpp:89
+#, kde-format
+msgid "Swap %1<->Output"
+msgstr "Samainīt %1<->izvadi"
+
+#: smalldialogs.cpp:108
+#, kde-format
+msgid "Configure..."
+msgstr "Konfigurēt…"
+
+#: smalldialogs.cpp:161
+#, kde-format
+msgid "Open Folder"
+msgstr "Atvērt mapi"
+
+#: smalldialogs.cpp:162
+#, kde-format
+msgid "Select Output File"
+msgstr "Izvēlieties izvades datni"
+
+#: smalldialogs.cpp:309
+#, kde-format
+msgid "Search text:"
+msgstr "Meklējamais teksts:"
+
+#: smalldialogs.cpp:316
+#, kde-format
+msgid "Case sensitive"
+msgstr "Reģistrjutīgs"
+
+#: smalldialogs.cpp:319
+#, kde-format
+msgid "Search A"
+msgstr "Meklēt A"
+
+#: smalldialogs.cpp:324
+#, kde-format
+msgid "Search B"
+msgstr "Meklēt B"
+
+#: smalldialogs.cpp:329
+#, kde-format
+msgid "Search C"
+msgstr "Meklēt C"
+
+#: smalldialogs.cpp:334
+#, kde-format
+msgid "Search output"
+msgstr "Meklēt izvadē"
+
+#: smalldialogs.cpp:341
+#, kde-format
+msgid "&Search"
+msgstr "&Meklēt"
+
+#: smalldialogs.cpp:367
+#, kde-format
+msgid "Regular Expression Tester"
+msgstr "Regulāro izteiksmju pārbaudītājs"
+
+#: smalldialogs.cpp:380
+#, kde-format
+msgid "Example auto merge line:"
+msgstr "Automātiskās sapludināšanas rindas piemērs:"
+
+#: smalldialogs.cpp:382
+#, kde-format
+msgctxt "Tool Tip"
+msgid "To test auto merge, copy a line as used in your files."
+msgstr ""
+"Lai pārbaudītu automātisko sapludināšanu, nokopējiet rindu tādu, kāda tā ir "
+"Jūsu datnēs."
+
+#: smalldialogs.cpp:388 smalldialogs.cpp:416 smalldialogs.cpp:452
+#, kde-format
+msgid "Match result:"
+msgstr "Atbilstības rezultāts:"
+
+#: smalldialogs.cpp:407
+#, kde-format
+msgid "Example history start line (with leading comment):"
+msgstr "Vēstures sākuma rindas piemērs (ar sākuma komentāru):"
+
+#: smalldialogs.cpp:409
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Copy a history start line as used in your files,\n"
+"including the leading comment."
+msgstr ""
+"Nokopējiet vēstures sākuma rindu tādu, kāda tā ir Jūsu datnēs,\n"
+"ieskaitot sākuma komentāru."
+
+#: smalldialogs.cpp:435
+#, kde-format
+msgid "History sort key order:"
+msgstr "Vēstures kārtošanas atslēgu secība:"
+
+#: smalldialogs.cpp:443
+#, kde-format
+msgid "Example history entry start line (without leading comment):"
+msgstr "Vēstures ieraksta sākuma rindas piemērs (bez sākuma komentāra):"
+
+#: smalldialogs.cpp:445
+#, kde-format
+msgctxt "Tool Tip"
+msgid ""
+"Copy a history entry start line as used in your files,\n"
+"but omit the leading comment."
+msgstr ""
+"Nokopējiet vēstures ieraksta sākuma rindu tādu, kāda tā ir Jūsu datnēs,\n"
+"bet bez sākuma komentāra."
+
+#: smalldialogs.cpp:459
+#, kde-format
+msgid "Sort key result:"
+msgstr "Kārtošanas atslēgas rezultāts:"
+
+#: smalldialogs.cpp:509 smalldialogs.cpp:521 smalldialogs.cpp:542
+#, kde-format
+msgid "Match success."
+msgstr "Atbilst."
+
+#: smalldialogs.cpp:513 smalldialogs.cpp:525 smalldialogs.cpp:548
+#, kde-format
+msgid "Match failed."
+msgstr "Neatbilst."
+
+#: smalldialogs.cpp:532
+#, kde-format
+msgid "Opening and closing parentheses do not match in regular expression."
+msgstr "Regulārajā izteiksmē nesakrīt atverošās un aizverošās iekavas."
+
+#: SourceData.cpp:149
+#, kde-format
+msgid "Writing clipboard data to temp file failed."
+msgstr "Neizdevās ierakstīt starpliktuves datus pagaidu datnē."
+
+#: SourceData.cpp:154
+#, kde-format
+msgid "From Clipboard"
+msgstr "No starpliktuves"
+
+#: SourceData.cpp:344
+#, kde-format
+msgid "%1 is not a normal file."
+msgstr "%1 nav parasta datne."
+
+#: SourceData.cpp:381
+#, kde-format
+msgctxt "Error message. %1 = filepath"
+msgid "File %1 too large to process. Skipping."
+msgstr "Datne %1 ir pārāk liela apstrādei. Tiek izlaista."
+
+#: SourceData.cpp:410
+#, kde-format
+msgid "    Temp file is: %1"
+msgstr "    Pagaidu datne ir: %1"
+
+#: SourceData.cpp:448
+#, kde-format
+msgid ""
+"Preprocessing possibly failed. Check this command:\n"
+"\n"
+"  %1\n"
+"\n"
+"The preprocessing command will be disabled now."
+msgstr ""
+"Priekšapstrāde, iespējams, neizdevās. Pārbaudiet šo komandu:\n"
+"\n"
+"  %1\n"
+"\n"
+"Priekšapstrādes komanda tagad tiks izslēgta."
+
+#: SourceData.cpp:511
+#, kde-format
+msgid ""
+"The line-matching-preprocessing possibly failed. Check this command:\n"
+"\n"
+"  %1\n"
+"\n"
+"The line-matching-preprocessing command will be disabled now."
+msgstr ""
+"Rindu saskaņošanas priekšapstrāde, iespējams, neizdevās. Pārbaudiet šo "
+"komandu:\n"
+"\n"
+"  %1\n"
+"\n"
+"Rindu saskaņošanas priekšapstrādes komanda tagad tiks izslēgta."
+
+#: SourceData.cpp:517
+#, kde-format
+msgctxt "Read error message. %1 = filepath"
+msgid "Failed to read file: %1"
+msgstr "Neizdevās nolasīt datni: %1"
+
+#: StandardMenus.cpp:18
+#, kde-format
+msgid "Opens documents for comparison..."
+msgstr "Atver dokumentus salīdzināšanai…"
+
+#: StandardMenus.cpp:20
+#, kde-format
+msgid "Reload"
+msgstr "Pārlādēt"
+
+#: StandardMenus.cpp:23
+#, kde-format
+msgid "Saves the merge result. All conflicts must be solved!"
+msgstr ""
+"Saglabā sapludināšanas rezultātu. Visiem konfliktiem jābūt atrisinātiem!"
+
+#: StandardMenus.cpp:25
+#, kde-format
+msgid "Saves the current document as..."
+msgstr "Saglabā pašreizējo dokumentu kā…"
+
+#: StandardMenus.cpp:28
+#, kde-format
+msgid "Print the differences"
+msgstr "Drukāt atšķirības"
+
+#: StandardMenus.cpp:31
+#, kde-format
+msgid "Quits the application"
+msgstr "Iziet no lietotnes"
+
+#: StandardMenus.cpp:35
+#, kde-format
+msgid "Undo last action."
+msgstr "Atsaukt pēdējo darbību."
+
+#: StandardMenus.cpp:39
+#, kde-format
+msgid "Cuts the selected section and puts it to the clipboard"
+msgstr "Izgriež atlasīto daļu un ievieto starpliktuvē"
+
+#: StandardMenus.cpp:42
+#, kde-format
+msgid "Copies the selected section to the clipboard"
+msgstr "Kopē atlasīto daļu starpliktuvē"
+
+#: StandardMenus.cpp:44
+#, kde-format
+msgid "Pastes the clipboard contents to current position"
+msgstr "Ielīmē starpliktuves saturu pašreizējā vietā"
+
+#: StandardMenus.cpp:47
+#, kde-format
+msgid "Select everything in current window"
+msgstr "Atlasīt visu pašreizējā logā"
+
+#: Utils.cpp:73
+#, kde-format
+msgid "Expecting space after closing quote."
+msgstr "Pēc aizverošās pēdiņas gaidīja atstarpi."
+
+#: Utils.cpp:76
+#, kde-format
+msgid "Unmatched quote."
+msgstr "Pēdiņa bez pāra."
+
+#: Utils.cpp:85
+#, kde-format
+msgid "Unexpected quote character within argument."
+msgstr "Negaidīta pēdiņas rakstzīme argumentā."
+
+#: Utils.cpp:92
+#, kde-format
+msgid "No program specified."
+msgstr "Nav norādīta programma."
