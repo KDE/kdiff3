@@ -665,15 +665,20 @@ void KDiff3App::completeInit()
                 if(pSD != nullptr)
                 {
                     // Save this file directly, not via the merge result window.
-                    FileAccess fa(m_outputFilename);
+                    FileAccess fa(m_outputFilename, true);
                     if(gOptions->m_bDmCreateBakFiles && fa.exists())
                     {
-                        fa.createBackup(".orig");
+                        bSuccess = fa.createBackup(".orig");
+                        if(!bSuccess)
+                            KMessageBox::error(this, fa.getStatusText() + i18n("\n\nCreating backup failed. File not saved."), i18n("File Save Error"));
                     }
 
-                    bSuccess = pSD->saveNormalDataAs(m_outputFilename);
-                    if(!bSuccess)
-                        KMessageBox::error(this, i18n("Saving failed."));
+                    if(bSuccess)
+                    {
+                        bSuccess = pSD->saveNormalDataAs(fa);
+                        if(!bSuccess)
+                            KMessageBox::error(this, i18n("Saving failed."));
+                    }
                 }
                 else if(m_pMergeResultWindow->getNumberOfUnsolvedConflicts() == 0)
                 {

@@ -10,6 +10,7 @@
 #ifndef COMPAT_H
 #define COMPAT_H
 
+#include <QtGlobal>
 /*
     KF5I18n rightfully complains if included in the auto-test builds as they aren't actually setup
     for translations.

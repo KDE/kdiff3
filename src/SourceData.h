@@ -49,6 +49,7 @@ class SourceData
     // Returns a list of error messages if anything went wrong
     void readAndPreprocess(const QByteArray& encoding, bool bAutoDetectUnicode);
     bool saveNormalDataAs(const QString& fileName);
+    bool saveNormalDataAs(FileAccess& file);
 
     [[nodiscard]] bool isBinaryEqualWith(const std::shared_ptr<SourceData>& other) const;
 
@@ -102,6 +103,7 @@ class SourceData
         bool readFile(FileAccess& file);
         bool readFile(const QString& filename);
         bool writeFile(const QString& filename);
+        bool writeFile(FileAccess& file);
 
         bool preprocess(const QByteArray& encoding, bool removeComments);
         void reset();

@@ -20,12 +20,12 @@ ecm_add_test(commentparser.cpp ../CommentParser.cpp
     LINK_LIBRARIES Qt::Test
 )
 
-ecm_add_test(CvsIgnoreListTest.cpp ../CvsIgnoreList.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../CompositeIgnoreList.cpp ../Logging.cpp
+ecm_add_test(CvsIgnoreListTest.cpp ../CvsIgnoreList.cpp ../XAttrManager.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../CompositeIgnoreList.cpp ../Logging.cpp
     TEST_NAME "cvsignorelisttest"
     LINK_LIBRARIES ICU::uc Qt::Test Qt::Gui Qt::Widgets
 )
 
-ecm_add_test(FileAccessTest.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../CvsIgnoreList.cpp ../CompositeIgnoreList.cpp ../Logging.cpp
+ecm_add_test(FileAccessTest.cpp ../XAttrManager.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../CvsIgnoreList.cpp ../CompositeIgnoreList.cpp ../Logging.cpp
     TEST_NAME "fileaccesstest"
     LINK_LIBRARIES ICU::uc Qt::Test Qt::Gui Qt::Widgets
 )
@@ -40,17 +40,17 @@ ecm_add_test(CompositeIgnoreListTest.cpp ../CompositeIgnoreList.cpp
     LINK_LIBRARIES Qt::Test
 )
 
-ecm_add_test(GitIgnoreListTest.cpp ../GitIgnoreList.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../Logging.cpp
+ecm_add_test(GitIgnoreListTest.cpp ../GitIgnoreList.cpp ../XAttrManager.cpp ../fileaccess.cpp ../Utils.cpp ../ProgressProxy.cpp ../Logging.cpp
     TEST_NAME "GitIgnoreListTest"
     LINK_LIBRARIES ICU::uc Qt::Test Qt::Gui Qt::Widgets
 )
 
-ecm_add_test(datareadtest.cpp ../fileaccess.cpp ../SourceData.cpp ../CommentParser.cpp ../Utils.cpp ../ProgressProxy.cpp ../Logging.cpp
+ecm_add_test(datareadtest.cpp ../XAttrManager.cpp ../fileaccess.cpp ../SourceData.cpp ../CommentParser.cpp ../Utils.cpp ../ProgressProxy.cpp ../Logging.cpp
     TEST_NAME "datareadtest"
     LINK_LIBRARIES ICU::uc Qt::Test Qt::Gui Qt::Widgets KF${KF_MAJOR_VERSION}::ConfigCore
 )
 
-ecm_add_test(DiffTest.cpp ../diff.cpp ../Logging.cpp ../Utils.cpp ../ProgressProxy.cpp ../gnudiff_io.cpp ../gnudiff_analyze.cpp ../gnudiff_xmalloc.cpp ../fileaccess.cpp ../SourceData.cpp ../CommentParser.cpp
+ecm_add_test(DiffTest.cpp ../diff.cpp ../Logging.cpp ../Utils.cpp ../ProgressProxy.cpp ../gnudiff_io.cpp ../gnudiff_analyze.cpp ../gnudiff_xmalloc.cpp ../XAttrManager.cpp ../fileaccess.cpp ../SourceData.cpp ../CommentParser.cpp
     TEST_NAME "difftest"
     LINK_LIBRARIES  ICU::uc Qt::Test Qt::Gui Qt::Widgets  KF${KF_MAJOR_VERSION}::ConfigCore
 )

@@ -282,7 +282,13 @@ bool SourceData::FileData::readFile(const QString& filename)
 
 bool SourceData::saveNormalDataAs(const QString& fileName)
 {
-    return m_normalData.writeFile(fileName);
+    FileAccess file(fileName, true);
+    return m_normalData.writeFile(file);
+}
+
+bool SourceData::saveNormalDataAs(FileAccess& file)
+{
+    return m_normalData.writeFile(file);
 }
 
 bool SourceData::FileData::writeFile(const QString& filename)
@@ -292,9 +298,17 @@ bool SourceData::FileData::writeFile(const QString& filename)
         return true;
     }
 
-    FileAccess fa(filename);
-    bool bSuccess = fa.writeFile(m_pBuf.get(), mDataSize);
+    FileAccess fa(filename, true);
+    bool bSuccess = writeFile(fa);
     return bSuccess;
+}
+
+bool SourceData::FileData::writeFile(FileAccess& file)
+{
+    if(file.fileName().isEmpty())
+        return true;
+
+    return file.writeFile(m_pBuf.get(), mDataSize);
 }
 
 //Deprecated

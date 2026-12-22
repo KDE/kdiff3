@@ -11,6 +11,10 @@
 
 #include "common.h"
 #include "compat.h"
+#ifdef Q_OS_LINUX
+
+#include "XAttrManager.h"
+#endif
 
 #if HAS_KFKIO && !defined AUTOTEST
 #include "DefaultFileAccessJobHandler.h"
@@ -60,6 +64,10 @@ FileAccess::FileAccess(const FileAccess& b):
     mPhysicalPath{b.mPhysicalPath},
     tmpFile{b.tmpFile},
     realFile{b.realFile},
+#ifdef Q_OS_LINUX
+    mXAttrManager{b.mXAttrManager},
+    mBackupPermissions{b.mBackupPermissions},
+#endif
     m_size{b.m_size},
     m_modificationTime{b.m_modificationTime},
     m_bSymLink{b.m_bSymLink},
@@ -86,6 +94,10 @@ FileAccess::FileAccess(FileAccess&& b) noexcept:
     mPhysicalPath{b.mPhysicalPath},
     tmpFile{b.tmpFile},
     realFile{b.realFile},
+#ifdef Q_OS_LINUX
+    mXAttrManager{std::move(b.mXAttrManager)},
+    mBackupPermissions{b.mBackupPermissions},
+#endif
     m_size{b.m_size},
     m_modificationTime{b.m_modificationTime},
     m_bSymLink{b.m_bSymLink},
@@ -114,6 +126,10 @@ FileAccess::FileAccess(FileAccess&& b) noexcept:
     b.mPhysicalPath = QString();
     b.tmpFile = nullptr;
     b.realFile = nullptr;
+#ifdef Q_OS_LINUX
+    b.mXAttrManager.reset();
+    b.mBackupPermissions = {};
+#endif
     b.m_size = 0;
     b.m_modificationTime = QDateTime::fromMSecsSinceEpoch(0);
     b.m_bSymLink = false;
@@ -146,6 +162,10 @@ FileAccess& FileAccess::operator=(const FileAccess& b)
     mPhysicalPath = b.mPhysicalPath;
     tmpFile = b.tmpFile;
     realFile = b.realFile;
+#ifdef Q_OS_LINUX
+    mXAttrManager = b.mXAttrManager;
+    mBackupPermissions = b.mBackupPermissions;
+#endif
     m_size = b.m_size;
     m_modificationTime = b.m_modificationTime;
     m_bSymLink = b.m_bSymLink;
@@ -178,6 +198,10 @@ FileAccess& FileAccess::operator=(FileAccess&& b) noexcept
     mPhysicalPath = b.mPhysicalPath;
     tmpFile = b.tmpFile;
     realFile = b.realFile;
+#ifdef Q_OS_LINUX
+    mXAttrManager = std::move(b.mXAttrManager);
+    mBackupPermissions = b.mBackupPermissions;
+#endif
     m_size = b.m_size;
     m_modificationTime = b.m_modificationTime;
     m_bSymLink = b.m_bSymLink;
@@ -202,6 +226,10 @@ FileAccess& FileAccess::operator=(FileAccess&& b) noexcept
     b.mPhysicalPath = QString();
     b.tmpFile = nullptr;
     b.realFile = nullptr;
+#ifdef Q_OS_LINUX
+    b.mXAttrManager.reset();
+    b.mBackupPermissions = {};
+#endif
     b.m_size = 0;
     b.m_modificationTime = QDateTime::fromMSecsSinceEpoch(0);
     b.m_bSymLink = false;
@@ -248,6 +276,10 @@ void FileAccess::reset()
     //Cleanup temp file if any.
     tmpFile = std::make_shared<QTemporaryFile>();
     realFile.reset();
+#ifdef Q_OS_LINUX
+    mXAttrManager.reset();
+    mBackupPermissions = {};
+#endif
 
     m_pParent = nullptr;
     m_bValidData = false;
@@ -850,6 +882,17 @@ bool FileAccess::writeFile(const void* pSrcBuffer, qint64 length)
     setStatusText("");
     if(isLocal())
     {
+#ifdef Q_OS_LINUX
+        auto xattrManager = std::make_unique<XAttrManager>(absoluteFilePath(), true);
+        const bool useBackupXattrs = xattrManager->isMissing() && mXAttrManager;
+        if(useBackupXattrs)
+            xattrManager = std::make_unique<XAttrManager>(*mXAttrManager);
+        if(!xattrManager->isValid())
+        {
+            setStatusText(xattrManager->errorString());
+            return false;
+        }
+#endif
         QSaveFile output(absoluteFilePath());
         output.setDirectWriteFallback(true);
         if(output.open(QIODevice::WriteOnly))
@@ -876,11 +919,30 @@ bool FileAccess::writeFile(const void* pSrcBuffer, qint64 length)
                 }
             }
 
+#ifdef Q_OS_LINUX
+            // QSaveFile reapplies these permissions at commit, affecting ACL masks.
+            if(useBackupXattrs && !xattrManager->isMissing() && !output.setPermissions(mBackupPermissions))
+            {
+                setStatusText(output.errorString());
+                output.cancelWriting();
+                return false;
+            }
+            if(!xattrManager->applyTo(output.handle()))
+            {
+                setStatusText(xattrManager->errorString());
+                output.cancelWriting();
+                return false;
+            }
+#endif
             if(!output.commit())
             {
                 setStatusText(output.errorString());
                 return false;
             }
+#ifdef Q_OS_LINUX
+            mXAttrManager.reset();
+            mBackupPermissions = {};
+#endif
             assert((realFile == nullptr || !realFile->isOpen()) && !tmpFile->isOpen());
             return true;
         }
@@ -1115,12 +1177,39 @@ QString FileAccess::cleanPath(const QString& path) // static
 bool FileAccess::createBackup(const QString& bakExtension)
 {
     setStatusText("");
-
     if(exists())
     {
         // First rename the existing file to the bak-file. If a bak-file file exists, delete that.
         const QString bakName = absoluteFilePath() + bakExtension;
         FileAccess bakFile(bakName, true /*bWantToWrite*/);
+#ifdef Q_OS_LINUX
+        std::shared_ptr<XAttrManager> backupXattrs;
+        QFile::Permissions backupPermissions = {};
+        if(isLocal())
+        {
+            const QFileInfo destinationInfo(absoluteFilePath());
+            backupXattrs = std::make_shared<XAttrManager>(absoluteFilePath(), true);
+            if(!backupXattrs->isValid())
+            {
+                setStatusText(backupXattrs->errorString());
+                return false;
+            }
+            if(backupXattrs->isMissing() && !destinationInfo.isSymLink())
+            {
+                setStatusText(i18n("File no longer exists: %1", absoluteFilePath()));
+                return false;
+            }
+            if(!backupXattrs->isMissing())
+            {
+                if(!destinationInfo.exists())
+                {
+                    setStatusText(i18n("Could not read file permissions: %1", absoluteFilePath()));
+                    return false;
+                }
+                backupPermissions = destinationInfo.permissions();
+            }
+        }
+#endif
         if(bakFile.exists())
         {
             bool bSuccess = bakFile.removeFile();
@@ -1130,13 +1219,17 @@ bool FileAccess::createBackup(const QString& bakExtension)
                 return false;
             }
         }
-        bool bSuccess = rename(bakFile); // krazy:exclude=syscalls
+        bool bSuccess = rename(bakFile);
         if(!bSuccess)
         {
             setStatusText(i18nc("@info %1 is the current path, %2 is the failed path", "While trying to make a backup, renaming failed.\nFilenames: %1 -> %2",
                                 absoluteFilePath(), bakName));
             return false;
         }
+#ifdef Q_OS_LINUX
+        mXAttrManager = std::move(backupXattrs);
+        mBackupPermissions = backupPermissions;
+#endif
     }
     return true;
 }

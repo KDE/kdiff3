@@ -29,6 +29,9 @@
 class FileAccessJobHandler;
 class DefaultFileAccessJobHandler;
 class IgnoreList;
+#ifdef Q_OS_LINUX
+class XAttrManager;
+#endif
 /*
   Defining a function as virtual in FileAccess is intended to allow testing sub classes to be written
   more easily. This way the test can use a moc class that emulates the needed conditions with no
@@ -167,6 +170,10 @@ class FileAccess
     QString mPhysicalPath;
     std::shared_ptr<QTemporaryFile> tmpFile = std::make_shared<QTemporaryFile>();
     std::shared_ptr<QFile> realFile = nullptr;
+#ifdef Q_OS_LINUX
+    std::shared_ptr<const XAttrManager> mXAttrManager;
+    QFile::Permissions mBackupPermissions;
+#endif
 
     qint64 m_size = 0;
     QDateTime m_modificationTime = QDateTime::fromMSecsSinceEpoch(0);

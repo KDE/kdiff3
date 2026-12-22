@@ -16,6 +16,7 @@ set(kdiff3_SRCS
    diff.cpp
    optiondialog.cpp
    mergeresultwindow.cpp
+   XAttrManager.cpp
    fileaccess.cpp
    DefaultFileAccessJobHandler.cpp
    gnudiff_analyze.cpp
