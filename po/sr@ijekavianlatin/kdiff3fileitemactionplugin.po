@@ -1,12 +1,13 @@
 # Translation of kdiff3fileitemactionplugin.po into Serbian.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2017.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2017, 2018, 2020.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdiff3fileitemactionplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 14:42+0000\n"
-"PO-Revision-Date: 2017-09-28 17:57+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 11:13+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
 "MIME-Version: 1.0\n"
@@ -19,102 +20,75 @@ msgstr ""
 "X-Environment: kde\n"
 
 #: kdiff3fileitemaction.cpp:81
-#, fuzzy, kde-format
-#| msgid "KDiff3 ..."
+#, kde-format
 msgctxt "Contexualmenu title"
 msgid "KDiff3..."
 msgstr "KDiff3..."
 
 # >> %1 file path
 #: kdiff3fileitemaction.cpp:106
-#, fuzzy, kde-format
-#| msgid "Compare with %1"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "Compare with %1"
 msgstr "Uporedi sa %1"
 
 # >> %1 file path
 #: kdiff3fileitemaction.cpp:112
-#, fuzzy, kde-format
-#| msgid "Merge with %1"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "Merge with %1"
 msgstr "Stopi sa %1"
 
 #: kdiff3fileitemaction.cpp:118
-#, fuzzy, kde-format
-#| msgid "Save '%1' for later"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "Save '%1' for later"
 msgstr "Sačuvaj „%1“ za kasnije"
 
 #: kdiff3fileitemaction.cpp:124
-#, fuzzy, kde-format
-#| msgid "3-way merge with base"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "3-way merge with base"
 msgstr "Trostrano stopi sa bazom"
 
 #: kdiff3fileitemaction.cpp:131
-#, fuzzy, kde-format
-#| msgid "Compare with ..."
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "Compare with..."
 msgstr "Uporedi sa..."
 
 #: kdiff3fileitemaction.cpp:144
-#, fuzzy, kde-format
-#| msgid "Clear list"
+#, kde-format
 msgctxt "Contexualmenu option to cleat comparison list"
 msgid "Clear list"
 msgstr "Očisti spisak"
 
 #: kdiff3fileitemaction.cpp:152
-#, fuzzy, kde-format
-#| msgid "Compare"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "Compare"
 msgstr "Uporedi"
 
 #: kdiff3fileitemaction.cpp:158
-#, fuzzy, kde-format
-#| msgid "3 way comparison"
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "3 way comparison"
 msgstr "Trostrano uporedi"
 
 #: kdiff3fileitemaction.cpp:162
-#, fuzzy, kde-format
-#| msgid "About KDiff3 menu plugin ..."
+#, kde-format
 msgctxt "Contexualmenu option"
 msgid "About KDiff3 menu plugin..."
 msgstr "O priključku menija za KDiff3..."
 
 #: kdiff3fileitemaction.cpp:273
-#, fuzzy, kde-format
-#| msgid ""
-#| "KDiff3 File Item Action Plugin: Copyright (C) 2011 Joachim Eibl\n"
-#| "KDiff3 homepage: http://kdiff3.sourceforge.net\n"
-#| "\n"
+#, kde-format
 msgid "KDiff3 File Item Action Plugin: Copyright ©2011 Joachim Eibl\n"
-msgstr ""
-"Priključak za radnje nad fajlovima KDiff3: © 2011, Joahim Ajbl\n"
-"Domaća stranica KDiff3: http://kdiff3.sourceforge.net\n"
-"\n"
+msgstr "Priključak za radnje nad fajlovima KDiff3: © 2011, Joahim Ajbl\n"
 
 # >! Wtf: ...then the branch to merge...
 #: kdiff3fileitemaction.cpp:274
-#, fuzzy, kde-format
-#| msgid ""
-#| "Using the contextmenu extension:\n"
-#| "For simple comparison of two selected files choose \"Compare\".\n"
-#| "If the other file is somewhere else \"Save\" the first file for later. It "
-#| "will appear in the \"Compare With ...\" submenu. Then use \"Compare With"
-#| "\" on second file.\n"
-#| "For a 3-way merge first \"Save\" the base file, then the branch to merge "
-#| "and choose \"3-way merge with base\" on the other branch which will be "
-#| "used as destination.\n"
-#| "Same also applies to directory comparison and merge."
+#, kde-format
 msgid ""
 "Using the context menu extension:\n"
 "For simple comparison of two selected files choose \"Compare\".\n"
@@ -127,12 +101,12 @@ msgid ""
 "Same also applies to folder comparison and merge."
 msgstr ""
 "Korišćenje proširenja kontekstnog menija:\n"
-"Za jednostavno poređenje, izaberite „Uporedi“.\n"
-"Ako je drugi fajl negde drugde, prvo sačuvajte prvi fajl. Pojaviće se u "
-"podmeniju „Uporedi sa...“. Zatim upotrebite „Uporedi sa...“ nad drugim "
+"Za jednostavno poređenje dva izabrana fajla, izaberite „Uporedi“.\n"
+"Ako je drugi fajl negdje drugdje, prvo sačuvajte prvi fajl. Pojaviće se u "
+"podmeniju „Uporedi sa...“. Zatim upotrijebite „Uporedi sa...“ nad drugim "
 "fajlom.\n"
-"Za trostrano stapanje, prvo sačuvajte bazni fajl, zatim na granu za "
-"stapanje, pa „Trostrano stopi sa bazom“ na drugoj grani koja će biti "
+"Za trostrano stapanje, prvo sačuvajte bazni fajl, zatim granu za stapanje, "
+"pa izaberite „Trostrano stopi sa bazom“ na drugoj grani koja će biti "
 "odredište.\n"
 "Isto važi za poređenje i stapanje fascikli."
 
