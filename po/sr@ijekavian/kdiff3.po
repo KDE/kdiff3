@@ -1,13 +1,14 @@
 # Translation of kdiff3.po into Serbian.
 # Slobodan Simic <slsimic@gmail.com>, 2009.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2011, 2012, 2015, 2017.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2011, 2012, 2015, 2017, 2018, 2020.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdiff3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:10+0000\n"
-"PO-Revision-Date: 2017-09-28 17:57+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 11:13+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -23,12 +24,12 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Слободан Симић,Часлав Илић"
+msgstr "Слободан Симић,Часлав Илић,Немања Хиршл"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "slsimic@gmail.com,caslav.ilic@gmx.net"
+msgstr "slsimic@gmail.com,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 
 #: DefaultFileAccessJobHandler.cpp:56
 #, kde-format
@@ -36,15 +37,13 @@ msgid "Getting file status: %1"
 msgstr "Добављам стање фајла: %1"
 
 #: DefaultFileAccessJobHandler.cpp:111
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Message for progress dialog %1 = path to file"
 msgid "Reading file: %1"
 msgstr "Читам фајл: %1"
 
 #: DefaultFileAccessJobHandler.cpp:156
-#, fuzzy, kde-format
-#| msgid "Writing file: %1"
+#, kde-format
 msgctxt "Message for progress dialog %1 = path to file"
 msgid "Writing file: %1"
 msgstr "Пишем фајл: %1"
@@ -55,22 +54,19 @@ msgid "Out of memory"
 msgstr "Нема више меморије"
 
 #: DefaultFileAccessJobHandler.cpp:232
-#, fuzzy, kde-format
-#| msgid "Making directory: %1"
+#, kde-format
 msgctxt "Message for progress dialog %1 = path to file"
 msgid "Making folder: %1"
 msgstr "Правим фасциклу: %1"
 
 #: DefaultFileAccessJobHandler.cpp:256
-#, fuzzy, kde-format
-#| msgid "Removing file: %1"
+#, kde-format
 msgctxt "Message for progress dialog %1 = path to file"
 msgid "Removing folder: %1"
-msgstr "Уклањам фајл: %1"
+msgstr "Уклањам фасциклу: %1"
 
 #: DefaultFileAccessJobHandler.cpp:274
-#, fuzzy, kde-format
-#| msgid "Removing file: %1"
+#, kde-format
 msgctxt "Message for progress dialog %1 = path to file"
 msgid "Removing file: %1"
 msgstr "Уклањам фајл: %1"
@@ -91,11 +87,10 @@ msgid "Copying file: %1 -> %2"
 msgstr "Копирам фајл: %1 → %2"
 
 #: DefaultFileAccessJobHandler.cpp:389
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Status message"
 msgid "Reading folder: %1"
-msgstr "Читам фајл: %1"
+msgstr "Читам фасциклу: %1"
 
 #: DefaultFileAccessJobHandler.cpp:447
 #, kde-format
@@ -119,67 +114,59 @@ msgstr "Озбиљна унутрашња грешка"
 #: difftextwindow.cpp:646
 #, kde-format
 msgid "File %1: Line %2"
-msgstr ""
+msgstr "Фајл %1: ред %2"
 
 #: difftextwindow.cpp:648
-#, fuzzy, kde-format
-#| msgid "Line not available"
+#, kde-format
 msgid "File %1: Line not available"
-msgstr "ред недоступан"
+msgstr "Фајл %1: ред недоступан"
 
 #: difftextwindow.cpp:1976
-#, fuzzy, kde-format
-#| msgid "Encoding:"
+#, kde-format
 msgctxt "@label:textbox Encoding for text"
 msgid "Encoding:"
 msgstr "Кодирање:"
 
 #: difftextwindow.cpp:1980
-#, fuzzy, kde-format
-#| msgid "Line end style:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Line end style:"
 msgstr "Стил краја редова:"
 
 #: difftextwindow.cpp:2005
-#, fuzzy, kde-format
-#| msgid "A (Base):"
+#, kde-format
 msgid "A (Base)"
-msgstr "А (база):"
+msgstr "А (база)"
 
 #: difftextwindow.cpp:2007
-#, fuzzy, kde-format
-#| msgid "Encoding:"
+#, kde-format
 msgctxt "@label:textbox Encoding for text, %1 = encoding name"
 msgid "Encoding: %1"
-msgstr "Кодирање:"
+msgstr "Кодирање: %1"
 
 #: difftextwindow.cpp:2008
-#, fuzzy, kde-format
-#| msgid "DOS"
+#, kde-format
 msgctxt "@item:intext line ending type"
 msgid "DOS"
 msgstr "ДОС"
 
 #: difftextwindow.cpp:2008
-#, fuzzy, kde-format
-#| msgid "Unix"
+#, kde-format
 msgctxt "@item:intext line ending type"
 msgid "Unix"
 msgstr "Уникс"
 
 #: difftextwindow.cpp:2008
-#, fuzzy, kde-format
-#| msgid "Line end style:"
+#, kde-format
 msgctxt "@label:textbox %1 = line ending style"
 msgid "Line end style: %1"
-msgstr "Стил краја редова:"
+msgstr "Стил краја редова: %1"
 
 #: difftextwindow.cpp:2009
 #, kde-format
 msgctxt "@item:intext line ending style not recognized"
 msgid "Unknown"
-msgstr ""
+msgstr "непознат"
 
 # >! Merge whole string.
 #: difftextwindow.cpp:2037 kdiff3.cpp:1056
@@ -193,10 +180,9 @@ msgid "End"
 msgstr "Крај"
 
 #: difftextwindow.cpp:2103 smalldialogs.cpp:163
-#, fuzzy, kde-format
-#| msgid "Opening files..."
+#, kde-format
 msgid "Open File"
-msgstr "Отварам фајлове..."
+msgstr "Отварање фајла"
 
 #: difftextwindow.cpp:2149 optiondialog.cpp:387
 #, kde-format
@@ -204,206 +190,179 @@ msgid "Unicode, 8 bit"
 msgstr "уникод, 8‑битни"
 
 #: difftextwindow.cpp:2150
-#, fuzzy, kde-format
-#| msgid "Unicode, 8 bit"
+#, kde-format
 msgid "Unicode, 8 bit (BOM)"
-msgstr "уникод, 8‑битни"
+msgstr "уникод, 8‑битни (БОМ)"
 
 #: difftextwindow.cpp:2151
 #, kde-format
 msgid "System"
-msgstr ""
+msgstr "Системско"
 
 #: difftextwindow.cpp:2163
 #, kde-format
 msgid "Other"
-msgstr ""
+msgstr "Друго"
 
 #: directorymergewindow.cpp:416
-#, fuzzy, kde-format
-#| msgid "Copy A to B"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Copy A to B"
 msgstr "Копирај А у Б"
 
 #: directorymergewindow.cpp:419
-#, fuzzy, kde-format
-#| msgid "Copy B to A"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Copy B to A"
 msgstr "Копирај Б у А"
 
 #: directorymergewindow.cpp:422
-#, fuzzy, kde-format
-#| msgid "Delete A"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Delete A"
 msgstr "Обриши А"
 
 #: directorymergewindow.cpp:425
-#, fuzzy, kde-format
-#| msgid "Delete B"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Delete B"
 msgstr "Обриши Б"
 
 #: directorymergewindow.cpp:428
-#, fuzzy, kde-format
-#| msgid "Delete A & B"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Delete A & B"
 msgstr "Обриши А и Б"
 
 #: directorymergewindow.cpp:431
-#, fuzzy, kde-format
-#| msgid "Merge to A"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Merge to A"
 msgstr "Стопи у А"
 
 #: directorymergewindow.cpp:434
-#, fuzzy, kde-format
-#| msgid "Merge to B"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Merge to B"
 msgstr "Стопи у Б"
 
 #: directorymergewindow.cpp:437
-#, fuzzy, kde-format
-#| msgid "Merge to A & B"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Merge to A & B"
 msgstr "Стопи у А и Б"
 
 #: directorymergewindow.cpp:449
-#, fuzzy, kde-format
-#| msgid "Delete (if exists)"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Delete (if exists)"
 msgstr "Обриши (ако постоји)"
 
 #: directorymergewindow.cpp:453
-#, fuzzy, kde-format
-#| msgid "Merge"
+#, kde-format
 msgctxt "Operation column message (Directory merge)"
 msgid "Merge"
 msgstr "Стопи"
 
 #: directorymergewindow.cpp:453
-#, fuzzy, kde-format
-#| msgid "Merge (manual)"
+#, kde-format
 msgctxt "Operation column message (File merge)"
 msgid "Merge (manual)"
 msgstr "Стопи (ручно)"
 
 #: directorymergewindow.cpp:456
-#, fuzzy, kde-format
-#| msgid "Error: Conflicting File Types"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Error: Conflicting File Types"
 msgstr "Грешка: сукобљени типови фајлова."
 
 #: directorymergewindow.cpp:459
-#, fuzzy, kde-format
-#| msgid "Error: Changed and Deleted"
+#, kde-format
 msgctxt "Operation column message"
 msgid "Error: Changed and Deleted"
-msgstr "Грешка: измењено и обрисано."
+msgstr "Грешка: измијењено и обрисано."
 
 #: directorymergewindow.cpp:462
-#, fuzzy, kde-format
-#| msgid "Error: Dates are equal but files are not."
+#, kde-format
 msgctxt "Operation column message"
 msgid "Error: Dates are equal but files are not."
 msgstr "Грешка: датуми су једнаки али фајлови нису."
 
 #: directorymergewindow.cpp:476
-#, fuzzy, kde-format
-#| msgid "Done."
+#, kde-format
 msgctxt "Status column message"
 msgid "Done"
-msgstr "Готово."
+msgstr "Готово"
 
 #: directorymergewindow.cpp:478
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "Status column message"
 msgid "Error"
 msgstr "Грешка"
 
 #: directorymergewindow.cpp:480
-#, fuzzy, kde-format
-#| msgid "Skipped."
+#, kde-format
 msgctxt "Status column message"
 msgid "Skipped."
 msgstr "Прескочено."
 
 #: directorymergewindow.cpp:482
-#, fuzzy, kde-format
-#| msgid "Not saved."
+#, kde-format
 msgctxt "Status column message"
 msgid "Not saved."
 msgstr "Није сачувано."
 
 #: directorymergewindow.cpp:484
-#, fuzzy, kde-format
-#| msgid "In progress..."
+#, kde-format
 msgctxt "Status column message"
 msgid "In progress..."
 msgstr "У току..."
 
 #: directorymergewindow.cpp:486
-#, fuzzy, kde-format
-#| msgid "To do."
+#, kde-format
 msgctxt "Status column message"
 msgid "To do."
 msgstr "Урадити."
 
 # >> @title:column
 #: directorymergewindow.cpp:526
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "Column title"
 msgid "Name"
 msgstr "име"
 
 # >> @title:column
 #: directorymergewindow.cpp:534
-#, fuzzy, kde-format
-#| msgid "Operation"
+#, kde-format
 msgctxt "Column title"
 msgid "Operation"
 msgstr "поступак"
 
 # >> @title:column
 #: directorymergewindow.cpp:536
-#, fuzzy, kde-format
-#| msgid "Status"
+#, kde-format
 msgctxt "Column title"
 msgid "Status"
 msgstr "стање"
 
 # >> @title:column
 #: directorymergewindow.cpp:538
-#, fuzzy, kde-format
-#| msgid "Unsolved"
+#, kde-format
 msgctxt "Column title"
 msgid "Unsolved"
-msgstr "нерешено"
+msgstr "неријешено"
 
 # >> @title:column
 #: directorymergewindow.cpp:540
-#, fuzzy, kde-format
-#| msgid "Solved"
+#, kde-format
 msgctxt "Column title"
 msgid "Solved"
-msgstr "решено"
+msgstr "ријешено"
 
 # >> non-whitespace
 # >> @title:column
 #: directorymergewindow.cpp:542
-#, fuzzy, kde-format
-#| msgid "Nonwhite"
+#, kde-format
 msgctxt "Column title"
 msgid "Nonwhite"
 msgstr "непразно"
@@ -411,17 +370,13 @@ msgstr "непразно"
 # >> whitespace
 # >> @title:column
 #: directorymergewindow.cpp:544
-#, fuzzy, kde-format
-#| msgid "White"
+#, kde-format
 msgctxt "Column title"
 msgid "White"
 msgstr "празно"
 
 #: directorymergewindow.cpp:691
-#, fuzzy, kde-format
-#| msgid ""
-#| "You are currently doing a directory merge. Are you sure, you want to "
-#| "abort the merge and rescan the directory?"
+#, kde-format
 msgid ""
 "You are currently doing a folder merge. Are you sure, you want to abort the "
 "merge and rescan the folder?"
@@ -431,124 +386,104 @@ msgstr ""
 
 #: directorymergewindow.cpp:692 kdiff3.cpp:913 kdiff3.cpp:923 kdiff3.cpp:935
 #: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1542 pdiff.cpp:1552
-#, fuzzy, kde-format
-#| msgid "Warning"
+#, kde-format
 msgctxt "Error dialog title"
 msgid "Warning"
 msgstr "Упозорење"
 
 #: directorymergewindow.cpp:693
-#, fuzzy, kde-format
-#| msgid "Rescan"
+#, kde-format
 msgctxt "Title for rescan button"
 msgid "Rescan"
 msgstr "Поново скенирај"
 
 #: directorymergewindow.cpp:694
-#, fuzzy, kde-format
-#| msgid "Continue Merging"
+#, kde-format
 msgctxt "Title for continue button"
 msgid "Continue Merging"
 msgstr "Настави стапање"
 
 #: directorymergewindow.cpp:843
-#, fuzzy, kde-format
-#| msgid "Opening of directories failed:"
+#, kde-format
 msgid "Opening of folders failed:"
-msgstr "Отварање фасцикли није успело:"
+msgstr "Отварање фасцикли није успјело:"
 
 #: directorymergewindow.cpp:847
-#, fuzzy, kde-format
-#| msgid "Dir A \"%1\" does not exist or is not a directory.\n"
+#, kde-format
 msgid "Folder A \"%1\" does not exist or is not a folder.\n"
 msgstr "Фасцикла А „%1“ не постоји или није фасцикла.\n"
 
 #: directorymergewindow.cpp:852
-#, fuzzy, kde-format
-#| msgid "Dir B \"%1\" does not exist or is not a directory.\n"
+#, kde-format
 msgid "Folder B \"%1\" does not exist or is not a folder.\n"
 msgstr "Фасцикла Б „%1“ не постоји или није фасцикла.\n"
 
 #: directorymergewindow.cpp:857
-#, fuzzy, kde-format
-#| msgid "Dir C \"%1\" does not exist or is not a directory.\n"
+#, kde-format
 msgid "Folder C \"%1\" does not exist or is not a folder.\n"
 msgstr "Фасцикла Ц „%1“ не постоји или није фасцикла.\n"
 
 #: directorymergewindow.cpp:860
-#, fuzzy, kde-format
-#| msgid "File Open Error"
+#, kde-format
 msgctxt "Error dialog title"
 msgid "Folder Opening Error"
-msgstr "Грешка при отварању фајла"
+msgstr "Грешка при отварању фасцикле"
 
 #: directorymergewindow.cpp:868
-#, fuzzy, kde-format
-#| msgid ""
-#| "The destination directory must not be the same as A or B when three "
-#| "directories are merged.\n"
-#| "Check again before continuing."
+#, kde-format
 msgid ""
 "The destination folder must not be the same as A or B when three folders are "
 "merged.\n"
 "Check again before continuing."
 msgstr ""
-"Одредишна фасцикла не сме бити иста као А или Б када се стапају три "
+"Одредишна фасцикла не смије бити иста као А или Б када се стапају три "
 "фасцикле.\n"
-"Проверите поново пре него што наставите."
+"Провјерите поново прије него што наставите."
 
 #: directorymergewindow.cpp:870
-#, fuzzy, kde-format
-#| msgid "Parameter Warning"
+#, kde-format
 msgctxt "Error dialog title"
 msgid "Parameter Warning"
 msgstr "Упозорење о параметрима"
 
 #: directorymergewindow.cpp:875
-#, fuzzy, kde-format
-#| msgid "Scanning directories..."
+#, kde-format
 msgid "Scanning folders..."
 msgstr "Скенирам фасцикле..."
 
 #: directorymergewindow.cpp:897
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Status message"
 msgid "Reading Folder A"
-msgstr "Читам фајл: %1"
+msgstr "Читам фасциклу А"
 
 #: directorymergewindow.cpp:906
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Status message"
 msgid "Reading Folder B"
-msgstr "Читам фајл: %1"
+msgstr "Читам фасциклу Б"
 
 #: directorymergewindow.cpp:916
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Status message"
 msgid "Reading Folder C"
-msgstr "Читам фајл: %1"
+msgstr "Читам фасциклу Ц"
 
 # >! Merge sentence.
 #: directorymergewindow.cpp:932
-#, fuzzy, kde-format
-#| msgid "Some subdirectories were not readable in"
+#, kde-format
 msgctxt "Warning text"
 msgid "Some subfolders were not readable in"
 msgstr "Неке потфасцикле нису биле читљиве у"
 
 #: directorymergewindow.cpp:937
-#, fuzzy, kde-format
-#| msgid "Check the permissions of the subdirectories."
+#, kde-format
 msgctxt "Warning text"
 msgid "Check the permissions of the subfolders."
-msgstr "Проверите дозволе потфасцикли."
+msgstr "Провјерите дозволе потфасцикли."
 
 #: directorymergewindow.cpp:960
-#, fuzzy, kde-format
-#| msgid "Ready."
+#, kde-format
 msgctxt "Status bar idle message."
 msgid "Ready."
 msgstr "Спреман."
@@ -562,12 +497,16 @@ msgid ""
 "Number of equal files: %2\n"
 "Number of different files: %3"
 msgstr ""
+"Стање поређења фасцикли\n"
+"\n"
+"Број потфасцикли: %1\n"
+"Број једнаких фајлова: %2\n"
+"Број различитих фајлова: %3"
 
 #: directorymergewindow.cpp:982
-#, fuzzy, kde-format
-#| msgid "Number of manual merges:"
+#, kde-format
 msgid "Number of manual merges: %1"
-msgstr "Број ручних стапања:"
+msgstr "Број ручних стапања: %1"
 
 #: directorymergewindow.cpp:1260
 #, kde-format
@@ -578,26 +517,27 @@ msgstr "Ово утиче на све поступке стапања."
 #: directorymergewindow.cpp:1261
 #, kde-format
 msgid "Changing All Merge Operations"
-msgstr "Мењање свих поступака стапања"
+msgstr "Мијењање свих поступака стапања"
 
 # >! Merge sentence.
 #: directorymergewindow.cpp:1338
-#, fuzzy, kde-format
-#| msgid "Processing "
+#, kde-format
 msgid ""
 "Processing %1 / %2\n"
 "%3"
-msgstr "Обрађујем "
+msgstr ""
+"Обрађујем %1 / %2\n"
+"%3"
 
 #: directorymergewindow.cpp:1384 directorymergewindow.cpp:1388
 #, kde-format
 msgid "Some files could not be processed."
-msgstr ""
+msgstr "Неки фајлови нису могли да се обраде."
 
 #: directorymergewindow.cpp:1391
 #, kde-format
 msgid "Aborting due to too many errors."
-msgstr ""
+msgstr "Обустављам због превише грешака."
 
 #: directorymergewindow.cpp:1914 directorymergewindow.cpp:1939
 #: directorymergewindow.cpp:1964
@@ -612,10 +552,9 @@ msgid "Operation Not Possible"
 msgstr "Поступак није могућ"
 
 #: directorymergewindow.cpp:2011
-#, fuzzy, kde-format
-#| msgid "An error occurred while copying.\n"
+#, kde-format
 msgid "An error occurred while copying."
-msgstr "Грешка у току копирања.\n"
+msgstr "Грешка у току копирања."
 
 #: directorymergewindow.cpp:2012 directorymergewindow.cpp:2452
 #, kde-format
@@ -625,12 +564,12 @@ msgstr "Грешка стапања"
 #: directorymergewindow.cpp:2090
 #, kde-format
 msgid "Unknown merge operation. (This must never happen!)"
-msgstr "Непознат поступак стапања. (Ово никада не сме да се догоди!)"
+msgstr "Непознат поступак стапања. (Ово никада не смије да се догоди!)"
 
 #: directorymergewindow.cpp:2135
 #, kde-format
 msgid "Unknown merge operation."
-msgstr "Непозната поступак стапања."
+msgstr "Непознат поступак стапања."
 
 #: directorymergewindow.cpp:2148
 #, kde-format
@@ -649,36 +588,30 @@ msgstr ""
 "Изаберите „Уради“ ако сте прочитали инструкције и знате шта радите.\n"
 "Изаберите „Симулирај“ ако бисте прво да видите шта би се догодило.\n"
 "\n"
-"Пазите да је програм још увек у стању бете и нема апсолутно НИКАКВИХ "
+"Пазите да је програм још увијек у стању бете и нема апсолутно НИКАКВИХ "
 "ГАРАНЦИЈА! Направите резерве важних података!"
 
 # >> @title:window
 #: directorymergewindow.cpp:2153
-#, fuzzy, kde-format
-#| msgid "Starting Merge"
+#, kde-format
 msgctxt "Caption"
 msgid "Starting Merge"
 msgstr "Почетак стапања"
 
 #: directorymergewindow.cpp:2154
-#, fuzzy, kde-format
-#| msgid "Do It"
+#, kde-format
 msgctxt "Button title to confirm merge"
 msgid "Do It"
 msgstr "Уради"
 
 #: directorymergewindow.cpp:2155
-#, fuzzy, kde-format
-#| msgid "Simulate It"
+#, kde-format
 msgctxt "Button title to simulate merge"
 msgid "Simulate It"
 msgstr "Симулирај"
 
 #: directorymergewindow.cpp:2181
-#, fuzzy, kde-format
-#| msgid ""
-#| "The highlighted item has a different type in the different directories. "
-#| "Select what to do."
+#, kde-format
 msgid ""
 "The highlighted item has a different type in the different folders. Select "
 "what to do."
@@ -692,25 +625,19 @@ msgid ""
 "The modification dates of the file are equal but the files are not. Select "
 "what to do."
 msgstr ""
-"Датуми измене фајла су једнаки али фајлови нису. Изаберите шта урадити."
+"Датуми измјене фајла су једнаки али фајлови нису. Изаберите шта урадити."
 
 #: directorymergewindow.cpp:2189
-#, fuzzy, kde-format
-#| msgid ""
-#| "The highlighted item was changed in one directory and deleted in the "
-#| "other. Select what to do."
+#, kde-format
 msgid ""
 "The highlighted item was changed in one folder and deleted in the other. "
 "Select what to do."
 msgstr ""
-"Истакнута ставка је измењена у једној фасцикли а обрисана у другој. "
+"Истакнута ставка је измијењена у једној фасцикли а обрисана у другој. "
 "Изаберите шта урадити."
 
 #: directorymergewindow.cpp:2246
-#, fuzzy, kde-format
-#| msgid ""
-#| "This operation is currently not possible because directory merge is "
-#| "currently running."
+#, kde-format
 msgid ""
 "This operation is currently not possible because folder merge is currently "
 "running."
@@ -723,28 +650,25 @@ msgid ""
 "Do you want to continue with the item that caused the error or do you want "
 "to skip this item?"
 msgstr ""
-"Грешка у последњем кораку.\n"
+"Грешка у посљедњем кораку.\n"
 "Желите ли да наставите са ставком која је изазвала грешку или да је "
 "прескочите?"
 
 # >> @title:window
 #: directorymergewindow.cpp:2305
-#, fuzzy, kde-format
-#| msgid "Continue merge after an error"
+#, kde-format
 msgctxt "Caption for message dialog"
 msgid "Continue merge after an error"
-msgstr "Настављање стапања после грешке"
+msgstr "Настављање стапања послије грешке"
 
 #: directorymergewindow.cpp:2306
-#, fuzzy, kde-format
-#| msgid "Continue With Last Item"
+#, kde-format
 msgctxt "Continue button title"
 msgid "Continue With Last Item"
-msgstr "Настави са последњом ставком"
+msgstr "Настави са посљедњом ставком"
 
 #: directorymergewindow.cpp:2307
-#, fuzzy, kde-format
-#| msgid "Skip Item"
+#, kde-format
 msgctxt "Skip button title"
 msgid "Skip Item"
 msgstr "Прескочи ставку"
@@ -764,24 +688,22 @@ msgstr "Стапање завршено"
 msgid ""
 "Simulated merge complete: Check if you agree with the proposed operations."
 msgstr ""
-"Симулирано стапање је завршено: проверите да ли вам одговарају предложени "
+"Симулирано стапање је завршено: провјерите да ли вам одговарају предложени "
 "поступци."
 
 #: directorymergewindow.cpp:2451
-#, fuzzy, kde-format
-#| msgid "An error occurred. Press OK to see detailed information.\n"
+#, kde-format
 msgid "An error occurred. Press OK to see detailed information."
 msgstr ""
-"Дошло је до грешке. Кликните на „У реду“ да добијете детаљне информације.\n"
+"Дошло је до грешке. Кликните на „У реду“ да добијете детаљне информације."
 
 #: directorymergewindow.cpp:2484
 #, kde-format
 msgid "Error: While deleting %1: Creating backup failed."
-msgstr "Грешка: у току брисања %1, прављење резерве није успело."
+msgstr "Грешка: у току брисања %1, прављење резерве није успјело."
 
 #: directorymergewindow.cpp:2491
-#, fuzzy, kde-format
-#| msgid "delete directory recursively( %1 )"
+#, kde-format
 msgid "delete folder recursively( %1 )"
 msgstr "рекурзивно брисање фасцикле (%1)"
 
@@ -791,21 +713,20 @@ msgid "delete( %1 )"
 msgstr "брисање (%1)"
 
 #: directorymergewindow.cpp:2509
-#, fuzzy, kde-format
-#| msgid ""
-#| "Error: delete dir operation failed while trying to read the directory."
+#, kde-format
 msgid "Error: delete folder operation failed while trying to read the folder."
-msgstr "Грешка: поступак брисања фасцикле није успео на месту читања фасцикле."
+msgstr ""
+"Грешка: поступак брисања фасцикле није успио на мјесту читања фасцикле."
 
 #: directorymergewindow.cpp:2525
 #, kde-format
 msgid "Error: rmdir( %1 ) operation failed."
-msgstr "Грешка: поступак уклањања фасцикле (%1) није успео."
+msgstr "Грешка: поступак уклањања фасцикле (%1) није успио."
 
 #: directorymergewindow.cpp:2535
 #, kde-format
 msgid "Error: delete operation failed."
-msgstr "Грешка: поступак брисања није успео."
+msgstr "Грешка: поступак брисања није успио."
 
 #: directorymergewindow.cpp:2562
 #, kde-format
@@ -817,15 +738,15 @@ msgstr "ручно стапање (%1, %2, %3 → %4)"
 msgid ""
 "     Note: After a manual merge the user should continue by pressing F7."
 msgstr ""
-"     Напомена: после ручног стапања корисник треба да настави притиском на "
+"     Напомена: послије ручног стапања корисник треба да настави притиском на "
 "F7."
 
 #: directorymergewindow.cpp:2592
 #, kde-format
 msgid "Error: copy( %1 -> %2 ) failed.Deleting existing destination failed."
 msgstr ""
-"Грешка: копирање (%1 → %2) није успело, брисање постојећег одредишта није "
-"успело."
+"Грешка: копирање (%1 → %2) није успјело, брисање постојећег одредишта није "
+"успјело."
 
 #: directorymergewindow.cpp:2601
 #, kde-format
@@ -835,12 +756,12 @@ msgstr "копирање везе (%1 → %2 )"
 #: directorymergewindow.cpp:2610
 #, kde-format
 msgid "Error: copyLink failed: Remote links are not yet supported."
-msgstr "Грешка: копирање везе није успело, удаљене везе још нису подржане."
+msgstr "Грешка: копирање везе није успјело, удаљене везе још нису подржане."
 
 #: directorymergewindow.cpp:2620
 #, kde-format
 msgid "Error: copyLink failed."
-msgstr "Грешка: копирање везе није успело."
+msgstr "Грешка: копирање везе није успјело."
 
 #: directorymergewindow.cpp:2643
 #, kde-format
@@ -862,7 +783,7 @@ msgstr "преименовање (%1 → %2)"
 #: directorymergewindow.cpp:2685
 #, kde-format
 msgid "Error: Rename failed."
-msgstr "Грешка: преименовање није успело."
+msgstr "Грешка: преименовање није успјело."
 
 #: directorymergewindow.cpp:2703
 #, kde-format
@@ -876,62 +797,54 @@ msgid "makeDir( %1 )"
 msgstr "прављење фасцикле (%1)"
 
 #: directorymergewindow.cpp:2730
-#, fuzzy, kde-format
-#| msgid "Error while creating directory."
+#, kde-format
 msgid "Error while creating folder."
 msgstr "Грешка у току прављења фасцикле."
 
 #: directorymergewindow.cpp:2766 directorymergewindow.cpp:2848
 #: directorymergewindow.cpp:2879
-#, fuzzy, kde-format
-#| msgid "Dest: "
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Dest: "
 msgstr "Одредиште: "
 
 #: directorymergewindow.cpp:2774 directorymergewindow.cpp:2802
-#, fuzzy, kde-format
-#| msgid "Opening files..."
+#, kde-format
 msgctxt "Header label"
 msgid "Folder"
-msgstr "Отварам фајлове..."
+msgstr "фасцикла"
 
 # >> @title:column
 #: directorymergewindow.cpp:2774
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgctxt "Header label"
 msgid "Type"
 msgstr "тип"
 
 # >> @title:column
 #: directorymergewindow.cpp:2774
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "Header label"
 msgid "Size"
 msgstr "величина"
 
 # >> @title:column
 #: directorymergewindow.cpp:2775
-#, fuzzy, kde-format
-#| msgid "Attr"
+#, kde-format
 msgctxt "Header label"
 msgid "Attr"
 msgstr "атрибути"
 
 # >> @title:column
 #: directorymergewindow.cpp:2775
-#, fuzzy, kde-format
-#| msgid "Last Modification"
+#, kde-format
 msgctxt "Header label"
 msgid "Last Modification"
-msgstr "последња измена"
+msgstr "посљедња измјена"
 
 # >> @title:column
 #: directorymergewindow.cpp:2775
-#, fuzzy, kde-format
-#| msgid "Link-Destination"
+#, kde-format
 msgctxt "Header label"
 msgid "Link-Destination"
 msgstr "одредиште везе"
@@ -939,22 +852,19 @@ msgstr "одредиште везе"
 # >! Merge whole string.
 # >> @item:intext
 #: directorymergewindow.cpp:2802
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "Header label"
 msgid "File"
 msgstr "фајл"
 
 #: directorymergewindow.cpp:2802
-#, fuzzy, kde-format
-#| msgid "Link: "
+#, kde-format
 msgctxt "Header label ending"
 msgid "-Link"
-msgstr "Веза: "
+msgstr "-веза"
 
 #: directorymergewindow.cpp:2808
-#, fuzzy, kde-format
-#| msgid "not available"
+#, kde-format
 msgctxt "Header label"
 msgid "not available"
 msgstr "недоступно"
@@ -967,7 +877,7 @@ msgstr "А (одредиште): "
 #: directorymergewindow.cpp:2826
 #, kde-format
 msgid "A:    "
-msgstr ""
+msgstr "А:    "
 
 #: directorymergewindow.cpp:2826
 #, kde-format
@@ -982,7 +892,7 @@ msgstr "Б (одредиште): "
 #: directorymergewindow.cpp:2836
 #, kde-format
 msgid "B:    "
-msgstr ""
+msgstr "Б:    "
 
 #: directorymergewindow.cpp:2841
 #, kde-format
@@ -992,19 +902,17 @@ msgstr "Ц (одредиште): "
 #: directorymergewindow.cpp:2845
 #, kde-format
 msgid "C:    "
-msgstr ""
+msgstr "Ц:    "
 
 # >> @title:window
 #. i18n("Saving Directory Merge State ..."));
 #: directorymergewindow.cpp:2889
-#, fuzzy, kde-format
-#| msgid "Save Directory Merge State As..."
+#, kde-format
 msgid "Save Folder Merge State As..."
 msgstr "Уписивање стања стапања фасцикли као..."
 
 #: directorymergewindow.cpp:2994
-#, fuzzy, kde-format
-#| msgid "Start/Continue Directory Merge"
+#, kde-format
 msgid "Start/Continue Folder Merge"
 msgstr "Покрени/настави стапање фасцикли"
 
@@ -1033,14 +941,12 @@ msgstr ""
 "фајл"
 
 #: directorymergewindow.cpp:2998
-#, fuzzy, kde-format
-#| msgid "Fold All Subdirs"
+#, kde-format
 msgid "Fold All Subfolders"
 msgstr "Сажми све потфасцикле"
 
 #: directorymergewindow.cpp:2999
-#, fuzzy, kde-format
-#| msgid "Unfold All Subdirs"
+#, kde-format
 msgid "Unfold All Subfolders"
 msgstr "Рашири све потфасцикле"
 
@@ -1081,7 +987,7 @@ msgstr "Нема поступка за све ставке"
 #: directorymergewindow.cpp:3012
 #, kde-format
 msgid "Show Identical Files"
-msgstr "Прикажи истоветне фајлове"
+msgstr "Прикажи истовјетне фајлове"
 
 #: directorymergewindow.cpp:3012
 #, kde-format
@@ -1089,7 +995,7 @@ msgid ""
 "Identical\n"
 "Files"
 msgstr ""
-"Истоветни\n"
+"Истовјетни\n"
 "фајлови"
 
 #: directorymergewindow.cpp:3013
@@ -1209,93 +1115,81 @@ msgstr "Стопи у А и Б"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Unable to determine full url. No parent specified."
-msgstr ""
+msgstr "Не могу да утврдим пун УРЛ. Није наведен родитељ."
 
 #: fileaccess.cpp:539
 #, kde-format
 msgctxt "@info:shell"
 msgid "Parent and child could not be distinguished."
-msgstr ""
+msgstr "Не могу да разликујем родитеља и потомка."
 
 #: fileaccess.cpp:543
 #, kde-format
 msgctxt "@info:shell"
 msgid "Computed url is: "
-msgstr ""
+msgstr "Израчунати УРЛ је: "
 
 #: fileaccess.cpp:801
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "@info %1 is a path"
 msgid "Failed to read file: %1"
-msgstr "Читам фајл: %1"
+msgstr "Не могу да прочитам фајл: %1"
 
 #: fileaccess.cpp:809 fileaccess.cpp:837
-#, fuzzy, kde-format
-#| msgid "This affects all merge operations."
+#, kde-format
 msgctxt "@info %1 is a path"
 msgid "User cancelled read operation on %1"
-msgstr "Ово утиче на све поступке стапања."
+msgstr "Корисник је отказао поступак читања из %1"
 
 #: fileaccess.cpp:873
-#, fuzzy, kde-format
-#| msgid "This affects all merge operations."
+#, kde-format
 msgctxt "@info:status"
 msgid "User cancelled write operation."
-msgstr "Ово утиче на све поступке стапања."
+msgstr "Корисник је отказао поступак писања."
 
 #: fileaccess.cpp:954
-#, fuzzy, kde-format
-#| msgid "Creating temp copy of %1 failed."
+#, kde-format
 msgctxt "@info:status %1 is the destination path"
 msgid "Creating temp copy of %1 failed."
-msgstr "Прављење привремене копије фајла %1 није успело."
+msgstr "Прављење привремене копије фајла %1 није успјело."
 
 #: fileaccess.cpp:963 fileaccess.cpp:969
-#, fuzzy, kde-format
-#| msgid "Opening %1 failed."
+#, kde-format
 msgctxt "@info:status %1 is the path, %2 is the error message"
 msgid "Opening %1 failed. %2"
-msgstr "Отварање фајла %1 није успело."
+msgstr "Отварање фајла %1 није успјело. %2"
 
 #: fileaccess.cpp:989 fileaccess.cpp:997
-#, fuzzy, kde-format
-#| msgid "Error reading from %1"
+#, kde-format
 msgctxt "@info:status %1 is the path, %2 is the error message"
 msgid "Error reading from %1. %2"
-msgstr "Грешка при читању из %1"
+msgstr "Грешка при читању из %1. %2"
 
 #: fileaccess.cpp:1128
-#, fuzzy, kde-format
-#| msgid ""
-#| "While trying to make a backup, deleting an older backup failed. \n"
-#| "Filename: "
+#, kde-format
 msgctxt "@info %1 is the path that failed"
 msgid ""
 "While trying to make a backup, deleting an older backup failed.\n"
 "Filename: %1"
 msgstr ""
-"При покушају прављења резерве, брисање старије резерве није успело.\n"
-"Име фајла: "
+"При покушају прављења резерве, брисање старије резерве није успјело.\n"
+"Име фајла: %1"
 
 #: fileaccess.cpp:1135
-#, fuzzy, kde-format
-#| msgid ""
-#| "While trying to make a backup, renaming failed. \n"
-#| "Filenames: "
+#, kde-format
 msgctxt "@info %1 is the current path, %2 is the failed path"
 msgid ""
 "While trying to make a backup, renaming failed.\n"
 "Filenames: %1 -> %2"
 msgstr ""
-"При покушају прављења резерве, преименовање није успело.\n"
-"Имена фајлова: "
+"При покушају прављења резерве, преименовање није успјело.\n"
+"Имена фајлова: %1 → %2"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: FontChooser.ui:23
 #, kde-format
 msgid "TextLabel"
-msgstr ""
+msgstr "Текстуална етикета"
 
 #. i18n: ectx: property (plainText), widget (QPlainTextEdit, exampleTextEdit)
 #: FontChooser.ui:36
@@ -1305,13 +1199,16 @@ msgid ""
 "but the little red hen escapes with a shiver\n"
 ":-)\n"
 msgstr ""
+"Љубазни фењерџија чађавог лица\n"
+"хоће да ми покаже штос\n"
+":-)\n"
 
 #. i18n: ectx: property (text), widget (QPushButton, selectFont)
 #: FontChooser.ui:49
 #, kde-format
 msgctxt "Button Title"
 msgid "Change Font"
-msgstr ""
+msgstr "Промијени фонт"
 
 #: kdiff3.cpp:172
 #, kde-format
@@ -1326,48 +1223,44 @@ msgstr "Грешка поставне опције:"
 #: kdiff3.cpp:232
 #, kde-format
 msgid "Option --auto used, but no output file specified."
-msgstr "Опција --auto је употребљена, али није наведен излазни фајл."
+msgstr "Опција --auto је употријебљена, али није наведен излазни фајл."
 
 #: kdiff3.cpp:368
-#, fuzzy, kde-format
-#| msgid "History merge sorting"
+#, kde-format
 msgid "Directory merge"
-msgstr "Ређање у стапању историјата"
+msgstr "Стапање фасцикли"
 
 #: kdiff3.cpp:373
-#, fuzzy, kde-format
-#| msgid "Merge to A"
+#, kde-format
 msgid "Merge info"
-msgstr "Стопи у А"
+msgstr "Подаци о стапању"
 
 #: kdiff3.cpp:613
 #, kde-format
 msgctxt "Error message"
 msgid "Can't compare file with folder."
-msgstr ""
+msgstr "Не могу да упоредим фајл са фасциклом."
 
 #: kdiff3.cpp:614
-#, fuzzy, kde-format
-#| msgid "Binary comparison"
+#, kde-format
 msgctxt "Title error message box"
 msgid "Bad comparison attempt"
-msgstr "Бинарно поређење"
+msgstr "Лош покушај поређења"
 
 #: kdiff3.cpp:623
-#, fuzzy, kde-format
-#| msgid "Option --auto ignored for directory comparison."
+#, kde-format
 msgid "Option --auto ignored for folder comparison."
 msgstr "Опција --auto се игнорише за поређење фасцикли."
 
 #: kdiff3.cpp:676
 #, kde-format
 msgid "Saving failed."
-msgstr "Уписивање није успело."
+msgstr "Уписивање није успјело."
 
 #: kdiff3.cpp:710 pdiff.cpp:795
 #, kde-format
 msgid "Opening of these files failed:"
-msgstr "Отварање ових фајлова није успело:"
+msgstr "Отварање ових фајлова није успјело:"
 
 #: kdiff3.cpp:719 pdiff.cpp:804
 #, kde-format
@@ -1428,7 +1321,7 @@ msgstr ""
 #: kdiff3.cpp:793
 #, kde-format
 msgid "Go to Last Delta"
-msgstr "Иди на последњу делту"
+msgstr "Иди на посљедњу делту"
 
 #: kdiff3.cpp:793
 #, kde-format
@@ -1436,28 +1329,23 @@ msgid ""
 "Last\n"
 "Delta"
 msgstr ""
-"Последња\n"
+"Посљедња\n"
 "делта"
 
 #: kdiff3.cpp:795
-#, fuzzy, kde-format
-#| msgid ""
-#| "(Skips white space differences when \"Show White Space\" is disabled.)"
+#, kde-format
 msgctxt "Tooltip explanation text"
 msgid "(Skips white space differences when \"Show White Space\" is disabled.)"
 msgstr "(Прескаче разлике у празнинама ако је „Прикажи празнине“ искључено.)"
 
 #: kdiff3.cpp:796
-#, fuzzy, kde-format
-#| msgid ""
-#| "(Does not skip white space differences even when \"Show White Space\" is "
-#| "disabled.)"
+#, kde-format
 msgctxt "Tooltip explanation text"
 msgid ""
 "(Does not skip white space differences even when \"Show White Space\" is "
 "disabled.)"
 msgstr ""
-"(Не прескаче разлике празнинама ни када је „Прикажи празнине“ искључено.)"
+"(Не прескаче разлике у празнинама ни када је „Прикажи празнине“ искључено.)"
 
 #: kdiff3.cpp:797
 #, kde-format
@@ -1476,7 +1364,7 @@ msgstr ""
 #: kdiff3.cpp:799
 #, kde-format
 msgid "Go to Next Delta"
-msgstr "Иди на следећу делту"
+msgstr "Иди на сљедећу делту"
 
 #: kdiff3.cpp:799
 #, kde-format
@@ -1484,7 +1372,7 @@ msgid ""
 "Next\n"
 "Delta"
 msgstr ""
-"Следећа\n"
+"Сљедећа\n"
 "делта"
 
 #: kdiff3.cpp:801
@@ -1504,7 +1392,7 @@ msgstr ""
 #: kdiff3.cpp:803
 #, kde-format
 msgid "Go to Next Conflict"
-msgstr "Иди на следећи сукоб"
+msgstr "Иди на сљедећи сукоб"
 
 #: kdiff3.cpp:803
 #, kde-format
@@ -1512,13 +1400,13 @@ msgid ""
 "Next\n"
 "Conflict"
 msgstr ""
-"Следећи\n"
+"Сљедећи\n"
 "сукоб"
 
 #: kdiff3.cpp:805
 #, kde-format
 msgid "Go to Previous Unsolved Conflict"
-msgstr "Иди на претходни нерешени сукоб"
+msgstr "Иди на претходни неријешени сукоб"
 
 #: kdiff3.cpp:805
 #, kde-format
@@ -1527,12 +1415,12 @@ msgid ""
 "Unsolved"
 msgstr ""
 "Претходни\n"
-"нерешени"
+"неријешени"
 
 #: kdiff3.cpp:807
 #, kde-format
 msgid "Go to Next Unsolved Conflict"
-msgstr "Иди на следећи нерешени сукоб"
+msgstr "Иди на сљедећи неријешени сукоб"
 
 #: kdiff3.cpp:807
 #, kde-format
@@ -1540,16 +1428,16 @@ msgid ""
 "Next\n"
 "Unsolved"
 msgstr ""
-"Следећи\n"
-"нерешени"
+"Сљедећи\n"
+"неријешени"
 
 #: kdiff3.cpp:809
-#, fuzzy, kde-format
-#| msgid "Go to Last Delta"
+#, kde-format
 msgctxt "Title for menu item"
 msgid "Go to Line"
-msgstr "Иди на последњу делту"
+msgstr "Иди на ред"
 
+# >> @item:intext
 #: kdiff3.cpp:809
 #, kde-format
 msgctxt "Text used for toolbar button."
@@ -1557,26 +1445,23 @@ msgid ""
 "Go\n"
 "Line"
 msgstr ""
+"Иди на\n"
+"ред"
 
 #: kdiff3.cpp:810
-#, fuzzy, kde-format
-#| msgid "No program specified."
+#, kde-format
 msgctxt "Tooltip Text"
 msgid "Goto specified line."
-msgstr "Наредба није задата."
+msgstr "Иди на задати ред."
 
 #: kdiff3.cpp:811
-#, fuzzy, kde-format
-#| msgid "Select Line(s) From A"
+#, kde-format
 msgctxt "Title for menu item"
 msgid "Select Line(s) From A"
 msgstr "Изаберите редове из А"
 
 #: kdiff3.cpp:811
-#, fuzzy, kde-format
-#| msgid ""
-#| "Choose\n"
-#| "A"
+#, kde-format
 msgctxt "Text used for select A toolbar button."
 msgid ""
 "Choose\n"
@@ -1586,17 +1471,13 @@ msgstr ""
 "А"
 
 #: kdiff3.cpp:812
-#, fuzzy, kde-format
-#| msgid "Select Line(s) From B"
+#, kde-format
 msgctxt "Title for menu item"
 msgid "Select Line(s) From B"
 msgstr "Изаберите редове из Б"
 
 #: kdiff3.cpp:812
-#, fuzzy, kde-format
-#| msgid ""
-#| "Choose\n"
-#| "B"
+#, kde-format
 msgctxt "Text used for select B when toolbar button."
 msgid ""
 "Choose\n"
@@ -1606,17 +1487,13 @@ msgstr ""
 "Б"
 
 #: kdiff3.cpp:813
-#, fuzzy, kde-format
-#| msgid "Select Line(s) From C"
+#, kde-format
 msgctxt "Title for menu item"
 msgid "Select Line(s) From C"
 msgstr "Изаберите редове из Ц"
 
 #: kdiff3.cpp:813
-#, fuzzy, kde-format
-#| msgid ""
-#| "Choose\n"
-#| "C"
+#, kde-format
 msgctxt "Text used for select C toolbar button."
 msgid ""
 "Choose\n"
@@ -1626,36 +1503,28 @@ msgstr ""
 "Ц"
 
 #: kdiff3.cpp:814
-#, fuzzy, kde-format
-#| msgid "Automatically Go to Next Unsolved Conflict After Source Selection"
+#, kde-format
 msgctxt "Title for menu item"
 msgid "Automatically Go to Next Unsolved Conflict After Source Selection"
-msgstr "Аутоматски иди на следећи нерешени сукоб после избора извора"
+msgstr "Аутоматски иди на сљедећи неријешени сукоб послије избора извора"
 
 #: kdiff3.cpp:814
-#, fuzzy, kde-format
-#| msgid ""
-#| "Auto\n"
-#| "Next"
+#, kde-format
 msgctxt "Auto goto next unsolved toolbar text."
 msgid ""
 "Auto\n"
 "Next"
 msgstr ""
 "Аутоматски\n"
-"следећи"
+"сљедећи"
 
 #: kdiff3.cpp:816
-#, fuzzy, kde-format
-#| msgid "Show Space && Tabulator Characters for Differences"
+#, kde-format
 msgid "Show Space && Tabulator Characters"
-msgstr "Прикажи знакове размака и табулатора за разлике"
+msgstr "Прикажи знакове размака и табулатора"
 
 #: kdiff3.cpp:816
-#, fuzzy, kde-format
-#| msgid ""
-#| "White\n"
-#| "Characters"
+#, kde-format
 msgctxt "Show whitespace toolbar text."
 msgid ""
 "White\n"
@@ -1670,10 +1539,7 @@ msgid "Show White Space"
 msgstr "Прикажи празнине"
 
 #: kdiff3.cpp:817
-#, fuzzy, kde-format
-#| msgid ""
-#| "White\n"
-#| "Deltas"
+#, kde-format
 msgctxt "Show whitespace changes toolbar text."
 msgid ""
 "White\n"
@@ -1688,10 +1554,7 @@ msgid "Show Line Numbers"
 msgstr "Прикажи бројеве редова"
 
 #: kdiff3.cpp:819
-#, fuzzy, kde-format
-#| msgid ""
-#| "Line\n"
-#| "Numbers"
+#, kde-format
 msgctxt "Show line numbers toolbar text"
 msgid ""
 "Line\n"
@@ -1703,7 +1566,7 @@ msgstr ""
 #: kdiff3.cpp:821
 #, kde-format
 msgid "Automatically Solve Simple Conflicts"
-msgstr "Аутоматски реши једноставне сукобе"
+msgstr "Аутоматски ријеши једноставне сукобе"
 
 #: kdiff3.cpp:822
 #, kde-format
@@ -1718,12 +1581,12 @@ msgstr "Аутоматски стопи по регуларним изразим
 #: kdiff3.cpp:824
 #, kde-format
 msgid "Automatically Solve History Conflicts"
-msgstr "Аутоматски реши сукобе историјата"
+msgstr "Аутоматски ријеши сукобе историјата"
 
 #: kdiff3.cpp:825
 #, kde-format
 msgid "Split Diff At Selection"
-msgstr "Подели разлику на избору"
+msgstr "Подијели разлику на избору"
 
 #: kdiff3.cpp:826
 #, kde-format
@@ -1768,7 +1631,7 @@ msgstr "Преглед Б према Ц"
 #: kdiff3.cpp:836
 #, kde-format
 msgid "Word Wrap Diff Windows"
-msgstr "Прелом речи у прозорима разлика"
+msgstr "Прелом ријечи у прозорима разлика"
 
 #: kdiff3.cpp:837
 #, kde-format
@@ -1783,7 +1646,7 @@ msgstr "Очисти сва ручна поравнања разлика"
 #: kdiff3.cpp:840
 #, kde-format
 msgid "Focus Next Window"
-msgstr "Фокусирај следећи прозор"
+msgstr "Фокусирај сљедећи прозор"
 
 #: kdiff3.cpp:841
 #, kde-format
@@ -1793,17 +1656,15 @@ msgstr "Фокусирај претходни прозор"
 #: kdiff3.cpp:842
 #, kde-format
 msgid "Toggle Split Orientation"
-msgstr "Пребаци оријентацију поделе"
+msgstr "Пребаци оријентацију подјеле"
 
 #: kdiff3.cpp:844
-#, fuzzy, kde-format
-#| msgid "Dir && Text Split Screen View"
+#, kde-format
 msgid "Folder && Text Split Screen View"
-msgstr "Подељени приказ екрана на фасциклу и текст"
+msgstr "Подијељени приказ екрана на фасциклу и текст"
 
 #: kdiff3.cpp:846
-#, fuzzy, kde-format
-#| msgid "Toggle Between Dir && Text View"
+#, kde-format
 msgid "Toggle Between Folder && Text View"
 msgstr "Пребаци приказ фасцикле и текста"
 
@@ -1814,8 +1675,7 @@ msgid "Ready."
 msgstr "Спреман."
 
 #: kdiff3.cpp:912 pdiff.cpp:1541
-#, fuzzy, kde-format
-#| msgid "The merge result hasn't been saved."
+#, kde-format
 msgid "The merge result has not been saved."
 msgstr "Резултат стапања није сачуван."
 
@@ -1832,13 +1692,10 @@ msgstr "Напусти без уписивања"
 #: kdiff3.cpp:923 pdiff.cpp:1552
 #, kde-format
 msgid "Saving the merge result failed."
-msgstr "Уписивање резултата стапања није успело."
+msgstr "Уписивање резултата стапања није успјело."
 
 #: kdiff3.cpp:934 pdiff.cpp:729
-#, fuzzy, kde-format
-#| msgid ""
-#| "You are currently doing a directory merge. Are you sure, you want to "
-#| "abort?"
+#, kde-format
 msgid ""
 "You are currently doing a folder merge. Are you sure, you want to abort?"
 msgstr "Тренутно стапате фасцикле. Желите ли заиста да обуставите ово?"
@@ -1873,13 +1730,12 @@ msgstr "Штампам..."
 #, kde-format
 msgctxt "Status message"
 msgid "Printing page %1 of %2"
-msgstr ""
+msgstr "Штампам страницу %1 од %2"
 
 #: kdiff3.cpp:1185
-#, fuzzy, kde-format
-#| msgid "Selection"
+#, kde-format
 msgid " (Selection)"
-msgstr "Избор"
+msgstr " (избор)"
 
 #: kdiff3.cpp:1214
 #, kde-format
@@ -1911,7 +1767,7 @@ msgstr "&Фајл"
 #: kdiff3_shell.rc:7
 #, kde-format
 msgid "F&older"
-msgstr ""
+msgstr "Ф&асцикла"
 
 #. i18n: ectx: Menu (dir_current_merge_menu)
 #: kdiff3_shell.rc:30
@@ -1927,8 +1783,7 @@ msgstr "Поступак синхронизовања текуће ставке"
 
 #. i18n: ectx: Menu (movement)
 #: kdiff3_shell.rc:50
-#, fuzzy, kde-format
-#| msgid "&Movement"
+#, kde-format
 msgid "M&ovement"
 msgstr "&Кретање"
 
@@ -1940,10 +1795,9 @@ msgstr "Приказ &разлике"
 
 #. i18n: ectx: Menu (merge)
 #: kdiff3_shell.rc:73
-#, fuzzy, kde-format
-#| msgid "Merge"
+#, kde-format
 msgid "M&erge"
-msgstr "Стопи"
+msgstr "&Стапање"
 
 #. i18n: ectx: Menu (window)
 #: kdiff3_shell.rc:95
@@ -1965,24 +1819,23 @@ msgstr "Игнорисано (кориснички дефинисано)."
 #: main.cpp:88
 #, kde-format
 msgid "KDiff3"
-msgstr "&К‑диф3"
+msgstr "К‑диф3"
 
 #: main.cpp:91
 #, kde-format
 msgctxt "Program version info."
 msgid " (64 bit)"
-msgstr ""
+msgstr " (64‑битно)"
 
 #: main.cpp:93
-#, fuzzy, kde-format
-#| msgid "Tool for Comparison and Merge of Files and Directories"
+#, kde-format
 msgid "Tool for Comparison and Merge of Files and Folders"
 msgstr "Алатка за поређење и стапање фајлова и фасцикли"
 
 #: main.cpp:94
 #, kde-format
 msgid "©2002-2014 Joachim Eibl, ©2017 Michael Reeves KF5/Qt5 port"
-msgstr ""
+msgstr "© 2002–2014, Јоахим Ајбл; © 2017, Michael Reeves, пренос на КФ5/КуТ‑5"
 
 #: main.cpp:115
 #, kde-format
@@ -2007,37 +1860,37 @@ msgstr "Излазни фајл, поново. За сагласност са п
 #: main.cpp:120
 #, kde-format
 msgid "No GUI if all conflicts are auto-solvable. (Needs -o file)"
-msgstr "Без ГУИ‑ја ако су сви сукоби решиви аутоматски. Захтева -o fajl."
+msgstr "Без ГУИ‑ја ако су сви сукоби рјешиви аутоматски. Захтијева -o fajl."
 
 #: main.cpp:121
 #, kde-format
 msgid "Ignore --auto and always show GUI."
-msgstr ""
+msgstr "Игнориши --auto и увијек прикажи ГУИ."
 
 #: main.cpp:123 main.cpp:124
 #, kde-format
 msgid "Ignored."
-msgstr ""
+msgstr "Игнорисано."
 
 #: main.cpp:126
 #, kde-format
 msgid "Visible name replacement for input file 1 (base)."
-msgstr "Замена видљивог имена за улазни фајл 1 (базни)."
+msgstr "Замјена видљивог имена за улазни фајл 1 (базни)."
 
 #: main.cpp:127
 #, kde-format
 msgid "Visible name replacement for input file 2."
-msgstr "Замена видљивог имена за улазни фајл 2."
+msgstr "Замјена видљивог имена за улазни фајл 2."
 
 #: main.cpp:128
 #, kde-format
 msgid "Visible name replacement for input file 3."
-msgstr "Замена видљивог имена за улазни фајл 3."
+msgstr "Замјена видљивог имена за улазни фајл 3."
 
 #: main.cpp:129
 #, kde-format
 msgid "Alternative visible name replacement. Supply this once for every input."
-msgstr "Алтернативна замена видљивог имена. Задајте ово једном за сваки улаз."
+msgstr "Алтернативна замјена видљивог имена. Задајте ово једном за сваки улаз."
 
 #: main.cpp:130
 #, kde-format
@@ -2045,18 +1898,18 @@ msgid ""
 "Override a config setting. Use once for every setting. E.g.: --cs "
 "\"AutoAdvance=1\""
 msgstr ""
-"Потисни поставку из поставе. Употребите једном за сваку поставку. Нпр: --cs "
-"\"AutoAdvance=1\""
+"Потисни поставку из поставе. Употријебите једном за сваку поставку. Нпр: --"
+"cs \"AutoAdvance=1\""
 
 #: main.cpp:131
 #, kde-format
 msgid "Show list of config settings and current values."
-msgstr "Наброји поставке и тренутне вредности из поставе."
+msgstr "Наброји поставке и тренутне вриједности из поставе."
 
 #: main.cpp:132
 #, kde-format
 msgid "Use a different config file."
-msgstr "Употреби други поставни фајл."
+msgstr "Употријеби други поставни фајл."
 
 #: main.cpp:135
 #, kde-format
@@ -2076,17 +1929,17 @@ msgstr "Фајл 3 за отварање."
 #: main.cpp:161
 #, kde-format
 msgid "See kdiff3 --help for supported options."
-msgstr ""
+msgstr "Погледајте kdiff3 --help за подржане опције."
 
 #: MergeFileInfos.cpp:398
 #, kde-format
 msgid "Unable to compare non-normal file with normal file."
-msgstr ""
+msgstr "Не могу да упоредим фајл који није нормалан са нормалним фајлом."
 
 #: MergeFileInfos.cpp:421
 #, kde-format
 msgid "Mix of links and normal files."
-msgstr "Мешавина веза и нормалних фајлова."
+msgstr "Мјешавина веза и нормалних фајлова."
 
 #: MergeFileInfos.cpp:429
 #, kde-format
@@ -2104,8 +1957,7 @@ msgid "Date & Size: "
 msgstr "Датум и величина: "
 
 #: MergeFileInfos.cpp:486
-#, fuzzy, kde-format
-#| msgid "Comparing file..."
+#, kde-format
 msgctxt "Status message"
 msgid "Comparing file..."
 msgstr "Упоређујем фајл..."
@@ -2128,37 +1980,37 @@ msgstr "Свуда изабери Ц"
 #: mergeresultwindow.cpp:138
 #, kde-format
 msgid "Choose A for All Unsolved Conflicts"
-msgstr "Изабери А за све нерешене сукобе"
+msgstr "Изабери А за све неријешене сукобе"
 
 #: mergeresultwindow.cpp:139
 #, kde-format
 msgid "Choose B for All Unsolved Conflicts"
-msgstr "Изабери Б за све нерешене сукобе"
+msgstr "Изабери Б за све неријешене сукобе"
 
 #: mergeresultwindow.cpp:140
 #, kde-format
 msgid "Choose C for All Unsolved Conflicts"
-msgstr "Изабери Ц за све нерешене сукобе"
+msgstr "Изабери Ц за све неријешене сукобе"
 
 #: mergeresultwindow.cpp:141
 #, kde-format
 msgid "Choose A for All Unsolved Whitespace Conflicts"
-msgstr "Изабери А за све нерешене сукобе празнина"
+msgstr "Изабери А за све неријешене сукобе празнина"
 
 #: mergeresultwindow.cpp:142
 #, kde-format
 msgid "Choose B for All Unsolved Whitespace Conflicts"
-msgstr "Изабери Б за све нерешене сукобе празнина"
+msgstr "Изабери Б за све неријешене сукобе празнина"
 
 #: mergeresultwindow.cpp:143
 #, kde-format
 msgid "Choose C for All Unsolved Whitespace Conflicts"
-msgstr "Изабери Ц за све нерешене сукобе празнина"
+msgstr "Изабери Ц за све неријешене сукобе празнина"
 
 #: mergeresultwindow.cpp:239
 #, kde-format
 msgid "Number of remaining unsolved conflicts: %1 (of which %2 are whitespace)"
-msgstr "Број преосталих нерешених сукоба: %1 (од чега %2 празнине)."
+msgstr "Број преосталих неријешених сукоба: %1 (од чега сукоба празнина: %2)"
 
 #: mergeresultwindow.cpp:303
 #, kde-format
@@ -2166,8 +2018,8 @@ msgid ""
 "The output has been modified.\n"
 "If you continue your changes will be lost."
 msgstr ""
-"Излаз је измењен.\n"
-"Ако наставите измене ће бити изгубљене."
+"Излаз је измијењен.\n"
+"Ако наставите измјене ће бити изгубљене."
 
 #: mergeresultwindow.cpp:744 pdiff.cpp:605
 #, kde-format
@@ -2199,6 +2051,10 @@ msgid ""
 "Number of unsolved conflicts: %3\n"
 "%4"
 msgstr ""
+"Укупан број сукоба: %1\n"
+"Број аутоматски ријешених сукоба: %2\n"
+"Број неријешених сукоба: %3\n"
+"%4"
 
 #: mergeresultwindow.cpp:770
 #, kde-format
@@ -2221,37 +2077,29 @@ msgid "<Merge Conflict>"
 msgstr "<сукоб стапања>"
 
 #: mergeresultwindow.cpp:2645
-#, fuzzy, kde-format
-#| msgid ""
-#| "Not all conflicts are solved yet.\n"
-#| "File not saved.\n"
+#, kde-format
 msgid ""
 "Not all conflicts are solved yet.\n"
 "File not saved."
 msgstr ""
-"Још нису решени сви сукоби.\n"
-"Фајл није сачуван.\n"
+"Још нису ријешени сви сукоби.\n"
+"Фајл није сачуван."
 
 #: mergeresultwindow.cpp:2647 mergeresultwindow.cpp:2656
-#, fuzzy, kde-format
-#| msgid "Conflicts Left"
+#, kde-format
 msgctxt "Dialog title"
 msgid "Conflicts Left"
 msgstr "Преостали сукоби"
 
 #: mergeresultwindow.cpp:2654
-#, fuzzy, kde-format
-#| msgid ""
-#| "There is a line end style conflict. Please choose the line end style "
-#| "manually.\n"
-#| "File not saved.\n"
+#, kde-format
 msgid ""
 "There is a line end style conflict. Please choose the line end style "
 "manually.\n"
 "File not saved."
 msgstr ""
 "Сукоб у стилу завршетака редова. Изаберите ручно стил завршетка редова.\n"
-"Фајл није сачуван.\n"
+"Фајл није сачуван."
 
 #: mergeresultwindow.cpp:2668
 #, kde-format
@@ -2262,7 +2110,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Прављење резерве није успело. Фајл није сачуван."
+"Прављење резерве није успјело. Фајл није сачуван."
 
 #: mergeresultwindow.cpp:2668 mergeresultwindow.cpp:2684
 #, kde-format
@@ -2274,6 +2122,7 @@ msgstr "Грешка уписивања фајла"
 msgid ""
 "Output file may contain replacement characters for unrecognized code points."
 msgstr ""
+"Излазни фајл може да садржи замјенске знакове за непрепознате кодне тачке."
 
 #: mergeresultwindow.cpp:2684
 #, kde-format
@@ -2281,21 +2130,19 @@ msgid "Error while writing."
 msgstr "Грешка при писању."
 
 #: mergeresultwindow.cpp:2764
-#, fuzzy, kde-format
-#| msgid "Output"
+#, kde-format
 msgid "Output:"
-msgstr "Излаз"
+msgstr "Излаз:"
 
 #: mergeresultwindow.cpp:2777 mergeresultwindow.cpp:2958
 #, kde-format
 msgid "[Modified]"
-msgstr "[измењен]"
+msgstr "[измијењен]"
 
 #: mergeresultwindow.cpp:2784
-#, fuzzy, kde-format
-#| msgid "Encoding for saving"
+#, kde-format
 msgid "Encoding for saving:"
-msgstr "Кодирање за уписивање"
+msgstr "Кодирање за уписивање:"
 
 #: mergeresultwindow.cpp:2792 optiondialog.cpp:787
 #, kde-format
@@ -2319,96 +2166,87 @@ msgstr "Сукоб"
 
 # >! Merge sentence.
 #: mergeresultwindow.cpp:2907
-#, fuzzy, kde-format
-#| msgid "Codec from"
+#, kde-format
 msgid "Codec from A: %1"
-msgstr "Кодирање из"
+msgstr "Кодирање из А: %1"
 
 # >! Merge sentence.
 #: mergeresultwindow.cpp:2909
-#, fuzzy, kde-format
-#| msgid "Codec from"
+#, kde-format
 msgid "Codec from B: %1"
-msgstr "Кодирање из"
+msgstr "Кодирање из Б: %1"
 
 # >! Merge sentence.
 #: mergeresultwindow.cpp:2911
-#, fuzzy, kde-format
-#| msgid "Codec from"
+#, kde-format
 msgid "Codec from C: %1"
-msgstr "Кодирање из"
+msgstr "Кодирање из Ц: %1"
 
 #: mergeresultwindow.cpp:2951
 #, kde-format
 msgid "Select file (not saving yet)"
-msgstr ""
+msgstr "Избор фајла (још без уписивања)"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, OpenDialog)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ProgressDialog)
 #: opendialog.ui:24 progressdialog.ui:23
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Дијалог"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: opendialog.ui:47
-#, fuzzy, kde-format
-#| msgid "B"
+#, kde-format
 msgid "B:"
-msgstr "Б"
+msgstr "Б:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: opendialog.ui:54
-#, fuzzy, kde-format
-#| msgid "A (Base): "
+#, kde-format
 msgid "A (Base):"
-msgstr "А (база): "
+msgstr "А (база):"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: opendialog.ui:61
 #, kde-format
 msgid "Output (Optional):"
-msgstr ""
+msgstr "Излаз (опционо):"
 
-# >! Merge whole string.
-# >> @item:intext
 #. i18n: ectx: property (text), widget (QPushButton, fileSelectC)
 #. i18n: ectx: property (text), widget (QPushButton, fileSelectB)
 #. i18n: ectx: property (text), widget (QPushButton, fileSelectA)
 #. i18n: ectx: property (text), widget (QPushButton, selectOutputFile)
 #: opendialog.ui:75 opendialog.ui:202 opendialog.ui:246 opendialog.ui:257
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File..."
-msgstr "фајл"
+msgstr "Фајл..."
 
 #. i18n: ectx: property (text), widget (QPushButton, swapCopy)
 #: opendialog.ui:107
 #, kde-format
 msgid "Swap/Copy Names..."
-msgstr ""
+msgstr "Размијени/копирај имена..."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: opendialog.ui:129
 #, kde-format
 msgid "C (Optional):"
-msgstr ""
+msgstr "Ц (опционо):"
 
 #. i18n: ectx: property (text), widget (QPushButton, folderSelectB)
 #. i18n: ectx: property (text), widget (QPushButton, folderSelectC)
 #. i18n: ectx: property (text), widget (QPushButton, folderSelectA)
 #. i18n: ectx: property (text), widget (QPushButton, selectOutputFolder)
 #: opendialog.ui:213 opendialog.ui:224 opendialog.ui:235 opendialog.ui:290
-#, fuzzy, kde-format
-#| msgid "Opening files..."
+#, kde-format
 msgid "Folder..."
-msgstr "Отварам фајлове..."
+msgstr "Фасцикла..."
 
 #: optiondialog.cpp:105 optiondialog.cpp:117
 #, kde-format
 msgctxt "No text styling"
 msgid "none"
-msgstr ""
+msgstr "без стила"
 
 #: optiondialog.cpp:107 optiondialog.cpp:119
 #, kde-format
@@ -2418,6 +2256,9 @@ msgid ""
 "\n"
 "Example:"
 msgstr ""
+"Фонт: %1, %2, %3\n"
+"\n"
+"Примјер:"
 
 #: optiondialog.cpp:388
 #, kde-format
@@ -2425,11 +2266,10 @@ msgid "Latin1"
 msgstr "латиница‑1"
 
 #: optiondialog.cpp:398
-#, fuzzy, kde-format
-#| msgid "Change this if non-ASCII characters are not displayed correctly."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Change this if non-ASCII characters are not displayed correctly."
-msgstr "Измените ово ако су не‑аски знакови погрешно приказани."
+msgstr "Измијените ово ако су не‑аски знакови погрешно приказани."
 
 # >> @title:window
 #: optiondialog.cpp:482
@@ -2450,17 +2290,15 @@ msgstr "Фонт уређивача и излаза разлике"
 #: optiondialog.cpp:541
 #, kde-format
 msgid "Application font"
-msgstr ""
+msgstr "Фонт програма"
 
 #: optiondialog.cpp:546
-#, fuzzy, kde-format
-#| msgid "File Save Error"
+#, kde-format
 msgid "File view font"
-msgstr "Грешка уписивања фајла"
+msgstr "Фонт приказа фајла"
 
 #: optiondialog.cpp:565
-#, fuzzy, kde-format
-#| msgid "Color"
+#, kde-format
 msgctxt "Title for color settings page"
 msgid "Color"
 msgstr "Боја"
@@ -2526,8 +2364,7 @@ msgid "Color for manually aligned difference ranges:"
 msgstr "Боја ручно поравнатих опсега разлика:"
 
 #: optiondialog.cpp:685
-#, fuzzy, kde-format
-#| msgid "Directory Comparison View:"
+#, kde-format
 msgid "Folder Comparison View:"
 msgstr "Приказ поређења фасцикли:"
 
@@ -2537,14 +2374,11 @@ msgid "Newest file color:"
 msgstr "Боја најновијег фајла:"
 
 #: optiondialog.cpp:696
-#, fuzzy, kde-format
-#| msgid ""
-#| "Changing this color will only be effective when starting the next "
-#| "directory comparison."
+#, kde-format
 msgid ""
 "Changing this color will only be effective when starting the next folder "
 "comparison."
-msgstr "Измена ове боје ступиће на снагу од првог наредног поређења фасцикли."
+msgstr "Измјена ове боје ступиће на снагу од првог наредног поређења фасцикли."
 
 #: optiondialog.cpp:701
 #, kde-format
@@ -2579,10 +2413,7 @@ msgstr "Tab умеће размаке"
 
 # rewrite-msgid: /generate/insert/
 #: optiondialog.cpp:760
-#, fuzzy, kde-format
-#| msgid ""
-#| "On: Pressing tab generates the appropriate number of spaces.\n"
-#| "Off: A tab character will be inserted."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "On: Pressing tab generates the appropriate number of spaces.\n"
@@ -2602,8 +2433,7 @@ msgid "Auto indentation"
 msgstr "Аутоматско увлачење"
 
 #: optiondialog.cpp:776
-#, fuzzy, kde-format
-#| msgid "On: The indentation of the previous line is used for a new line.\n"
+#, kde-format
 msgctxt "Tool Tip"
 msgid "On: The indentation of the previous line is used for a new line.\n"
 msgstr "Укључено: увлачење претходног реда узима се за нови ред.\n"
@@ -2614,10 +2444,7 @@ msgid "Auto copy selection"
 msgstr "Аутоматско копирање избора"
 
 #: optiondialog.cpp:783
-#, fuzzy, kde-format
-#| msgid ""
-#| "On: Any selection is immediately written to the clipboard.\n"
-#| "Off: You must explicitely copy e.g. via Ctrl-C."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "On: Any selection is immediately written to the clipboard.\n"
@@ -2627,38 +2454,32 @@ msgstr ""
 "Искључено: морате изричито копирати, нпр. помоћу Ctrl+C."
 
 #: optiondialog.cpp:793
-#, fuzzy, kde-format
-#| msgid "Unix"
+#, kde-format
 msgctxt "Unix line ending"
 msgid "Unix"
 msgstr "Уникс"
 
 #: optiondialog.cpp:794
-#, fuzzy, kde-format
-#| msgid "&Window"
+#, kde-format
 msgctxt "Dos/Windows line ending"
 msgid "Dos/Windows"
-msgstr "Про&зор"
+msgstr "ДОС/Виндоуз"
 
 #: optiondialog.cpp:795
-#, fuzzy, kde-format
-#| msgid "Auto Select"
+#, kde-format
 msgctxt "Automatically detected line ending"
 msgid "Autodetect"
-msgstr "Аутоматски изабери"
+msgstr "аутоматско откривање"
 
 #: optiondialog.cpp:798
-#, fuzzy, kde-format
-#| msgid ""
-#| "Sets the line endings for when an edited file is saved.\n"
-#| "DOS/Windows: CR+LF; UNIX: LF; with CR=0D, LF=0A"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Sets the line endings for when an edited file is saved.\n"
 "DOS/Windows: CR+LF; UNIX: LF; with CR=0D, LF=0A"
 msgstr ""
-"Поставља завршетке редова када се измењени фајл сачува.\n"
-"ДОС/Виндоуз CR+LF, Уникс LF, где је CR=0D, LF=0A."
+"Поставља завршетке редова када се измијењени фајл сачува.\n"
+"ДОС/Виндоуз CR+LF, Уникс LF, гдје је CR=0D, LF=0A."
 
 #: optiondialog.cpp:808
 #, kde-format
@@ -2672,17 +2493,12 @@ msgstr "Поставке разликовања"
 
 # >! Merge sentence.
 #: optiondialog.cpp:832
-#, fuzzy, kde-format
-#| msgid "Treat as white space."
+#, kde-format
 msgid "Ignore numbers (treat as white space)"
-msgstr "Третирај као празнине."
+msgstr "Игнориши бројеве (третирај као празнине)"
 
 #: optiondialog.cpp:836
-#, fuzzy, kde-format
-#| msgid ""
-#| "Ignore number characters during line matching phase. (Similar to Ignore "
-#| "white space.)\n"
-#| "Might help to compare files with numeric data."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Ignore number characters during line matching phase. (Similar to Ignore "
@@ -2694,31 +2510,28 @@ msgstr ""
 "Може бити корисно при поређењу фајлова са нумеричким подацима."
 
 #: optiondialog.cpp:840
-#, fuzzy, kde-format
-#| msgid "Treat C/C++ comments like white space."
+#, kde-format
 msgid "Ignore C/C++ comments (treat as white space)"
-msgstr "Третирај Ц/Ц++ коментаре као празнине."
+msgstr "Игнориши Ц/Ц++ коментаре (третирај као празнине)"
 
 #: optiondialog.cpp:843
-#, fuzzy, kde-format
-#| msgid "Treat C/C++ comments like white space."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Treat C/C++ comments like white space."
 msgstr "Третирај Ц/Ц++ коментаре као празнине."
 
 # >! Merge sentence.
 #: optiondialog.cpp:846
-#, fuzzy, kde-format
-#| msgid "Treat as white space."
+#, kde-format
 msgid "Ignore case (treat as white space)"
-msgstr "Третирај као празнине."
+msgstr "Игнориши величину слова (третирај као празнине)"
 
 #: optiondialog.cpp:850
-#, fuzzy, kde-format
-#| msgid "Treat case differences like white space changes. ('a'<=>'A')"
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Treat case differences like white space changes. ('a'<=>'A')"
-msgstr "Третира разлику у величини као промене у празнинама (‘а’ једнако ‘А’)."
+msgstr ""
+"Третира разлику у величини као промјене у празнинама (‘а’ једнако ‘А’)."
 
 #: optiondialog.cpp:853
 #, kde-format
@@ -2726,8 +2539,7 @@ msgid "Preprocessor command:"
 msgstr "Предобрадна наредба:"
 
 #: optiondialog.cpp:858
-#, fuzzy, kde-format
-#| msgid "User defined pre-processing. (See the docs for details.)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid "User defined pre-processing. (See the docs for details.)"
 msgstr "Кориснички дефинисана предобрада. Погледајте документацију за детаље."
@@ -2738,10 +2550,7 @@ msgid "Line-matching preprocessor command:"
 msgstr "Предобрадна наредба за поклапање редова:"
 
 #: optiondialog.cpp:866
-#, fuzzy, kde-format
-#| msgid ""
-#| "This pre-processor is only used during line matching.\n"
-#| "(See the docs for details.)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "This pre-processor is only used during line matching.\n"
@@ -2756,10 +2565,7 @@ msgid "Try hard (slower)"
 msgstr "Потруди се (спорије)"
 
 #: optiondialog.cpp:873
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enables the --minimal option for the external diff.\n"
-#| "The analysis of big files will be much slower."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Enables the --minimal option for the external diff.\n"
@@ -2774,27 +2580,22 @@ msgid "Align B and C for 3 input files"
 msgstr "Поравнај Б и Ц за три улазна фајла"
 
 #: optiondialog.cpp:881
-#, fuzzy, kde-format
-#| msgid ""
-#| "Try to align B and C when comparing or merging three input files.\n"
-#| "Not recommended for merging because merge might get more complicated.\n"
-#| "(Default is off.)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Try to align B and C when comparing or merging three input files.\n"
 "Not recommended for merging because merge might get more complicated.\n"
 "(Default is off.)"
 msgstr ""
-"Покушава да поравна Б и Ц при поређењу или стапању тре улазна фајла.\n"
+"Покушава да поравна Б и Ц при поређењу или стапању три улазна фајла.\n"
 "Није препоручљиво за стапање зато што га може учинити сложенијим.\n"
-"Подразумевано је искључено."
+"Подразумијевано је искључено."
 
 #: optiondialog.cpp:892
-#, fuzzy, kde-format
-#| msgid "Merge"
+#, kde-format
 msgctxt "Settings page"
 msgid "Merge"
-msgstr "Стопи"
+msgstr "Стапање"
 
 #: optiondialog.cpp:893
 #, kde-format
@@ -2807,18 +2608,14 @@ msgid "Auto advance delay (ms):"
 msgstr "Застој аутоматског напредовања (ms):"
 
 #: optiondialog.cpp:922
-#, fuzzy, kde-format
-#| msgid ""
-#| "When in Auto-Advance mode the result of the current selection is shown \n"
-#| "for the specified time, before jumping to the next conflict. Range: "
-#| "0-2000 ms"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "When in Auto-Advance mode the result of the current selection is shown \n"
 "for the specified time, before jumping to the next conflict. Range: 0-2000 ms"
 msgstr ""
 "У режиму аутоматског напредовања резултат текућег избора приказује се \n"
-"задато време пре скока на следећи сукоб. Опсег: 0–2000 ms."
+"задато вријеме прије скока на сљедећи сукоб. Опсег: 0–2000 ms."
 
 #: optiondialog.cpp:926
 #, kde-format
@@ -2826,8 +2623,7 @@ msgid "Show info dialogs"
 msgstr "Приказуј информативне дијалоге"
 
 #: optiondialog.cpp:929
-#, fuzzy, kde-format
-#| msgid "Show a dialog with information about the number of conflicts."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Show a dialog with information about the number of conflicts."
 msgstr "Приказује дијалог са информацијом о броју сукоба."
@@ -2835,7 +2631,7 @@ msgstr "Приказује дијалог са информацијом о бр�
 #: optiondialog.cpp:932
 #, kde-format
 msgid "White space 2-file merge default:"
-msgstr "Подразумевано стапање празнина два фајла:"
+msgstr "Подразумијевано стапање празнина два фајла:"
 
 #: optiondialog.cpp:937 optiondialog.cpp:950
 #, kde-format
@@ -2843,22 +2639,19 @@ msgid "Manual Choice"
 msgstr "Ручни избор"
 
 #: optiondialog.cpp:941 optiondialog.cpp:955
-#, fuzzy, kde-format
-#| msgid ""
-#| "Allow the merge algorithm to automatically select an input for white-"
-#| "space-only changes."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Allow the merge algorithm to automatically select an input for white-space-"
 "only changes."
 msgstr ""
-"Дозвољава алгоритму стапања да аутоматски изабере улаз за измене само у "
+"Дозвољава алгоритму стапања да аутоматски изабере улаз за измјене само у "
 "празнинама."
 
 #: optiondialog.cpp:945
 #, kde-format
 msgid "White space 3-file merge default:"
-msgstr "Подразумевано стапање празнина три фајла:"
+msgstr "Подразумијевано стапање празнина три фајла:"
 
 #: optiondialog.cpp:959
 #, kde-format
@@ -2876,15 +2669,14 @@ msgid "Run regular expression auto merge on merge start"
 msgstr "Аутоматски стопи по регуларном изразу на почетку стапања"
 
 #: optiondialog.cpp:978
-#, fuzzy, kde-format
-#| msgid ""
-#| "Run the merge for auto merge regular expressions\n"
-#| "immediately when a merge starts.\n"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Run the merge for auto merge regular expressions\n"
 "immediately when a merge starts.\n"
-msgstr "Спроводи стапање регуларним изразом чим стапање почне.\n"
+msgstr ""
+"Спроводи стапање регуларним изразом\n"
+"чим стапање почне.\n"
 
 #: optiondialog.cpp:983
 #, kde-format
@@ -2907,8 +2699,7 @@ msgid "History merge sorting"
 msgstr "Ређање у стапању историјата"
 
 #: optiondialog.cpp:1018
-#, fuzzy, kde-format
-#| msgid "Sort version control history by a key."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Sort version control history by a key."
 msgstr "Ређа историјат управљања верзијама по кључу."
@@ -2916,7 +2707,7 @@ msgstr "Ређа историјат управљања верзијама по �
 #: optiondialog.cpp:1028
 #, kde-format
 msgid "History entry start sort key order:"
-msgstr "Редослед ређања за кључеве уноса историјата:"
+msgstr "Редослијед ређања за кључеве уноса историјата:"
 
 #: optiondialog.cpp:1038
 #, kde-format
@@ -2924,8 +2715,7 @@ msgid "Merge version control history on merge start"
 msgstr "Стопи историјат управљања верзијама на почетку стапања"
 
 #: optiondialog.cpp:1041
-#, fuzzy, kde-format
-#| msgid "Run version control history automerge on merge start."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Run version control history auto-merge on merge start."
 msgstr "Аутоматски стапа историјат управљања верзијама на почетку стапања."
@@ -2937,12 +2727,10 @@ msgstr "Највећи број уноса историјата:"
 
 # skip-rule: t-cut
 #: optiondialog.cpp:1049
-#, fuzzy, kde-format
-#| msgid ""
-#| "Cut off after specified number. Use -1 for infinite number of entries."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Cut off after specified number. Use -1 for infinite number of entries."
-msgstr "Одсеца изнад задатог броја. Ставите -1 за неограничен број уноса."
+msgstr "Одсијеца изнад задатог броја. Ставите -1 за неограничен број уноса."
 
 # >> @action:button
 #: optiondialog.cpp:1053
@@ -2956,19 +2744,15 @@ msgid "Irrelevant merge command:"
 msgstr "Наредба при безначајном стапању:"
 
 #: optiondialog.cpp:1063
-#, fuzzy, kde-format
-#| msgid ""
-#| "If specified this script is run after automerge\n"
-#| "when no other relevant changes were detected.\n"
-#| "Called with the parameters: filename1 filename2 filename3"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "If specified this script is run after auto-merge\n"
 "when no other relevant changes were detected.\n"
 "Called with the parameters: filename1 filename2 filename3"
 msgstr ""
-"Ако се зада, ова скрипта се позива кад после аутоматског стапања нема "
-"никаквих преосталих измена.\n"
+"Ако се зада, ова скрипта се позива кад послије аутоматског стапања\n"
+"нема никаквих преосталих измијена.\n"
 "Позива се са аргументима: име‑фајла‑1 име‑фајла‑2 име‑фајла‑3"
 
 #: optiondialog.cpp:1068
@@ -2977,12 +2761,7 @@ msgid "Auto save and quit on merge without conflicts"
 msgstr "Аутоматски сачувај и напусти при стапању без сукоба"
 
 #: optiondialog.cpp:1072
-#, fuzzy, kde-format
-#| msgid ""
-#| "If KDiff3 was started for a file-merge from the command line and all\n"
-#| "conflicts are solvable without user interaction then automatically save "
-#| "and quit.\n"
-#| "(Similar to command line option \"--auto\".)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "If KDiff3 was started for a file-merge from the command line and all\n"
@@ -2990,27 +2769,24 @@ msgid ""
 "quit.\n"
 "(Similar to command line option \"--auto\".)"
 msgstr ""
-"Ако се К‑диф3 покрене из командне линије ради стапања фајлова, и сви сукоби "
-"су разрешиви без интервенисања корисника, тада се аутоматски резултати "
+"Ако се К‑диф3 покрене из командне линије ради стапања фајлова, и сви сукоби\n"
+"су разрјешиви без интервенисања корисника, тада се аутоматски резултати "
 "уписују и програм напушта.\n"
 "Слично опцији командне линије --auto."
 
 #: optiondialog.cpp:1083 optiondialog.cpp:1084
-#, fuzzy, kde-format
-#| msgid "Opening files..."
+#, kde-format
 msgctxt "Tab title label"
 msgid "Folder"
-msgstr "Отварам фајлове..."
+msgstr "Фасцикла"
 
 #: optiondialog.cpp:1104
-#, fuzzy, kde-format
-#| msgid "Recursive directories"
+#, kde-format
 msgid "Recursive folders"
 msgstr "Рекурзивно кроз фасцикле"
 
 #: optiondialog.cpp:1107
-#, fuzzy, kde-format
-#| msgid "Whether to analyze subdirectories or not."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Whether to analyze subfolders or not."
 msgstr "Да ли анализирати потфасцикле."
@@ -3021,11 +2797,7 @@ msgid "File pattern(s):"
 msgstr "Обрасци фајлова:"
 
 #: optiondialog.cpp:1115
-#, fuzzy, kde-format
-#| msgid ""
-#| "Pattern(s) of files to be analyzed. \n"
-#| "Wildcards: '*' and '?'\n"
-#| "Several Patterns can be specified by using the separator: ';'"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Pattern(s) of files to be analyzed. \n"
@@ -3042,11 +2814,7 @@ msgid "File-anti-pattern(s):"
 msgstr "Противобрасци фајлова:"
 
 #: optiondialog.cpp:1126
-#, fuzzy, kde-format
-#| msgid ""
-#| "Pattern(s) of files to be excluded from analysis. \n"
-#| "Wildcards: '*' and '?'\n"
-#| "Several Patterns can be specified by using the separator: ';'"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Pattern(s) of files to be excluded from analysis. \n"
@@ -3058,59 +2826,49 @@ msgstr ""
 "Више образаца наводите са тачка-запетом као раздвајачем."
 
 #: optiondialog.cpp:1131
-#, fuzzy, kde-format
-#| msgid "File-anti-pattern(s):"
+#, kde-format
 msgid "Folder-anti-pattern(s):"
-msgstr "Противобрасци фајлова:"
+msgstr "Противобрасци фасцикли:"
 
 #: optiondialog.cpp:1137
-#, fuzzy, kde-format
-#| msgid ""
-#| "Pattern(s) of files to be excluded from analysis. \n"
-#| "Wildcards: '*' and '?'\n"
-#| "Several Patterns can be specified by using the separator: ';'"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Pattern(s) of folders to be excluded from analysis. \n"
 "Wildcards: '*' and '?'\n"
 "Several Patterns can be specified by using the separator: ';'"
 msgstr ""
-"Обрасци за фајлове које треба искључити из анализе.\n"
+"Обрасци за фасцикле које треба искључити из анализе.\n"
 "Џокери: ‘*’ и ‘?’\n"
 "Више образаца наводите са тачка-запетом као раздвајачем."
 
 #: optiondialog.cpp:1142
-#, fuzzy, kde-format
-#| msgid "Use .cvsignore"
+#, kde-format
 msgid "Use Ignore File"
-msgstr "Користи .cvsignore"
+msgstr "Користи фајл за игнорисање"
 
 #: optiondialog.cpp:1146
-#, fuzzy, kde-format
-#| msgid ""
-#| "Extends the antipattern to anything that would be ignored by CVS.\n"
-#| "Via local \".cvsignore\" files this can be directory specific."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Extends the anti-pattern to anything that would be ignored by source "
 "control.\n"
 "Via local ignore files this can be folder-specific."
 msgstr ""
-"Проширује противобрасце на све што би игнорисао ЦВС.\n"
-"Преко локалних фајлова .cvsignore ово може бити посебно по фасцикли."
+"Проширује противобрасце на све што би игнорисао систем за управљање изворним "
+"кодом.\n"
+"Преко локалних фајлова за игнорисање ово може бити посебно по фасцикли."
 
 #: optiondialog.cpp:1150
-#, fuzzy, kde-format
-#| msgid "Find hidden files and directories"
+#, kde-format
 msgid "Find hidden files and folders"
 msgstr "Пронађи скривене фајлове и фасцикле"
 
 #: optiondialog.cpp:1153
-#, fuzzy, kde-format
-#| msgid "Find hidden files and directories"
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Finds hidden files and folders."
-msgstr "Пронађи скривене фајлове и фасцикле"
+msgstr "Налази скривене фајлове и фасцикле."
 
 #: optiondialog.cpp:1156
 #, kde-format
@@ -3118,10 +2876,7 @@ msgid "Follow file links"
 msgstr "Прати везе фајлова"
 
 #: optiondialog.cpp:1160
-#, fuzzy, kde-format
-#| msgid ""
-#| "On: Compare the file the link points to.\n"
-#| "Off: Compare the links."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "On: Compare the file the link points to.\n"
@@ -3131,22 +2886,18 @@ msgstr ""
 "Искључено: пореди везе."
 
 #: optiondialog.cpp:1164
-#, fuzzy, kde-format
-#| msgid "Follow file links"
+#, kde-format
 msgid "Follow folder links"
-msgstr "Прати везе фајлова"
+msgstr "Прати везе фасцикли"
 
 #: optiondialog.cpp:1168
-#, fuzzy, kde-format
-#| msgid ""
-#| "On: Compare the file the link points to.\n"
-#| "Off: Compare the links."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "On: Compare the folder the link points to.\n"
 "Off: Compare the links."
 msgstr ""
-"Укључено: пореди фајлове на које показују везе.\n"
+"Укључено: пореди фасцикле на које показују везе.\n"
 "Искључено: пореди везе."
 
 #: optiondialog.cpp:1177
@@ -3155,27 +2906,21 @@ msgid "Case sensitive filename comparison"
 msgstr "Поређење имена фајлова разликује величину слова"
 
 #: optiondialog.cpp:1181
-#, fuzzy, kde-format
-#| msgid ""
-#| "The directory comparison will compare files or directories when their "
-#| "names match.\n"
-#| "Set this option if the case of the names must match. (Default for Windows "
-#| "is off, otherwise on.)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "The folder comparison will compare files or folders when their names match.\n"
 "Set this option if the case of the names must match. (Default for Windows is "
 "off, otherwise on.)"
 msgstr ""
-"Поређење фасцикли упоређује фајлове и фасцикле чија се имена поклапају. "
-"Задајте ову опцију имена треба да се поклапају и по величини слова. "
-"Подразумевано је искључено под Виндоузом, иначе је укључено."
+"Поређење фасцикли упоређује фајлове и фасцикле чија се имена поклапају.\n"
+"Задајте ову опцију ако имена треба да се поклапају и по величини слова. "
+"Подразумијевано је искључено под Виндоузом, иначе је укључено."
 
 #: optiondialog.cpp:1185
-#, fuzzy, kde-format
-#| msgid "Unfold All Subdirs"
+#, kde-format
 msgid "Unfold all subfolders on load"
-msgstr "Рашири све потфасцикле"
+msgstr "Рашири све потфасцикле при учитавању"
 
 #: optiondialog.cpp:1189
 #, kde-format
@@ -3184,11 +2929,13 @@ msgid ""
 "On: Unfold all subfolders when starting a folder diff.\n"
 "Off: Leave subfolders folded."
 msgstr ""
+"Укључено: све потфасцикле се рашире на почетку поређења фасцикли.\n"
+"Искључено: потфасцикле остају сажете."
 
 #: optiondialog.cpp:1193
 #, kde-format
 msgid "Skip folder status report"
-msgstr ""
+msgstr "Прескочи извјештај о стању фасцикли"
 
 #: optiondialog.cpp:1197
 #, kde-format
@@ -3197,6 +2944,8 @@ msgid ""
 "On: Do not show the Folder Comparison Status.\n"
 "Off: Show the status dialog on start."
 msgstr ""
+"Укључено: не приказује стање поређења фасцикли.\n"
+"Искључено: приказује дијалог са стањем на почетку."
 
 #: optiondialog.cpp:1201
 #, kde-format
@@ -3209,11 +2958,10 @@ msgid "Binary comparison"
 msgstr "Бинарно поређење"
 
 #: optiondialog.cpp:1208
-#, fuzzy, kde-format
-#| msgid "Binary comparison of each file. (Default)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid "Binary comparison of each file. (Default)"
-msgstr "Бинарно поређење за сваки фајл (подразумевано)."
+msgstr "Бинарно поређење за сваки фајл (подразумијевано)."
 
 #: optiondialog.cpp:1211
 #, kde-format
@@ -3221,10 +2969,7 @@ msgid "Full analysis"
 msgstr "Пуна анализа"
 
 #: optiondialog.cpp:1213
-#, fuzzy, kde-format
-#| msgid ""
-#| "Do a full analysis and show statistics information in extra columns.\n"
-#| "(Slower than a binary comparison, much slower for binary files.)"
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Do a full analysis and show statistics information in extra columns.\n"
@@ -3236,16 +2981,10 @@ msgstr ""
 #: optiondialog.cpp:1217
 #, kde-format
 msgid "Trust the size and modification date (unsafe)"
-msgstr "Веруј величини и датуму измене (несигурно)"
+msgstr "Вјеруј величини и датуму измјене (несигурно)"
 
 #: optiondialog.cpp:1219
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assume that files are equal if the modification date and file length are "
-#| "equal.\n"
-#| "Files with equal contents but different modification dates will appear as "
-#| "different.\n"
-#| "Useful for big directories or slow networks."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Assume that files are equal if the modification date and file length are "
@@ -3254,9 +2993,9 @@ msgid ""
 "different.\n"
 "Useful for big folders or slow networks."
 msgstr ""
-"Претпоставља да су фајлови једнаки ако су им једнаки датуми измене и "
+"Претпоставља да су фајлови једнаки ако су им једнаки датуми измјене и "
 "величине.\n"
-"Фајлови са истим садржајем али различитим датумом измене сматраће се "
+"Фајлови са истим садржајем али различитим датумом измјене сматраће се "
 "различитим.\n"
 "Корисно за велике фасцикле или споре мреже."
 
@@ -3266,16 +3005,11 @@ msgid ""
 "Trust the size and date, but use binary comparison if date does not match "
 "(unsafe)"
 msgstr ""
-"Веруј величини и датуму, али бинарно упореди ако се датум не поклапа "
+"Вјеруј величини и датуму, али бинарно упореди ако се датум не поклапа "
 "(несигурно)"
 
 #: optiondialog.cpp:1226
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assume that files are equal if the modification date and file length are "
-#| "equal.\n"
-#| "If the dates are not equal but the sizes are, use binary comparison.\n"
-#| "Useful for big directories or slow networks."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Assume that files are equal if the modification date and file length are "
@@ -3283,7 +3017,7 @@ msgid ""
 "If the dates are not equal but the sizes are, use binary comparison.\n"
 "Useful for big folders or slow networks."
 msgstr ""
-"Претпоставља да су фајлови једнаки ако су им једнаки датуми измене и "
+"Претпоставља да су фајлови једнаки ако су им једнаки датуми измјене и "
 "величине.\n"
 "Ако датуми нису исти али величина јесте, бинарно упоређује.\n"
 "Корисно за велике фасцикле или споре мреже."
@@ -3291,45 +3025,36 @@ msgstr ""
 #: optiondialog.cpp:1231
 #, kde-format
 msgid "Trust the size (unsafe)"
-msgstr "Веруј величини (несигурно)"
+msgstr "Вјеруј величини (несигурно)"
 
 #: optiondialog.cpp:1233
-#, fuzzy, kde-format
-#| msgid ""
-#| "Assume that files are equal if their file lengths are equal.\n"
-#| "Useful for big directories or slow networks when the date is modified "
-#| "during download."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Assume that files are equal if their file lengths are equal.\n"
 "Useful for big folders or slow networks when the date is modified during "
 "download."
 msgstr ""
-"Претпоставља да су фајлови једнаки ако им једнаке величине.\n"
-"Корисно за велике фасцикле или споре мреже када се датум измени током "
+"Претпоставља да су фајлови једнаки ако су им једнаке величине.\n"
+"Корисно за велике фасцикле или споре мреже када се датум измијени током "
 "преузимања."
 
 #: optiondialog.cpp:1240
-#, fuzzy, kde-format
-#| msgid "Synchronize directories"
+#, kde-format
 msgid "Synchronize folders"
 msgstr "Синхронизуј фасцикле"
 
 #: optiondialog.cpp:1244
-#, fuzzy, kde-format
-#| msgid ""
-#| "Offers to store files in both directories so that\n"
-#| "both directories are the same afterwards.\n"
-#| "Works only when comparing two directories without specifying a "
-#| "destination."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Offers to store files in both folders so that\n"
 "both folders are the same afterwards.\n"
 "Works only when comparing two folders without specifying a destination."
 msgstr ""
-"Нуди да складишти фајлове у обе фасцикле тако да испадну исте после тога.\n"
-"Ради само када се пореде две фасцикле без задавања одредишта."
+"Нуди да складишти фајлове у обије фасцикле\n"
+"тако да испадну исте послије тога.\n"
+"Ради само када се пореде двије фасцикле без задавања одредишта."
 
 #: optiondialog.cpp:1250
 #, kde-format
@@ -3337,10 +3062,7 @@ msgid "White space differences considered equal"
 msgstr "Разлике у празнинама сматрају се једнаким"
 
 #: optiondialog.cpp:1254
-#, fuzzy, kde-format
-#| msgid ""
-#| "If files differ only by white space consider them equal.\n"
-#| "This is only active when full analysis is chosen."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "If files differ only by white space consider them equal.\n"
@@ -3353,14 +3075,10 @@ msgstr ""
 #: optiondialog.cpp:1260
 #, kde-format
 msgid "Copy newer instead of merging (unsafe)"
-msgstr "Копирај новији уместо стапања (несигурно)"
+msgstr "Копирај новији умјесто стапања (несигурно)"
 
 #: optiondialog.cpp:1264
-#, fuzzy, kde-format
-#| msgid ""
-#| "Don't look inside, just take the newer file.\n"
-#| "(Use this only if you know what you are doing!)\n"
-#| "Only effective when comparing two directories."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Do not look inside, just take the newer file.\n"
@@ -3369,7 +3087,7 @@ msgid ""
 msgstr ""
 "Не гледа садржај, само узима новији фајл.\n"
 "Користите ово само ако знате шта радите!\n"
-"Има ефекта само при поређењу две фасцикле."
+"Има ефекта само при поређењу двије фасцикле."
 
 #: optiondialog.cpp:1269
 #, kde-format
@@ -3377,17 +3095,14 @@ msgid "Backup files (.orig)"
 msgstr "Прави резерве фајлова (.orig)"
 
 #: optiondialog.cpp:1273
-#, fuzzy, kde-format
-#| msgid ""
-#| "If a file would be saved over an old file, then the old file\n"
-#| "will be renamed with a '.orig' extension instead of being deleted."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "If a file would be saved over an old file, then the old file\n"
 "will be renamed with a '.orig' extension instead of being deleted."
 msgstr ""
-"Када фајл треба да буде сачуван преко старог фајла, стари фајл бива "
-"преименован са наставком .orig уместо да буде обрисан."
+"Када фајл треба да буде сачуван преко старог фајла, стари фајл\n"
+"бива преименован са наставком .orig умјесто да буде обрисан."
 
 # rewrite-msgid: /Regional/Locale/
 #: optiondialog.cpp:1282 optiondialog.cpp:1283
@@ -3401,24 +3116,20 @@ msgid "Use the same encoding for everything:"
 msgstr "Исто кодирање за све:"
 
 #: optiondialog.cpp:1310
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enable this allows to change all encodings by changing the first only.\n"
-#| "Disable this if different individual settings are needed."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Enable this allows to change all encodings by changing the first only.\n"
 "Disable this if different individual settings are needed."
 msgstr ""
-"Укључивањем овог можете променити сва кодирања променом само првог.\n"
+"Укључивањем овог можете промијенити сва кодирања промјеном само првог.\n"
 "Искључите ово ако поједине поставке треба да буду различите."
 
 # >! Merge sentence.
 #: optiondialog.cpp:1314
-#, fuzzy, kde-format
-#| msgid "Note: Local Encoding is "
+#, kde-format
 msgid "Note: Local Encoding is \"%1\""
-msgstr "Напомена: локално кодирање је "
+msgstr "Напомена: локално кодирање је „%1“"
 
 #: optiondialog.cpp:1318
 #, kde-format
@@ -3426,27 +3137,22 @@ msgid "File Encoding for A:"
 msgstr "Кодирање фајла за А:"
 
 #: optiondialog.cpp:1325
-#, fuzzy, kde-format
-#| msgid ""
-#| "If enabled then Unicode (UTF-16 or UTF-8) encoding will be detected.\n"
-#| "If the file is not Unicode then the selected encoding will be used as "
-#| "fallback.\n"
-#| "(Unicode detection depends on the first bytes of a file.)"
+#, kde-format
 msgid ""
 "If enabled then encoding will be automatically detected.\n"
 "If the file's encoding can not be found automatically then the selected "
 "encoding will be used as fallback.\n"
 "(Unicode detection depends on the first bytes of a file.)"
 msgstr ""
-"Ако је укључено, биће откривана уникодске (УТФ‑16 или УТФ‑8) кодирања.\n"
-"Ако фајл није уникодски изабрано кодирање ће бити употребљено као одступно.\n"
-"Откривање уникода зависи од првих бајтова у фајлу."
+"Ако је укључено, кодирање ће бити аутоматски откривано.\n"
+"Ако кодирање фајла не може да се открије аутоматски, изабрано кодирање ће "
+"бити употријебљено као одступно.\n"
+"(Откривање уникода зависи од првих бајтова у фајлу.)"
 
 #: optiondialog.cpp:1328 optiondialog.cpp:1339 optiondialog.cpp:1350
-#, fuzzy, kde-format
-#| msgid "Auto Select"
+#, kde-format
 msgid "Auto Detect"
-msgstr "Аутоматски изабери"
+msgstr "Аутоматски откриј"
 
 #: optiondialog.cpp:1334
 #, kde-format
@@ -3469,11 +3175,7 @@ msgid "Auto Select"
 msgstr "Аутоматски изабери"
 
 #: optiondialog.cpp:1365
-#, fuzzy, kde-format
-#| msgid ""
-#| "If enabled then the encoding from the input files is used.\n"
-#| "In ambiguous cases a dialog will ask the user to choose the encoding for "
-#| "saving."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "If enabled then the encoding from the input files is used.\n"
@@ -3481,7 +3183,7 @@ msgid ""
 "saving."
 msgstr ""
 "Ако је укључено, узима се кодирање према улазним фајловима.\n"
-"У двосмисленим случајевима издаје се дијалог где корисник бира кодирање за "
+"У двосмисленим случајевима издаје се дијалог гдје корисник бира кодирање за "
 "уписивање."
 
 #: optiondialog.cpp:1368
@@ -3492,19 +3194,16 @@ msgstr "Кодирање фајла за предобрадне фајлове:"
 #: optiondialog.cpp:1380
 #, kde-format
 msgid "Right To Left Language"
-msgstr "Језици здесна улево"
+msgstr "Језици здесна улијево"
 
 #: optiondialog.cpp:1384
-#, fuzzy, kde-format
-#| msgid ""
-#| "Some languages are read from right to left.\n"
-#| "This setting will change the viewer and editor accordingly."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Some languages are read from right to left.\n"
 "This setting will change the viewer and editor accordingly."
 msgstr ""
-"Неки језици се читају здесна улево.\n"
+"Неки језици се читају здесна улијево.\n"
 "Ова поставка прилагођава томе приказивач и уређивач."
 
 #: optiondialog.cpp:1394
@@ -3523,12 +3222,7 @@ msgid "Command line options to ignore:"
 msgstr "Занемари опције командне линије:"
 
 #: optiondialog.cpp:1422
-#, fuzzy, kde-format
-#| msgid ""
-#| "List of command line options that should be ignored when KDiff3 is used "
-#| "by other tools.\n"
-#| "Several values can be specified if separated via ';'\n"
-#| "This will suppress the \"Unknown option\" error."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "List of command line options that should be ignored when KDiff3 is used by "
@@ -3538,7 +3232,7 @@ msgid ""
 msgstr ""
 "Списак опција командне линије које треба занемарити када се К‑диф3 позива "
 "кроз друге алатке.\n"
-"Више вредности можете задати раздвојене тачка-запетом.\n"
+"Више вриједности можете задати раздвојене тачка-запетом.\n"
 "Овим се сузбија грешка „непозната опција“."
 
 #: optiondialog.cpp:1427
@@ -3547,10 +3241,7 @@ msgid "Quit also via Escape key"
 msgstr "Напуштање и преко тастера Esc"
 
 #: optiondialog.cpp:1431
-#, fuzzy, kde-format
-#| msgid ""
-#| "Fast method to exit.\n"
-#| "For those who are used to using the Escape key."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Fast method to exit.\n"
@@ -3572,7 +3263,7 @@ msgstr "Наредба предобраде: "
 #: pdiff.cpp:106
 #, kde-format
 msgid "The following option(s) you selected might change data:\n"
-msgstr "Следеће опције које сте изабрали могу изменити податке:\n"
+msgstr "Сљедеће опције које сте изабрали могу измијенити податке:\n"
 
 #: pdiff.cpp:107
 #, kde-format
@@ -3582,7 +3273,7 @@ msgid ""
 "Do you want to disable these settings or continue with these settings active?"
 msgstr ""
 "\n"
-"Врло вероватно не желите ово приликом стапања.\n"
+"Врло вјероватно не желите ово приликом стапања.\n"
 "Желите ли да искључите ове поставке или да наставите даље са њима?"
 
 #: pdiff.cpp:109
@@ -3602,72 +3293,63 @@ msgstr "Искључи несигурне опције"
 
 # >> @info:progress
 #: pdiff.cpp:136
-#, fuzzy, kde-format
-#| msgid "Loading A"
+#, kde-format
 msgctxt "Status message"
 msgid "Loading A: %1"
-msgstr "Учитавам А"
+msgstr "Учитавам А: %1"
 
 # >> @info:progress
 #: pdiff.cpp:146
-#, fuzzy, kde-format
-#| msgid "Loading B"
+#, kde-format
 msgctxt "Status message"
 msgid "Loading B: %1"
-msgstr "Учитавам Б"
+msgstr "Учитавам Б: %1"
 
 # >> @info:progress
 #: pdiff.cpp:182 pdiff.cpp:222
-#, fuzzy, kde-format
-#| msgid "Diff: A <-> B"
+#, kde-format
 msgctxt "Status message"
 msgid "Diff: A <-> B"
 msgstr "Разликујем А и Б"
 
 # >> @info:progress
 #: pdiff.cpp:188 pdiff.cpp:268 pdiff.cpp:291
-#, fuzzy, kde-format
-#| msgid "Linediff: A <-> B"
+#, kde-format
 msgctxt "Status message"
 msgid "Linediff: A <-> B"
 msgstr "Разликујем редове А и Б"
 
 # >> @info:progress
 #: pdiff.cpp:207
-#, fuzzy, kde-format
-#| msgid "Loading C"
+#, kde-format
 msgctxt "Status message"
 msgid "Loading C: %1"
-msgstr "Учитавам Ц"
+msgstr "Учитавам Ц: %1"
 
 # >> @info:progress
 #: pdiff.cpp:233
-#, fuzzy, kde-format
-#| msgid "Diff: A <-> C"
+#, kde-format
 msgctxt "Status message"
 msgid "Diff: A <-> C"
 msgstr "Разликујем А и Ц"
 
 # >> @info:progress
 #: pdiff.cpp:246
-#, fuzzy, kde-format
-#| msgid "Diff: B <-> C"
+#, kde-format
 msgctxt "Status message"
 msgid "Diff: B <-> C"
 msgstr "Разликујем Б и Ц"
 
 # >> @info:progress
 #: pdiff.cpp:274 pdiff.cpp:296
-#, fuzzy, kde-format
-#| msgid "Linediff: B <-> C"
+#, kde-format
 msgctxt "Status message"
 msgid "Linediff: B <-> C"
 msgstr "Разликујем редове Б и Ц"
 
 # >> @info:progress
 #: pdiff.cpp:280 pdiff.cpp:301
-#, fuzzy, kde-format
-#| msgid "Linediff: A <-> C"
+#, kde-format
 msgctxt "Status message"
 msgid "Linediff: A <-> C"
 msgstr "Разликујем редове А и Ц"
@@ -3676,17 +3358,17 @@ msgstr "Разликујем редове А и Ц"
 #, kde-format
 msgctxt "Error message"
 msgid "Not enough memory to complete request."
-msgstr ""
+msgstr "Нема довољно меморије за довршавање захтјева."
 
 #: pdiff.cpp:332
 #, kde-format
 msgid "An internal error occurred: %1"
-msgstr ""
+msgstr "Дошло је до унутрашње грешке: %1"
 
 #: pdiff.cpp:359
 #, kde-format
 msgid "Too many lines in diff. Skipping file."
-msgstr ""
+msgstr "Превише редова у разлици. Прескачем фајл."
 
 #: pdiff.cpp:607
 #, kde-format
@@ -3699,44 +3381,35 @@ msgid "Files %1 and %2 have equal text, but are not binary equal. \n"
 msgstr "Фајлови %1 и %2 имају исти текст али нису бинарно једнаки.\n"
 
 #: pdiff.cpp:631
-#, fuzzy, kde-format
-#| msgid ""
-#| "Some inputfiles don't seem to be pure textfiles.\n"
-#| "Note that the KDiff3-merge was not meant for binary data.\n"
-#| "Continue at your own risk."
+#, kde-format
 msgid ""
 "Some input files do not seem to be pure text files.\n"
 "Note that the KDiff3 merge was not meant for binary data.\n"
 "Continue at your own risk."
 msgstr ""
 "Изгледа да неки улазни фајлови нису чисто текстуални.\n"
-"Имајте на уму да стапање у К‑диф3 није намењено бинарним подацима.\n"
+"Имајте на уму да стапање у К‑диф3 није намијењено бинарним подацима.\n"
 "Наставите на сопствену одговорност."
 
 #: pdiff.cpp:641
 #, kde-format
 msgid ", B"
-msgstr ""
+msgstr ", Б"
 
 #: pdiff.cpp:643
 #, kde-format
 msgid ", C"
-msgstr ""
+msgstr ", Ц"
 
 #: pdiff.cpp:645
-#, fuzzy, kde-format
-#| msgid ""
-#| "Some input characters could not be converted to valid unicode.\n"
-#| "You might be using the wrong codec. (e.g. UTF-8 for non UTF-8 files).\n"
-#| "Don't save the result if unsure. Continue at your own risk.\n"
-#| "Affected input files are in %1."
+#, kde-format
 msgid ""
 "Some input characters could not be converted to valid unicode.\n"
 "You might be using the wrong codec. (e.g. UTF-8 for non UTF-8 files).\n"
 "Do not save the result if unsure. Continue at your own risk.\n"
 "Affected input files are in %1."
 msgstr ""
-"Неке улазни знакови не могу да се претворе у уникод.\n"
+"Неки улазни знакови не могу да се претворе у уникод.\n"
 "Можда сте изабрали погрешно кодирање (нпр. УТФ‑8 за не‑УТФ‑8 фајлове).\n"
 "Не уписујте резултат ако нисте сигурни. Наставите на сопствену одговорност.\n"
 "Погођени улазни фајлови налазе се у %1."
@@ -3759,7 +3432,7 @@ msgstr "Отварам фајлове..."
 #: pdiff.cpp:917
 #, kde-format
 msgid "Cutting selection..."
-msgstr "Исецам изабрано..."
+msgstr "Исијецам изабрано..."
 
 #: pdiff.cpp:924
 #, kde-format
@@ -3774,23 +3447,22 @@ msgstr "Умећем садржај клипборда..."
 #: pdiff.cpp:1018
 #, kde-format
 msgid "Ok"
-msgstr ""
+msgstr "У реду"
 
 #: pdiff.cpp:1034
-#, fuzzy, kde-format
-#| msgid "Go to Last Delta"
+#, kde-format
 msgid "Go to Line"
-msgstr "Иди на последњу делту"
+msgstr "Одлазак на ред"
 
 #: pdiff.cpp:1304
 #, kde-format
 msgid "Word wrap (Cancel disables word wrap)"
-msgstr ""
+msgstr "Преламам ријечи („Одустани“ искључује прелом ријечи)"
 
 #: pdiff.cpp:1304
 #, kde-format
 msgid "Calculating max width for horizontal scrollbar"
-msgstr ""
+msgstr "Рачунам највећу ширину за водоравну клизачку траку"
 
 #: pdiff.cpp:1543
 #, kde-format
@@ -3831,7 +3503,7 @@ msgstr "&Одустани"
 #: smalldialogs.cpp:81 smalldialogs.cpp:82 smalldialogs.cpp:83
 #, kde-format
 msgid "Swap %1<->%2"
-msgstr "Размени %1 и %2"
+msgstr "Размијени %1 и %2"
 
 #: smalldialogs.cpp:84 smalldialogs.cpp:85 smalldialogs.cpp:86
 #, kde-format
@@ -3841,7 +3513,7 @@ msgstr "Копирај %1 у излаз"
 #: smalldialogs.cpp:87 smalldialogs.cpp:88 smalldialogs.cpp:89
 #, kde-format
 msgid "Swap %1<->Output"
-msgstr "Размени %1 и излаз"
+msgstr "Размијени %1 и излаз"
 
 #: smalldialogs.cpp:108
 #, kde-format
@@ -3849,15 +3521,14 @@ msgid "Configure..."
 msgstr "Подеси..."
 
 #: smalldialogs.cpp:161
-#, fuzzy, kde-format
-#| msgid "Opening files..."
+#, kde-format
 msgid "Open Folder"
-msgstr "Отварам фајлове..."
+msgstr "Отварање фасцикле"
 
 #: smalldialogs.cpp:162
 #, kde-format
 msgid "Select Output File"
-msgstr ""
+msgstr "Избор излазног фајла"
 
 #: smalldialogs.cpp:309
 #, kde-format
@@ -3887,7 +3558,7 @@ msgstr "Претражи Ц"
 #: smalldialogs.cpp:334
 #, kde-format
 msgid "Search output"
-msgstr "Излаз претраге"
+msgstr "Претражи излаз"
 
 #: smalldialogs.cpp:341
 #, kde-format
@@ -3902,11 +3573,10 @@ msgstr "Проба регуларних израза"
 #: smalldialogs.cpp:380
 #, kde-format
 msgid "Example auto merge line:"
-msgstr "Пример реда за аутоматско стапање:"
+msgstr "Примјер реда за аутоматско стапање:"
 
 #: smalldialogs.cpp:382
-#, fuzzy, kde-format
-#| msgid "To test auto merge, copy a line as used in your files."
+#, kde-format
 msgctxt "Tool Tip"
 msgid "To test auto merge, copy a line as used in your files."
 msgstr ""
@@ -3920,58 +3590,52 @@ msgstr "Резултат поклапања:"
 #: smalldialogs.cpp:407
 #, kde-format
 msgid "Example history start line (with leading comment):"
-msgstr "Пример почетног реда историјата (са водећим коментаром):"
+msgstr "Примјер почетног реда историјата (са водећим коментаром):"
 
 #: smalldialogs.cpp:409
-#, fuzzy, kde-format
-#| msgid ""
-#| "Copy a history start line as used in your files,\n"
-#| "including the leading comment."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Copy a history start line as used in your files,\n"
 "including the leading comment."
 msgstr ""
-"Копирајте почетни ред историјата какав се налази у фајловима, укључујући и "
-"водећи коментар."
+"Копирајте почетни ред историјата какав се налази у фајловима,\n"
+"укључујући и водећи коментар."
 
 #: smalldialogs.cpp:435
 #, kde-format
 msgid "History sort key order:"
-msgstr "Редослед ређања кључева историјата:"
+msgstr "Редослијед ређања кључева историјата:"
 
 #: smalldialogs.cpp:443
 #, kde-format
 msgid "Example history entry start line (without leading comment):"
-msgstr "Пример почетног реда ставке историјата (без водећег коментара):"
+msgstr "Примјер почетног реда ставке историјата (без водећег коментара):"
 
 #: smalldialogs.cpp:445
-#, fuzzy, kde-format
-#| msgid ""
-#| "Copy a history entry start line as used in your files,\n"
-#| "but omit the leading comment."
+#, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "Copy a history entry start line as used in your files,\n"
 "but omit the leading comment."
 msgstr ""
-"Копирајте почетни ред ставке историјата какав се налази у фајловима, али "
-"изостављајући водећи коментар."
+"Копирајте почетни ред ставке историјата какав се налази у фајловима,\n"
+"али изостављајући водећи коментар."
 
 #: smalldialogs.cpp:459
 #, kde-format
 msgid "Sort key result:"
-msgstr "Резултат ређања кључева:"
+msgstr "Резултат кључа ређања:"
 
 #: smalldialogs.cpp:509 smalldialogs.cpp:521 smalldialogs.cpp:542
 #, kde-format
 msgid "Match success."
-msgstr "Поклапање је успело."
+msgstr "Поклапање је успјело."
 
 #: smalldialogs.cpp:513 smalldialogs.cpp:525 smalldialogs.cpp:548
 #, kde-format
 msgid "Match failed."
-msgstr "Поклапање није успело."
+msgstr "Поклапање није успјело."
 
 #: smalldialogs.cpp:532
 #, kde-format
@@ -3981,7 +3645,7 @@ msgstr "Не поклапају се отворене и затворене за
 #: SourceData.cpp:149
 #, kde-format
 msgid "Writing clipboard data to temp file failed."
-msgstr "Уписивање података из клипборда у привремени фајл није успело."
+msgstr "Уписивање података из клипборда у привремени фајл није успјело."
 
 #: SourceData.cpp:154
 #, kde-format
@@ -3989,21 +3653,20 @@ msgid "From Clipboard"
 msgstr "Из клипборда"
 
 #: SourceData.cpp:344
-#, fuzzy, kde-format
-#| msgid "Mix of links and normal files."
+#, kde-format
 msgid "%1 is not a normal file."
-msgstr "Мешавина веза и нормалних фајлова."
+msgstr "%1 није нормалан фајл."
 
 #: SourceData.cpp:381
 #, kde-format
 msgctxt "Error message. %1 = filepath"
 msgid "File %1 too large to process. Skipping."
-msgstr ""
+msgstr "Фајл %1 је превелик за обраду. Прескачем."
 
 #: SourceData.cpp:410
 #, kde-format
 msgid "    Temp file is: %1"
-msgstr ""
+msgstr "    Привремени фајл је: %1"
 
 #: SourceData.cpp:448
 #, kde-format
@@ -4014,7 +3677,7 @@ msgid ""
 "\n"
 "The preprocessing command will be disabled now."
 msgstr ""
-"Изгледа да је предобрада пропала. Проверите ову наредбу:\n"
+"Изгледа да је предобрада пропала. Провјерите ову наредбу:\n"
 "\n"
 "  %1\n"
 "\n"
@@ -4029,18 +3692,17 @@ msgid ""
 "\n"
 "The line-matching-preprocessing command will be disabled now."
 msgstr ""
-"Изгледа да је предобрада поклапања редова пропала. Проверите ову наредбу:\n"
+"Изгледа да је предобрада поклапања редова пропала. Провјерите ову наредбу:\n"
 "\n"
 "  %1\n"
 "\n"
 "Предобрада поклапања редова сада ће бити деактивирана."
 
 #: SourceData.cpp:517
-#, fuzzy, kde-format
-#| msgid "Reading file: %1"
+#, kde-format
 msgctxt "Read error message. %1 = filepath"
 msgid "Failed to read file: %1"
-msgstr "Читам фајл: %1"
+msgstr "Не могу да прочитам фајл: %1"
 
 # >> @info:tooltip
 #: StandardMenus.cpp:18
@@ -4057,13 +3719,13 @@ msgstr "Учитај поново"
 #: StandardMenus.cpp:23
 #, kde-format
 msgid "Saves the merge result. All conflicts must be solved!"
-msgstr "Уписује резултат стапања. Сви сукоби морају бити разрешени."
+msgstr "Уписује резултат стапања. Сви сукоби морају бити разријешени."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:25
 #, kde-format
 msgid "Saves the current document as..."
-msgstr "Уписује текуће документе под именом."
+msgstr "Уписује текући документ под именом."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:28
@@ -4080,25 +3742,25 @@ msgstr "Напушта програм."
 #: StandardMenus.cpp:35
 #, kde-format
 msgid "Undo last action."
-msgstr ""
+msgstr "Опозива посљедњу радњу."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:39
 #, kde-format
 msgid "Cuts the selected section and puts it to the clipboard"
-msgstr "Исеца изабрани одељак и ставља га у клипборд."
+msgstr "Исијеца изабрани одјељак и ставља га у клипборд."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:42
 #, kde-format
 msgid "Copies the selected section to the clipboard"
-msgstr "Копира изабрани одељак у клипборд."
+msgstr "Копира изабрани одјељак у клипборд."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:44
 #, kde-format
 msgid "Pastes the clipboard contents to current position"
-msgstr "Налепљује садржај клипборда на тренутном положају."
+msgstr "Наљепљује садржај клипборда на тренутном положају."
 
 # >> @info:tooltip
 #: StandardMenus.cpp:47
@@ -4107,154 +3769,21 @@ msgid "Select everything in current window"
 msgstr "Изабира све у текућем прозору."
 
 #: Utils.cpp:73
-#, fuzzy, kde-format
-#| msgid "Expecting space after closing apostroph."
+#, kde-format
 msgid "Expecting space after closing quote."
-msgstr "Очекиван размак после затвореног апострофа."
+msgstr "Очекиван размак послије затвореног наводника."
 
 #: Utils.cpp:76
 #, kde-format
 msgid "Unmatched quote."
-msgstr ""
+msgstr "Неупарен наводник."
 
 #: Utils.cpp:85
-#, fuzzy, kde-format
-#| msgid "Unexpected apostroph within argument."
+#, kde-format
 msgid "Unexpected quote character within argument."
-msgstr "Неочекиван апостроф унутар аргумента."
+msgstr "Неочекиван наводник унутар аргумента."
 
 #: Utils.cpp:92
 #, kde-format
 msgid "No program specified."
 msgstr "Наредба није задата."
-
-#, fuzzy
-#~| msgid "Opening files..."
-#~ msgctxt ""
-#~ msgid "Open File"
-#~ msgstr "Отварам фајлове..."
-
-#~ msgid "Dest"
-#~ msgstr "Одредиште"
-
-#~ msgid "Unicode"
-#~ msgstr "уникод"
-
-#, fuzzy
-#~| msgid "Severe Internal Error"
-#~ msgid "Severe Internal Error."
-#~ msgstr "Озбиљна унутрашња грешка"
-
-#, fuzzy
-#~| msgid "Severe Internal Error"
-#~ msgid "Severe Internal Error.: "
-#~ msgstr "Озбиљна унутрашња грешка"
-
-#~ msgid "A"
-#~ msgstr "А"
-
-#~ msgid "C"
-#~ msgstr "Ц"
-
-#~ msgid "Toggling toolbar..."
-#~ msgstr "Пребацујем траку алатки..."
-
-#, fuzzy
-#~| msgid "KDiff3Part"
-#~ msgid "KDiff3 Part"
-#~ msgstr "К‑диф3 део"
-
-#~ msgid "Joachim Eibl"
-#~ msgstr "Јоахим Ајбл"
-
-#, fuzzy
-#~| msgid "Couldn't find files for comparison."
-#~ msgid "Could not find files for comparison."
-#~ msgstr "Не могу да нађем фајлове за поређење."
-
-#~ msgid "&KDiff3"
-#~ msgstr "&К‑диф3"
-
-#~ msgid "Configure KDiff3"
-#~ msgstr "Подеси К‑диф3"
-
-#~ msgid ""
-#~ "Could not initialize the KDiff3 part.\n"
-#~ "This usually happens due to an installation problem. Please read the "
-#~ "README-file in the source package for details."
-#~ msgstr ""
-#~ "Не могу да припремим К‑диф3 део.\n"
-#~ "Ово је обично проблем у инсталацији. Прочитајте фајл ‘README’ из изворног "
-#~ "пакета за више детаља."
-
-#, fuzzy
-#~| msgid "Don't solve conflicts automatically. (For compatibility...)"
-#~ msgid "Do not solve conflicts automatically."
-#~ msgstr "Не решавај сукобе аутоматски. За сагласност..."
-
-#~ msgid ""
-#~ "A version control history entry consists of several lines.\n"
-#~ "Specify the regular expression to detect the first line (without the "
-#~ "leading comment).\n"
-#~ "Use parentheses to group the keys you want to use for sorting.\n"
-#~ "If left empty, then KDiff3 assumes that empty lines separate history "
-#~ "entries.\n"
-#~ "See the documentation for details."
-#~ msgstr ""
-#~ "Унос у историјату управљања верзијама чини неколико редова.\n"
-#~ "Задајте регуларни израз за откривање првог реда (без водећег коментара).\n"
-#~ "Користите заграде да групишете кључеве по којима ће се ређати.\n"
-#~ "Ако се остави празно, К‑диф3 узима да су уноси историјата раздвојени "
-#~ "празним редовима.\n"
-#~ "Детаље потражите у документацији."
-
-#~ msgid ""
-#~ "Each pair of parentheses used in the regular expression for the history "
-#~ "start entry\n"
-#~ "groups a key that can be used for sorting.\n"
-#~ "Specify the list of keys (that are numbered in order of occurrence\n"
-#~ "starting with 1) using ',' as separator (e.g. \"4,5,6,1,2,3,7\").\n"
-#~ "If left empty, then no sorting will be done.\n"
-#~ "See the documentation for details."
-#~ msgstr ""
-#~ "Сваки пар заграда употребљен у регуларном изразу за почетак уноса "
-#~ "историјата групише кључ који може послужити за ређање.\n"
-#~ "Задајте списак кључева (нумерисаних по реду појављивања почев од 1) са "
-#~ "запетом као раздвајачем (нпр. „4,5,6,1,2,3,7“).\n"
-#~ "Ако се остави празно, ређање се не спроводи.\n"
-#~ "Детаље потражите у документацији."
-
-#~ msgid ""
-#~ "Regular expression for lines where KDiff3 should automatically choose one "
-#~ "source.\n"
-#~ "When a line with a conflict matches the regular expression then\n"
-#~ "- if available - C, otherwise B will be chosen."
-#~ msgstr ""
-#~ "Регуларни израз за редове где К‑диф3 треба да аутоматски изабере један од "
-#~ "извора. Кад регуларни израз поклопи ред са сукобом бира се Ц ако га има, "
-#~ "иначе Б."
-
-# literal-segment: Log
-#~ msgid ""
-#~ "Regular expression for the start of the version control history entry.\n"
-#~ "Usually this line contains the \"$Log$\" keyword.\n"
-#~ "Default value: \".*\\$Log.*\\$.*\""
-#~ msgstr ""
-#~ "Регуларни израз за почетак уноса у историјату управљања верзијама.\n"
-#~ "Овај ред обично садржи кључну реч „$Log$“.\n"
-#~ "Подразумевана вредност је „.*\\$Log.*\\$.*“."
-
-#~ msgid "Auto Detect Unicode"
-#~ msgstr "Аутоматски откриј уникод"
-
-# >> @info:progress
-#~ msgid "Loading A"
-#~ msgstr "Учитавам А"
-
-# >> @info:progress
-#~ msgid "Loading B"
-#~ msgstr "Учитавам Б"
-
-# >> @info:progress
-#~ msgid "Loading C"
-#~ msgstr "Учитавам Ц"
