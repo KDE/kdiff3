@@ -184,7 +184,7 @@ FileAccess& FileAccess::operator=(FileAccess&& b) noexcept
     if(&b == this) return *this;
 
     mJobHandler.reset(b.mJobHandler.release());
-    if (mJobHandler) mJobHandler->setFileAccess(this);
+    if(mJobHandler) mJobHandler->setFileAccess(this);
 
     m_pParent = b.m_pParent;
     m_url = b.m_url;
