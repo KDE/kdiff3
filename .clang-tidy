@@ -1,7 +1,9 @@
 ---
-Checks:          '-clang-analyzer-optin.cplusplus.VirtualCall,-clang-analyzer-optin.performance.Padding,
+Checks:          '-clang-analyzer-optin.cplusplus.VirtualCall,     -clang-analyzer-optin.performance.Padding,
                     readability-delete-*,readability-misleading-*,readability-non-const-parameter,readability-redundant-*,
-                    -readability-redundant-inline-specifier, -readability-redundant-access-specifiers,readability-simplify-*,readability-static-*,
+                    -readability-redundant-inline-specifier, -readability-redundant-access-specifiers,      -readability-redundant-nested-if,
+                    readability-simplify-*,
+                    readability-static-*,
                     modernize-use-equals-delete, modernize-use-default-member-init, modernize-use-equals-default, modernize-use-override, modernize-redundant-void-arg, modernize-use-noexcept,
                     misc-redundant-expression, misc-misplaced-const,misc-unused*,-bugprone-macro-parentheses, -bugprone-suspicious-include, -bugprone-branch-clone, -performance-no-automatic-move'
 WarningsAsErrors: ''
