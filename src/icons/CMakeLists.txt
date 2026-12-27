@@ -13,7 +13,7 @@ set(KDIFF3_PNG_ICONS
 
 set(KDIFF3_ICONS
      ${KDIFF3_PNG_ICONS}
-     icons/sc-apps-kdiff3.svgz
+     icons/sc-apps-kdiff3.svg
 )
 
 # add icons to application sources, to have them bundled -- must be in same scope as src/CMakeLists.txt
