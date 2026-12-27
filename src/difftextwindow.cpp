@@ -354,8 +354,8 @@ void DiffTextWindow::setupConnections(const KDiff3App* app)
 
     chk_connect_a(this, &DiffTextWindow::statusBarMessage, app, &KDiff3App::slotStatusMsg);
 
-    chk_connect_a(app, &KDiff3App::showWhiteSpaceToggled, this, static_cast<void (DiffTextWindow::*)(void)>(&DiffTextWindow::update));
-    chk_connect_a(app, &KDiff3App::showLineNumbersToggled, this, static_cast<void (DiffTextWindow::*)(void)>(&DiffTextWindow::update));
+    chk_connect_a(app, &KDiff3App::showWhiteSpaceToggled, this, static_cast<void (DiffTextWindow::*)()>(&DiffTextWindow::update));
+    chk_connect_a(app, &KDiff3App::showLineNumbersToggled, this, static_cast<void (DiffTextWindow::*)()>(&DiffTextWindow::update));
     chk_connect_a(app, &KDiff3App::doRefresh, this, &DiffTextWindow::slotRefresh);
     chk_connect_a(app, &KDiff3App::selectAll, this, &DiffTextWindow::slotSelectAll);
     chk_connect_a(app, &KDiff3App::copy, this, &DiffTextWindow::slotCopy);
