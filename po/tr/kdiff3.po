@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: extragear-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-24 02:41+0000\n"
-"PO-Revision-Date: 2026-12-05 21:31+0300\n"
+"PO-Revision-Date: 2026-12-30 00:12+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -115,7 +115,7 @@ msgstr ""
 #: diff.cpp:1596 diff.cpp:1612
 #, kde-format
 msgid "Severe Internal Error"
-msgstr "Ciddi Dahili Hata"
+msgstr "Ciddi Dâhilî Hata"
 
 #: difftextwindow.cpp:641
 #, kde-format
@@ -129,17 +129,15 @@ msgstr "Dosya %1: Satır kullanılamıyor"
 
 #: difftextwindow.cpp:1971
 #, fuzzy, kde-format
-#| msgid "Encoding:"
 msgctxt "@label:textbox Encoding for text"
 msgid "Encoding:"
 msgstr "Kodlama:"
 
 #: difftextwindow.cpp:1975
-#, fuzzy, kde-format
-#| msgid "Line end style:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Line end style:"
-msgstr "Satır ve biçim:"
+msgstr "Satır sonu stili:"
 
 #: difftextwindow.cpp:2000
 #, kde-format
@@ -148,38 +146,33 @@ msgstr "A (Temel)"
 
 #: difftextwindow.cpp:2002
 #, fuzzy, kde-format
-#| msgid "Encoding: %1"
 msgctxt "@label:textbox Encoding for text, %1 = encoding name"
 msgid "Encoding: %1"
 msgstr "Kodlama: %1"
 
 #: difftextwindow.cpp:2003
 #, fuzzy, kde-format
-#| msgid "DOS"
 msgctxt "@item:intext line ending type"
 msgid "DOS"
 msgstr "DOS"
 
 #: difftextwindow.cpp:2003
 #, fuzzy, kde-format
-#| msgid "Unix"
 msgctxt "@item:intext line ending type"
 msgid "Unix"
 msgstr "Unix"
 
 #: difftextwindow.cpp:2003
-#, fuzzy, kde-format
-#| msgid "Line end style: %1"
+#, kde-format
 msgctxt "@label:textbox %1 = line ending style"
 msgid "Line end style: %1"
-msgstr "Satır sonu biçemi: %1"
+msgstr "Satır sonu stili: %1"
 
 #: difftextwindow.cpp:2004
 #, fuzzy, kde-format
-#| msgid "Unknown"
 msgctxt "@item:intext line ending style not recognized"
 msgid "Unknown"
-msgstr "Bilinmiyor"
+msgstr "Bilinmeyen"
 
 #: difftextwindow.cpp:2032 kdiff3.cpp:1056
 #, kde-format
@@ -250,19 +243,19 @@ msgstr "A ve B’yi Sil"
 #, kde-format
 msgctxt "Operation column message"
 msgid "Merge to A"
-msgstr "A ile Birleştir"
+msgstr "A’ya Birleştir"
 
 #: directorymergewindow.cpp:434
 #, kde-format
 msgctxt "Operation column message"
 msgid "Merge to B"
-msgstr "B ile Birleştir"
+msgstr "B’ye Birleştir"
 
 #: directorymergewindow.cpp:437
 #, kde-format
 msgctxt "Operation column message"
 msgid "Merge to A & B"
-msgstr "A ve B ile Birleştir"
+msgstr "A ve B’ye Birleştir"
 
 #: directorymergewindow.cpp:449
 #, kde-format
@@ -280,7 +273,7 @@ msgstr "Birleştir"
 #, kde-format
 msgctxt "Operation column message (File merge)"
 msgid "Merge (manual)"
-msgstr "Birleştir (el ile)"
+msgstr "Birleştir (Elle)"
 
 #: directorymergewindow.cpp:456
 #, kde-format
@@ -370,13 +363,13 @@ msgstr "Çözülmüş"
 #, kde-format
 msgctxt "Column title"
 msgid "Nonwhite"
-msgstr "Beyaz değil"
+msgstr "Boşluk Dışı"
 
 #: directorymergewindow.cpp:544
 #, kde-format
 msgctxt "Column title"
 msgid "White"
-msgstr "Beyaz"
+msgstr "Boşluk"
 
 #: directorymergewindow.cpp:691
 #, kde-format
@@ -498,16 +491,16 @@ msgid ""
 "Number of equal files: %2\n"
 "Number of different files: %3"
 msgstr ""
-"Klasör Karşılaştırma durumu\n"
+"Klasör Karşılaştırma Durumu\n"
 "\n"
 "Alt klasörlerin sayısı: %1\n"
 "Eşdeğer dosyaların sayısı: %2\n"
-"Ayrımlı dosyaların sayısı: %3"
+"Farklı dosyaların sayısı: %3"
 
 #: directorymergewindow.cpp:982
 #, kde-format
 msgid "Number of manual merges: %1"
-msgstr "El ile birleştirmelerin sayısı: %1"
+msgstr "Elle birleştirmelerin sayısı: %1"
 
 #: directorymergewindow.cpp:1254
 #, kde-format
@@ -733,7 +726,7 @@ msgstr "elle birleştir( %1, %2, %3 → %4)"
 #, kde-format
 msgid ""
 "     Note: After a manual merge the user should continue by pressing F7."
-msgstr "     Not: El ile birleştirmeden sonra kullanıcı F7 ile sürdürmelidir."
+msgstr "     Not: Elle birleştirmeden sonra kullanıcı F7 ile sürdürmelidir."
 
 #: directorymergewindow.cpp:2551
 #, kde-format
@@ -796,7 +789,6 @@ msgstr "Klasör oluşturulması sırasında hata oluştu."
 #: directorymergewindow.cpp:2725 directorymergewindow.cpp:2807
 #: directorymergewindow.cpp:2838
 #, fuzzy, kde-format
-#| msgid "Dest: "
 msgctxt "@label:textbox"
 msgid "Dest: "
 msgstr "Hedef: "
@@ -904,7 +896,7 @@ msgstr "Klasör Birleştirmesini Başlat/Sürdür"
 #: directorymergewindow.cpp:2956
 #, kde-format
 msgid "Run Operation for Current Item"
-msgstr "Geçerli Öge için İşlemi Başlat"
+msgstr "Geçerli Öge için İşlemi Çalıştır"
 
 #: directorymergewindow.cpp:2957
 #, kde-format
@@ -928,12 +920,12 @@ msgstr ""
 #: directorymergewindow.cpp:2959
 #, kde-format
 msgid "Fold All Subfolders"
-msgstr "Tüm alt klasörleri kapat"
+msgstr "Tüm Alt Klasörleri Kapat"
 
 #: directorymergewindow.cpp:2960
 #, kde-format
 msgid "Unfold All Subfolders"
-msgstr "Tüm alt klasörleri aç"
+msgstr "Tüm Alt Klasörleri Aç"
 
 #: directorymergewindow.cpp:2961
 #, kde-format
@@ -960,7 +952,7 @@ msgstr "Tüm Ögeler için C’yi Seç"
 #: directorymergewindow.cpp:2967
 #, kde-format
 msgid "Auto-Choose Operation for All Items"
-msgstr "Tüm Ögeler için Kendiliğinden Seçim İşlemi"
+msgstr "Tüm Ögeler için İşlemi Kendiliğinden Seç"
 
 #: directorymergewindow.cpp:2968
 #, kde-format
@@ -1033,12 +1025,12 @@ msgstr ""
 #: directorymergewindow.cpp:2981
 #, kde-format
 msgid "Compare Explicitly Selected Files"
-msgstr "Seçilen Dosyaları Karşılaştır"
+msgstr "Açıkça Seçilen Dosyaları Karşılaştır"
 
 #: directorymergewindow.cpp:2982
 #, kde-format
 msgid "Merge Explicitly Selected Files"
-msgstr "Seçilen Dosyaları Birleştir"
+msgstr "Açıkça Seçilen Dosyaları Birleştir"
 
 #: directorymergewindow.cpp:2984 directorymergewindow.cpp:2991
 #, kde-format
@@ -1084,102 +1076,90 @@ msgstr "A ve B’yi Sil"
 #: directorymergewindow.cpp:2997
 #, kde-format
 msgid "Merge to A"
-msgstr "A ile Birleştir"
+msgstr "A’ya Birleştir"
 
 #: directorymergewindow.cpp:2998
 #, kde-format
 msgid "Merge to B"
-msgstr "B ile Birleştir"
+msgstr "B’ye Birleştir"
 
 #: directorymergewindow.cpp:2999
 #, kde-format
 msgid "Merge to A && B"
-msgstr "A ve B ile Birleştir"
+msgstr "A ve B’ye Birleştir"
 
 #: fileaccess.cpp:526
 #, fuzzy, kde-format
-#| msgid "Unable to determine full url. No parent specified."
 msgctxt "@info:shell"
 msgid "Unable to determine full url. No parent specified."
-msgstr "Tam URL algılanamıyor. Üst öge belirtilmemiş."
+msgstr "Tam URL algılanamıyor. Belirtilen üst öge yok."
 
 #: fileaccess.cpp:538
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:shell"
 msgid "Parent and child could not be distinguished."
-msgstr ""
+msgstr "Üst ve alt öge ayırt edilemedi."
 
 #: fileaccess.cpp:542
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:shell"
 msgid "Computed url is: "
-msgstr ""
+msgstr "Hesaplanan URL:"
 
 #: fileaccess.cpp:800
-#, fuzzy, kde-format
-#| msgid "Failed to read file: %1"
-msgctxt "@info %1 is a path"
-msgid "Failed to read file: %1"
-msgstr "Dosya okunumadı: %1"
-
-#: fileaccess.cpp:808 fileaccess.cpp:836
 #, kde-format
 msgctxt "@info %1 is a path"
+msgid "Failed to read file: %1"
+msgstr "Dosya okunamadı: %1"
+
+#: fileaccess.cpp:808 fileaccess.cpp:836
+#, fuzzy, kde-format
+msgctxt "@info %1 is a path"
 msgid "User cancelled read operation on %1"
-msgstr ""
+msgstr "Kullanıcı, %1 üzerindeki okuma işlemini iptal etti"
 
 #: fileaccess.cpp:872
 #, fuzzy, kde-format
-#| msgid "This affects all merge operations."
 msgctxt "@info:status"
 msgid "User cancelled write operation."
-msgstr "Bu, tüm birleştirme işlemlerini etkiler."
+msgstr "Kullanıcı, yazma işlemini iptal etti."
 
 #: fileaccess.cpp:954
 #, fuzzy, kde-format
-#| msgid "Creating temp copy of %1 failed."
 msgctxt "@info:status %1 is the destination path"
 msgid "Creating temp copy of %1 failed."
-msgstr "%1 dosyasının geçici kopyasının oluşturulmasında hata oluştu."
+msgstr "%1 dosyasının geçici kopyası oluşturulamadı."
 
 #: fileaccess.cpp:963 fileaccess.cpp:969
 #, fuzzy, kde-format
-#| msgid "Opening %1 failed. %2"
 msgctxt "@info:status %1 is the path, %2 is the error message"
 msgid "Opening %1 failed. %2"
 msgstr "%1 açılamadı. %2"
 
 #: fileaccess.cpp:989 fileaccess.cpp:997
 #, fuzzy, kde-format
-#| msgid "Error reading from %1. %2"
 msgctxt "@info:status %1 is the path, %2 is the error message"
 msgid "Error reading from %1. %2"
 msgstr "%1 konumundan okunamıyor. %2"
 
 #: fileaccess.cpp:1128
 #, fuzzy, kde-format
-#| msgid ""
-#| "While trying to make a backup, deleting an older backup failed.\n"
-#| "Filename: %1"
 msgctxt "@info %1 is the path that failed"
 msgid ""
 "While trying to make a backup, deleting an older backup failed.\n"
 "Filename: %1"
 msgstr ""
-"Yedekleme yapılırken, eski bir yedeğin silinmesi başarısız oldu.\n"
+"Yedekleme yapılırken eski bir yedeğin silinmesi başarısız oldu.\n"
 "Dosya adı: %1"
 
 #: fileaccess.cpp:1135
 #, fuzzy, kde-format
-#| msgid ""
-#| "While trying to make a backup, renaming failed.\n"
-#| "Filenames: %1 -> %2"
 msgctxt "@info %1 is the current path, %2 is the failed path"
 msgid ""
 "While trying to make a backup, renaming failed.\n"
 "Filenames: %1 -> %2"
 msgstr ""
-"Yedekleme yapılırken, yeniden adlandırma başarısız oldu.\n"
+"Yedekleme yapılırken yeniden adlandırma başarısız oldu.\n"
 "Dosya adları: %1 → %2"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -1247,7 +1227,7 @@ msgstr "Hatalı Karşılaştırma Denemesi"
 #: kdiff3.cpp:623
 #, kde-format
 msgid "Option --auto ignored for folder comparison."
-msgstr "--auto seçeneği klasör karşılaştırmasını reddetti."
+msgstr "--auto seçeneği klasör karşılaştırmasında yok sayıldı."
 
 #: kdiff3.cpp:676
 #, kde-format
@@ -1277,7 +1257,7 @@ msgstr "KDiff3 Uygulamasını Yapılandır…"
 #: kdiff3.cpp:768
 #, kde-format
 msgid "Search for a string"
-msgstr "Bir satırı ara"
+msgstr "Bir dizge ara"
 
 #: kdiff3.cpp:770
 #, kde-format
@@ -1373,7 +1353,7 @@ msgstr ""
 #: kdiff3.cpp:801
 #, kde-format
 msgid "Go to Previous Conflict"
-msgstr "Bir Önceki Çakışmaya Git"
+msgstr "Önceki Çakışmaya Git"
 
 #: kdiff3.cpp:801
 #, kde-format
@@ -1387,7 +1367,7 @@ msgstr ""
 #: kdiff3.cpp:803
 #, kde-format
 msgid "Go to Next Conflict"
-msgstr "Bir Sonraki Çakışmaya Git"
+msgstr "Sonraki Çakışmaya Git"
 
 #: kdiff3.cpp:803
 #, kde-format
@@ -1401,7 +1381,7 @@ msgstr ""
 #: kdiff3.cpp:805
 #, kde-format
 msgid "Go to Previous Unsolved Conflict"
-msgstr "Bir Önceki Çözülmeyen Çakışmaya Git"
+msgstr "Önceki Çözülmemiş Çakışmaya Git"
 
 #: kdiff3.cpp:805
 #, kde-format
@@ -1410,12 +1390,12 @@ msgid ""
 "Unsolved"
 msgstr ""
 "Önceki\n"
-"Çözümlenmemiş"
+"Çözülmemiş"
 
 #: kdiff3.cpp:807
 #, kde-format
 msgid "Go to Next Unsolved Conflict"
-msgstr "Bir Sonraki Çözülmeyen Çakışmaya Git"
+msgstr "Sonraki Çözülmemiş Çakışmaya Git"
 
 #: kdiff3.cpp:807
 #, kde-format
@@ -1424,7 +1404,7 @@ msgid ""
 "Unsolved"
 msgstr ""
 "Sonraki\n"
-"Çözümlenmemiş"
+"Çözülmemiş"
 
 #: kdiff3.cpp:809
 #, kde-format
@@ -1446,7 +1426,7 @@ msgstr ""
 #, kde-format
 msgctxt "Tooltip Text"
 msgid "Goto specified line."
-msgstr "Belirtilen satıra gidin."
+msgstr "Belirtilen satıra git."
 
 #: kdiff3.cpp:811
 #, kde-format
@@ -1500,8 +1480,7 @@ msgstr ""
 #, kde-format
 msgctxt "Title for menu item"
 msgid "Automatically Go to Next Unsolved Conflict After Source Selection"
-msgstr ""
-"Kaynak Seçiminden Sonra Kendiliğinden Bir Sonraki Çözülmeyen Çakışmaya Git"
+msgstr "Kaynak Seçiminden Sonra Sonraki Çözülmemiş Çakışmaya Kendiliğinden Git"
 
 #: kdiff3.cpp:814
 #, kde-format
@@ -1525,8 +1504,8 @@ msgid ""
 "White\n"
 "Characters"
 msgstr ""
-"Beyaz\n"
-"Karakterler"
+"Boşluk\n"
+"Karakterleri"
 
 #: kdiff3.cpp:817
 #, kde-format
@@ -1540,8 +1519,8 @@ msgid ""
 "White\n"
 "Deltas"
 msgstr ""
-"Beyaz\n"
-"Deltalar"
+"Boşluk\n"
+"Deltaları"
 
 #: kdiff3.cpp:819
 #, kde-format
@@ -1566,22 +1545,22 @@ msgstr "Basit Çakışmaları Kendiliğinden Çöz"
 #: kdiff3.cpp:822
 #, kde-format
 msgid "Set Deltas to Conflicts"
-msgstr "Deltaları Çakışmalara Ayarla"
+msgstr "Deltaları Çakışma Olarak Ayarla"
 
 #: kdiff3.cpp:823
 #, kde-format
 msgid "Run Regular Expression Auto Merge"
-msgstr "Düzenli İfade Kendiliğinden Birleştirme’yi Çalıştır"
+msgstr "Düzenli İfadeyle Kendiliğinden Birleştirmeyi Çalıştır"
 
 #: kdiff3.cpp:824
 #, kde-format
 msgid "Automatically Solve History Conflicts"
-msgstr "Geçmiş Çakışmalarını Kendiliğinden Çözümle"
+msgstr "Geçmiş Çakışmalarını Kendiliğinden Çöz"
 
 #: kdiff3.cpp:825
 #, kde-format
 msgid "Split Diff At Selection"
-msgstr "Seçimde Farkı Ayır"
+msgstr "Farkı Seçimde Böl"
 
 #: kdiff3.cpp:826
 #, kde-format
@@ -1606,27 +1585,27 @@ msgstr "C Penceresini Göster"
 #: kdiff3.cpp:832
 #, kde-format
 msgid "Normal Overview"
-msgstr "Normal Öngörünüm"
+msgstr "Normal Genel Görünüm"
 
 #: kdiff3.cpp:833
 #, kde-format
 msgid "A vs. B Overview"
-msgstr "A — B Karşılaştırılması Genel Görünümü"
+msgstr "A — B Karşılaştırması Genel Görünümü"
 
 #: kdiff3.cpp:834
 #, kde-format
 msgid "A vs. C Overview"
-msgstr "A — C Karşılaştırılması Genel Görünümü"
+msgstr "A — C Karşılaştırması Genel Görünümü"
 
 #: kdiff3.cpp:835
 #, kde-format
 msgid "B vs. C Overview"
-msgstr "B — C Karşılaştırılması Genel Görünümü"
+msgstr "B — C Karşılaştırması Genel Görünümü"
 
 #: kdiff3.cpp:836
 #, kde-format
 msgid "Word Wrap Diff Windows"
-msgstr "Sözcük Kaydırma Fark Pencereleri"
+msgstr "Fark Pencerelerinde Sözcük Kaydır"
 
 #: kdiff3.cpp:837
 #, kde-format
@@ -1656,7 +1635,7 @@ msgstr "Bölme Yönünü Değiştir"
 #: kdiff3.cpp:844
 #, kde-format
 msgid "Folder && Text Split Screen View"
-msgstr "Klasör ve Metin Ayırma Ekran Görünümü"
+msgstr "Klasör ve Metin Bölünmüş Ekran Görünümü"
 
 #: kdiff3.cpp:846
 #, kde-format
@@ -1715,7 +1694,7 @@ msgstr "Farklı Kaydet…"
 #: kdiff3.cpp:999
 #, kde-format
 msgid "Printing not implemented."
-msgstr "Yazdırma uygulamaya konmadı."
+msgstr "Yazdırma henüz gerçeklenmedi."
 
 #: kdiff3.cpp:1040
 #, kde-format
@@ -1831,7 +1810,7 @@ msgstr "Dosyaları ve Klasörleri Karşılaştırma ve Birleştirme Aracı"
 #: main.cpp:94
 #, kde-format
 msgid "©2002-2014 Joachim Eibl, ©2017 Michael Reeves KF5/Qt5 port"
-msgstr "© 2002–2014 Joachim Eibl, © 2017 Michael Reeves KF5/Qt5 aktarımı"
+msgstr "© 2002–2014 Joachim Eibl, © 2017 Michael Reeves KF5/Qt5 uyarlaması"
 
 #: main.cpp:115
 #, kde-format
@@ -1851,7 +1830,7 @@ msgstr "Çıktı dosyası. -m ima eder. Örneğin: -o yenidosya.txt"
 #: main.cpp:118
 #, kde-format
 msgid "Output file, again. (For compatibility with certain tools.)"
-msgstr "Çıktı dosyası, yeniden. (Belirli araçlarla uyumluluk için.)"
+msgstr "Yine çıktı dosyası. (Belirli araçlarla uyumluluk için.)"
 
 #: main.cpp:120
 #, kde-format
@@ -1887,7 +1866,7 @@ msgstr "Giriş dosyası 3 için görünür ad değiştirme."
 #: main.cpp:129
 #, kde-format
 msgid "Alternative visible name replacement. Supply this once for every input."
-msgstr "Alternatif görünür ao değiştirme. Her giriş için bunu bir kez verin."
+msgstr "Alternatif görünür ad değiştirme. Her giriş için bunu bir kez verin."
 
 #: main.cpp:130
 #, kde-format
@@ -1895,8 +1874,8 @@ msgid ""
 "Override a config setting. Use once for every setting. E.g.: --cs "
 "\"AutoAdvance=1\""
 msgstr ""
-"Bir yapılandırma ayarının üzerine yazın. Her ayar için bir kez kullanın. "
-"Örnek: --cs \"AutoAdvance=1\""
+"Bir yapılandırma ayarını geçersiz kıl. Her ayar için bir kez kullanın. "
+"Örneğin: --cs \"AutoAdvance=1\""
 
 #: main.cpp:131
 #, kde-format
@@ -1911,7 +1890,7 @@ msgstr "Farklı bir yapılandırma dosyası kullan."
 #: main.cpp:135
 #, kde-format
 msgid "file1 to open (base, if not specified via --base)"
-msgstr "file1’i açmak için (baz, --base ile belirtilmemişse)"
+msgstr "açılacak birinci dosya (--base ile belirtilmemişse temel)"
 
 #: main.cpp:136
 #, kde-format
@@ -1977,37 +1956,37 @@ msgstr "C’yi Her Yerde Seç"
 #: mergeresultwindow.cpp:138
 #, kde-format
 msgid "Choose A for All Unsolved Conflicts"
-msgstr "Tüm Çözümlenmemiş Çakışmalar için A’yı Seç"
+msgstr "Tüm Çözülmemiş Çakışmalar için A’yı Seç"
 
 #: mergeresultwindow.cpp:139
 #, kde-format
 msgid "Choose B for All Unsolved Conflicts"
-msgstr "Tüm Çözümlenmemiş Çakışmalar için B’yi Seç"
+msgstr "Tüm Çözülmemiş Çakışmalar için B’yi Seç"
 
 #: mergeresultwindow.cpp:140
 #, kde-format
 msgid "Choose C for All Unsolved Conflicts"
-msgstr "Tüm Çözümlenmemiş Çakışmalar için C’yi Seç"
+msgstr "Tüm Çözülmemiş Çakışmalar için C’yi Seç"
 
 #: mergeresultwindow.cpp:141
 #, kde-format
 msgid "Choose A for All Unsolved Whitespace Conflicts"
-msgstr "Tüm Çözümlenmemiş Boşluk Çakışmaları için A’yı Seç"
+msgstr "Tüm Çözülmemiş Boşluk Çakışmaları için A’yı Seç"
 
 #: mergeresultwindow.cpp:142
 #, kde-format
 msgid "Choose B for All Unsolved Whitespace Conflicts"
-msgstr "Tüm Çözümlenmemiş Boşluk Çakışmaları için B’yi Seç"
+msgstr "Tüm Çözülmemiş Boşluk Çakışmaları için B’yi Seç"
 
 #: mergeresultwindow.cpp:143
 #, kde-format
 msgid "Choose C for All Unsolved Whitespace Conflicts"
-msgstr "Tüm Çözümlenmemiş Boşluk Çakışmaları için C’yi Seç"
+msgstr "Tüm Çözülmemiş Boşluk Çakışmaları için C’yi Seç"
 
 #: mergeresultwindow.cpp:239
 #, kde-format
 msgid "Number of remaining unsolved conflicts: %1 (of which %2 are whitespace)"
-msgstr "Bekleyen çözülmeyen çakışmaların sayısı: %1 (%2 boşluk)"
+msgstr "Bekleyen çözülmemiş çakışmaların sayısı: %1 (%2 boşluk)"
 
 #: mergeresultwindow.cpp:303
 #, kde-format
@@ -2116,10 +2095,12 @@ msgid "File Save Error"
 msgstr "Dosya Kaydetme Hatası"
 
 #: mergeresultwindow.cpp:2680
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Output file may contain replacement characters for unrecognized code points."
 msgstr ""
+"Çıktı dosyası, tanımlanamayan kod noktaları için değiştirilmiş karakterler "
+"içerebilir."
 
 #: mergeresultwindow.cpp:2684
 #, kde-format
@@ -2144,7 +2125,7 @@ msgstr "Kaydetme kodlaması:"
 #: mergeresultwindow.cpp:2792 optiondialog.cpp:787
 #, kde-format
 msgid "Line end style:"
-msgstr "Satır ve biçim:"
+msgstr "Satır sonu stili:"
 
 #: mergeresultwindow.cpp:2837
 #, kde-format
@@ -2177,9 +2158,9 @@ msgid "Codec from C: %1"
 msgstr "C’den kod çözücüsü: %1"
 
 #: mergeresultwindow.cpp:2951
-#, kde-format
+#, fuzzy, kde-format
 msgid "Select file (not saving yet)"
-msgstr ""
+msgstr "Dosya Seç (Henüz Kaydedilmiyor)"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, OpenDialog)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ProgressDialog)
@@ -2278,7 +2259,7 @@ msgstr "Yazı Tipi"
 #: optiondialog.cpp:523
 #, kde-format
 msgid "Editor & Diff Output Font"
-msgstr "Düzenleyici ve Diff Çıktısı Yazı Tipi"
+msgstr "Düzenleyici ve Fark Çıktısı Yazı Tipi"
 
 #: optiondialog.cpp:541
 #, kde-format
@@ -2304,7 +2285,7 @@ msgstr "Renk Ayarları"
 #: optiondialog.cpp:591
 #, kde-format
 msgid "Editor and Diff Views:"
-msgstr "Düzenleyici ve Diff görünümü:"
+msgstr "Düzenleyici ve fark görünümleri:"
 
 #: optiondialog.cpp:599
 #, kde-format
@@ -2319,22 +2300,22 @@ msgstr "Arka plan rengi:"
 #: optiondialog.cpp:617
 #, kde-format
 msgid "Diff background color:"
-msgstr "Diff arka plan rengi:"
+msgstr "Fark arka plan rengi:"
 
 #: optiondialog.cpp:626
 #, kde-format
 msgid "Color A:"
-msgstr "A’nın rengi:"
+msgstr "A rengi:"
 
 #: optiondialog.cpp:635
 #, kde-format
 msgid "Color B:"
-msgstr "B’nin rengi:"
+msgstr "B rengi:"
 
 #: optiondialog.cpp:644
 #, kde-format
 msgid "Color C:"
-msgstr "C’nin rengi:"
+msgstr "C rengi:"
 
 #: optiondialog.cpp:652
 #, kde-format
@@ -2383,12 +2364,12 @@ msgstr "En eski dosya rengi:"
 #: optiondialog.cpp:710
 #, kde-format
 msgid "Middle age file color:"
-msgstr "Orta yaş dosya rengi:"
+msgstr "Orta yaşlı dosya rengi:"
 
 #: optiondialog.cpp:719
 #, kde-format
 msgid "Color for missing files:"
-msgstr "Kayıp dosyalar için renk:"
+msgstr "Eksik dosyaların rengi:"
 
 #: optiondialog.cpp:733
 #, kde-format
@@ -2444,7 +2425,7 @@ msgid ""
 "Off: You must explicitly copy e.g. via Ctrl-C."
 msgstr ""
 "Açık: Herhangi bir seçim panoya hemen yazılır.\n"
-"Kapalı: Kesin olarak kopyalamalısınız Örneğin, Kontrol-C ile."
+"Kapalı: Kesin olarak kopyalamalısınız Örneğin, Kontrol+C ile."
 
 #: optiondialog.cpp:793
 #, kde-format
@@ -2477,12 +2458,12 @@ msgstr ""
 #: optiondialog.cpp:808
 #, kde-format
 msgid "Diff"
-msgstr "Diff"
+msgstr "Fark"
 
 #: optiondialog.cpp:809
 #, kde-format
 msgid "Diff Settings"
-msgstr "Diff Ayarları"
+msgstr "Fark Ayarları"
 
 #: optiondialog.cpp:832
 #, kde-format
@@ -2528,7 +2509,7 @@ msgstr ""
 #: optiondialog.cpp:853
 #, kde-format
 msgid "Preprocessor command:"
-msgstr "Önişlemci komutu:"
+msgstr "Ön işlemci komutu:"
 
 #: optiondialog.cpp:858
 #, kde-format
@@ -2539,7 +2520,7 @@ msgstr "Kullanıcı tanımlı ön işleme. (Ayrıntılar için belgelere bakın.
 #: optiondialog.cpp:861
 #, kde-format
 msgid "Line-matching preprocessor command:"
-msgstr "Satır eşleştirme önişlemci komutu:"
+msgstr "Satır eşleştirme ön işlemci komutu:"
 
 #: optiondialog.cpp:866
 #, kde-format
@@ -2554,7 +2535,7 @@ msgstr ""
 #: optiondialog.cpp:869
 #, kde-format
 msgid "Try hard (slower)"
-msgstr "Çok uğraş (yavaştır)"
+msgstr "Çok uğraş (daha yavaş)"
 
 #: optiondialog.cpp:873
 #, kde-format
@@ -2569,7 +2550,7 @@ msgstr ""
 #: optiondialog.cpp:877
 #, kde-format
 msgid "Align B and C for 3 input files"
-msgstr "3 girdi dosyası için B ve C’yi hizalayın"
+msgstr "3 girdi dosyası için B ve C’yi hizala"
 
 #: optiondialog.cpp:881
 #, kde-format
@@ -2614,24 +2595,23 @@ msgstr ""
 #: optiondialog.cpp:926
 #, kde-format
 msgid "Show info dialogs"
-msgstr "Bilgi pencerelerini göster"
+msgstr "Bilgi iletişim kutularını göster"
 
 #: optiondialog.cpp:929
 #, kde-format
 msgctxt "Tool Tip"
 msgid "Show a dialog with information about the number of conflicts."
-msgstr ""
-"Çakışmaların sayısı hakkında bilgi içeren bir iletişim penceresi gösterin."
+msgstr "Çakışmaların sayısı hakkında bilgi içeren bir iletişim kutusu göster"
 
 #: optiondialog.cpp:932
 #, kde-format
 msgid "White space 2-file merge default:"
-msgstr "Boşluk 2 dosya birleştirme öntanımlısı:"
+msgstr "Boşluk için 2 dosyalı birleştirme varsayılanı:"
 
 #: optiondialog.cpp:937 optiondialog.cpp:950
 #, kde-format
 msgid "Manual Choice"
-msgstr "El ile Seçim"
+msgstr "Elle Seçim"
 
 #: optiondialog.cpp:941 optiondialog.cpp:955
 #, kde-format
@@ -2646,7 +2626,7 @@ msgstr ""
 #: optiondialog.cpp:945
 #, kde-format
 msgid "White space 3-file merge default:"
-msgstr "Boşluk 3 dosyalı birleştirme öntanımlısı:"
+msgstr "Boşluk için 3 dosyalı birleştirme varsayılanı:"
 
 #: optiondialog.cpp:959
 #, kde-format
@@ -2662,7 +2642,8 @@ msgstr "Kendiliğinden birleştirme düzenli ifadesi:"
 #, kde-format
 msgid "Run regular expression auto merge on merge start"
 msgstr ""
-"Birleştirme başlangıcında düzenli ifade kendiliğinden birleştirmeyi çalıştır"
+"Birleştirme başlangıcında düzenli ifadeyle kendiliğinden birleştirmeyi "
+"çalıştır"
 
 #: optiondialog.cpp:978
 #, kde-format
@@ -2682,33 +2663,33 @@ msgstr "Sürüm Denetim Geçmişi Birleştirme"
 #: optiondialog.cpp:991 smalldialogs.cpp:399
 #, kde-format
 msgid "History start regular expression:"
-msgstr "Tarih başlangıcı düzenli ifadesi:"
+msgstr "Geçmiş başlangıcı düzenli ifadesi:"
 
 #: optiondialog.cpp:999 smalldialogs.cpp:427
 #, kde-format
 msgid "History entry start regular expression:"
-msgstr "Tarih girdi başlangıç düzenli ifadesi:"
+msgstr "Geçmiş girdisi başlangıcı düzenli ifadesi:"
 
 #: optiondialog.cpp:1015
 #, kde-format
 msgid "History merge sorting"
-msgstr "Geçmiş birleştirme sıralama"
+msgstr "Geçmiş birleştirme sıralaması"
 
 #: optiondialog.cpp:1018
 #, kde-format
 msgctxt "Tool Tip"
 msgid "Sort version control history by a key."
-msgstr "Bir düğme ile denetim geçmişini sıralayın."
+msgstr "Sürüm denetimi geçmişini bir anahtara göre sırala."
 
 #: optiondialog.cpp:1028
 #, kde-format
 msgid "History entry start sort key order:"
-msgstr "Geçmiş girdisi sıralama düğmesi sıralamasını başlat:"
+msgstr "Geçmiş girdisi başlangıcı sıralama anahtarı düzeni:"
 
 #: optiondialog.cpp:1038
 #, kde-format
 msgid "Merge version control history on merge start"
-msgstr "Birleştirme başlangıcında sürüm denetim geçmişini birleştir"
+msgstr "Birleştirme başlangıcında sürüm denetimi geçmişini birleştir"
 
 #: optiondialog.cpp:1041
 #, kde-format
@@ -2727,17 +2708,17 @@ msgstr "En fazla geçmiş girdisi sayısı:"
 #, kde-format
 msgctxt "Tool Tip"
 msgid "Cut off after specified number. Use -1 for infinite number of entries."
-msgstr "Belirlenen sayıdan sonra kesin. Sonsuz sayıda giriş için −1 kullanın."
+msgstr "Belirtilen sayıdan sonra kes; sınırsız sayıda girdi için −1 kullan"
 
 #: optiondialog.cpp:1053
 #, kde-format
 msgid "Test your regular expressions"
-msgstr "Düzenli İfadeyi Sına"
+msgstr "Düzenli ifadelerinizi sınayın"
 
 #: optiondialog.cpp:1058
 #, kde-format
 msgid "Irrelevant merge command:"
-msgstr "Alakasız birleştirme komutu:"
+msgstr "İlgisiz birleştirme komutu:"
 
 #: optiondialog.cpp:1063
 #, kde-format
@@ -2754,7 +2735,7 @@ msgstr ""
 #: optiondialog.cpp:1068
 #, kde-format
 msgid "Auto save and quit on merge without conflicts"
-msgstr "Birleştirmede çakışmalar olmadan kendiliğinden kaydet ve çık"
+msgstr "Çakışmasız birleştirmede kendiliğinden kaydet ve çık"
 
 #: optiondialog.cpp:1072
 #, kde-format
@@ -2790,7 +2771,7 @@ msgstr "Alt klasörlerin çözümlenip çözümlenmeyeceği."
 #: optiondialog.cpp:1109
 #, kde-format
 msgid "File pattern(s):"
-msgstr "Dosya dizgileri:"
+msgstr "Dosya dizgi(ler)i:"
 
 #: optiondialog.cpp:1115
 #, kde-format
@@ -2824,7 +2805,7 @@ msgstr ""
 #: optiondialog.cpp:1131
 #, kde-format
 msgid "Folder-anti-pattern(s):"
-msgstr "Dosya karşıtı dizgi(ler):"
+msgstr "Klasör karşıtı dizgi(ler):"
 
 #: optiondialog.cpp:1137
 #, kde-format
@@ -2869,7 +2850,7 @@ msgstr "Gizli dosya ve klasörleri bulur."
 #: optiondialog.cpp:1156
 #, kde-format
 msgid "Follow file links"
-msgstr "Dosya bağlantılarını takip et"
+msgstr "Dosya bağlantılarını izle"
 
 #: optiondialog.cpp:1160
 #, kde-format
@@ -2884,7 +2865,7 @@ msgstr ""
 #: optiondialog.cpp:1164
 #, kde-format
 msgid "Follow folder links"
-msgstr "Klasör bağlantılarını takip et"
+msgstr "Klasör bağlantılarını izle"
 
 #: optiondialog.cpp:1168
 #, kde-format
@@ -2902,7 +2883,7 @@ msgid "Case sensitive filename comparison"
 msgstr "BÜYÜK/küçük harf duyarlı dosya adı karşılaştırması"
 
 #: optiondialog.cpp:1181
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Tool Tip"
 msgid ""
 "The folder comparison will compare files or folders when their names match.\n"
@@ -2910,14 +2891,14 @@ msgid ""
 "off, otherwise on.)"
 msgstr ""
 "Klasör karşılaştırması, dosyaları veya klasörleri adları eşleştiğinde "
-"karşılaştırırın.\n"
+"karşılaştırır.\n"
 "Adların BÜYÜK/küçük harf eşleşmesi gerekiyorsa bu seçeneği ayarlayın. "
 "(Windows için öntanımlı ayar kapalıdır, aksi durumlarda açıktır.)"
 
 #: optiondialog.cpp:1185
 #, kde-format
 msgid "Unfold all subfolders on load"
-msgstr "Tüm alt klasörleri aç"
+msgstr "Yüklerken tüm alt klasörleri aç"
 
 #: optiondialog.cpp:1189
 #, kde-format
@@ -2979,7 +2960,7 @@ msgstr ""
 #: optiondialog.cpp:1217
 #, kde-format
 msgid "Trust the size and modification date (unsafe)"
-msgstr "Değiştirilme tarihine ve boyutuna güven (güvenli değil)"
+msgstr "Boyuta ve değiştirilme tarihine güven (güvenli değil)"
 
 #: optiondialog.cpp:1219
 #, kde-format
@@ -3023,7 +3004,7 @@ msgstr ""
 #: optiondialog.cpp:1231
 #, kde-format
 msgid "Trust the size (unsafe)"
-msgstr "Boyuta güven (güvenilir değil)"
+msgstr "Boyuta güven (güvenli değil)"
 
 #: optiondialog.cpp:1233
 #, kde-format
@@ -3051,13 +3032,14 @@ msgid ""
 "Works only when comparing two folders without specifying a destination."
 msgstr ""
 "Dosyaları her iki klasörde de saklayarak\n"
-" her iki klasörün de aynı kalmasını sağlar.\n"
-"Yalnızca bir alış noktası belirtmeden iki klasörü karşılaştırırken çalışır."
+"her iki klasörün de aynı kalmasını sağlar.\n"
+"Yalnızca bir hedef belirtmeden iki klasörü\n"
+"karşılaştırırken çalışır."
 
 #: optiondialog.cpp:1250
 #, kde-format
 msgid "White space differences considered equal"
-msgstr "Boşluk farklılıkları eşit kabul edildi"
+msgstr "Boşluk farklılıkları eşit sayılsın"
 
 #: optiondialog.cpp:1254
 #, kde-format
@@ -3135,11 +3117,6 @@ msgstr "A için dosya kodlaması:"
 
 #: optiondialog.cpp:1325
 #, fuzzy, kde-format
-#| msgid ""
-#| "If enabled then encoding will be automaticly detected.\n"
-#| "If the file's encoding can not be found automaticly then the selected "
-#| "encoding will be used as fallback.\n"
-#| "(Unicode detection depends on the first bytes of a file.)"
 msgid ""
 "If enabled then encoding will be automatically detected.\n"
 "If the file's encoding can not be found automatically then the selected "
@@ -3184,7 +3161,7 @@ msgid ""
 "saving."
 msgstr ""
 "Etkinleştirilirse girdi dosyalarındaki kodlama kullanılır.\n"
-"Belirsiz durumlarda, bir iletişim penceresi kullanıcıdan kaydetmesi için "
+"Belirsiz durumlarda, bir iletişim kutusu kullanıcıdan kaydetmesi için "
 "kodlamayı seçmesini ister."
 
 #: optiondialog.cpp:1368
@@ -3249,7 +3226,7 @@ msgid ""
 "For those who are used to using the Escape key."
 msgstr ""
 "Çıkmak için hızlı bir yöntem.\n"
-"Vazgeç düğmesini kullanmaya alışkın olanlar için."
+"Esc düğmesini kullanmaya alışkın olanlar için."
 
 #: optiondialog.cpp:1489
 #, kde-format
@@ -3259,7 +3236,7 @@ msgstr "Bu, yalnızca bu bölümdekileri değil, tüm seçenekleri sıfırlar."
 #: pdiff.cpp:104
 #, kde-format
 msgid "PreprocessorCmd: "
-msgstr "ÖnişlemeKomutu: "
+msgstr "Ön işlemci komutu: "
 
 #: pdiff.cpp:106
 #, kde-format
@@ -3385,7 +3362,7 @@ msgid ""
 "Continue at your own risk."
 msgstr ""
 "Bazı girdi dosyaları saf metin dosyaları gibi görünmüyor.\n"
-"KDiff3 birleşiminin ikili veri için tasarlanmamış olduğunu unutmayınız.\n"
+"KDiff3 birleştirmesinin ikili veri için tasarlanmamış olduğunu unutmayın.\n"
 "Kendi sorumluluğunuzda sürdürün."
 
 #: pdiff.cpp:641
@@ -3415,7 +3392,7 @@ msgstr ""
 #: pdiff.cpp:731
 #, kde-format
 msgid "Abort"
-msgstr "Çık"
+msgstr "İptal Et"
 
 #: pdiff.cpp:732
 #, kde-format
@@ -3584,7 +3561,7 @@ msgstr ""
 #: smalldialogs.cpp:388 smalldialogs.cpp:416 smalldialogs.cpp:452
 #, kde-format
 msgid "Match result:"
-msgstr "Eşleştirme sonuçları:"
+msgstr "Eşleştirme sonucu:"
 
 #: smalldialogs.cpp:407
 #, kde-format
@@ -3599,12 +3576,12 @@ msgid ""
 "including the leading comment."
 msgstr ""
 "Dosyalarınızda kullanıldığı gibi bir geçmiş başlangıç satırını,\n"
-"önündeki yorum da dahil olmak üzere kopyalayın."
+"önündeki yorum da dâhil olmak üzere kopyalayın."
 
 #: smalldialogs.cpp:435
 #, kde-format
 msgid "History sort key order:"
-msgstr "Geçmişi sıralama düğme sırası:"
+msgstr "Geçmiş sıralama anahtarı düzeni:"
 
 #: smalldialogs.cpp:443
 #, kde-format
@@ -3625,7 +3602,7 @@ msgstr ""
 #: smalldialogs.cpp:459
 #, kde-format
 msgid "Sort key result:"
-msgstr "Sıralama düğmesi sonucu:"
+msgstr "Sıralama anahtarı sonucu:"
 
 #: smalldialogs.cpp:509 smalldialogs.cpp:521 smalldialogs.cpp:542
 #, kde-format
@@ -3640,7 +3617,7 @@ msgstr "Eşleme başarısız oldu."
 #: smalldialogs.cpp:532
 #, kde-format
 msgid "Opening and closing parentheses do not match in regular expression."
-msgstr "Düzenli ifadedeki açılış ve kapanış parantezleri eşleşmiyor."
+msgstr "Düzenli ifadedeki açılış ve kapanış ayraçları eşleşmiyor."
 
 #: SourceData.cpp:149
 #, kde-format
@@ -3677,11 +3654,11 @@ msgid ""
 "\n"
 "The preprocessing command will be disabled now."
 msgstr ""
-"Önişleme başarısız oldu. Şu komutu inceleyin:\n"
+"Ön işleme başarısız oldu. Şu komutu inceleyin:\n"
 "\n"
 "  %1\n"
 "\n"
-"Önişleme komutu artık devre dışı bırakılacak."
+"Ön işleme komutu artık devre dışı bırakılacak."
 
 #: SourceData.cpp:511
 #, kde-format
@@ -3702,7 +3679,7 @@ msgstr ""
 #, kde-format
 msgctxt "Read error message. %1 = filepath"
 msgid "Failed to read file: %1"
-msgstr "Dosya okunumadı: %1"
+msgstr "Dosya okunamadı: %1"
 
 #: StandardMenus.cpp:18
 #, kde-format
@@ -3722,7 +3699,7 @@ msgstr "Birleştirme sonuçlarını kaydeder. Tüm çakışmalar çözülmelidir
 #: StandardMenus.cpp:25
 #, kde-format
 msgid "Saves the current document as..."
-msgstr "Geçerli Belgeyi Farklı Kaydet…"
+msgstr "Geçerli belgeyi farklı kaydeder…"
 
 #: StandardMenus.cpp:28
 #, kde-format
