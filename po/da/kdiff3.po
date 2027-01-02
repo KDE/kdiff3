@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdiff3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-24 02:41+0000\n"
+"POT-Creation-Date: 2027-01-02 03:00+0000\n"
 "PO-Revision-Date: 2011-09-03 19:27+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
@@ -116,104 +116,104 @@ msgstr ""
 msgid "Severe Internal Error"
 msgstr "Alvorlig intern fejl"
 
-#: difftextwindow.cpp:641
+#: difftextwindow.cpp:646
 #, kde-format
 msgid "File %1: Line %2"
 msgstr ""
 
-#: difftextwindow.cpp:643
+#: difftextwindow.cpp:648
 #, fuzzy, kde-format
 #| msgid "Line not available"
 msgid "File %1: Line not available"
 msgstr "Linjen er ikke tilgængelig"
 
-#: difftextwindow.cpp:1971
+#: difftextwindow.cpp:1992
 #, fuzzy, kde-format
 #| msgid "Encoding:"
 msgctxt "@label:textbox Encoding for text"
 msgid "Encoding:"
 msgstr "Tegnsæt:"
 
-#: difftextwindow.cpp:1975
+#: difftextwindow.cpp:1996
 #, fuzzy, kde-format
 #| msgid "Line end style:"
 msgctxt "@label:textbox"
 msgid "Line end style:"
 msgstr "Linjeslut-stil:"
 
-#: difftextwindow.cpp:2000
+#: difftextwindow.cpp:2021
 #, fuzzy, kde-format
 #| msgid "A (Base):"
 msgid "A (Base)"
 msgstr "A (Basis):"
 
-#: difftextwindow.cpp:2002
+#: difftextwindow.cpp:2023
 #, fuzzy, kde-format
 #| msgid "Encoding:"
 msgctxt "@label:textbox Encoding for text, %1 = encoding name"
 msgid "Encoding: %1"
 msgstr "Tegnsæt:"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, fuzzy, kde-format
 #| msgid "DOS"
 msgctxt "@item:intext line ending type"
 msgid "DOS"
 msgstr "DOS"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, fuzzy, kde-format
 #| msgid "Unix"
 msgctxt "@item:intext line ending type"
 msgid "Unix"
 msgstr "Unix"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, fuzzy, kde-format
 #| msgid "Line end style:"
 msgctxt "@label:textbox %1 = line ending style"
 msgid "Line end style: %1"
 msgstr "Linjeslut-stil:"
 
-#: difftextwindow.cpp:2004
+#: difftextwindow.cpp:2025
 #, kde-format
 msgctxt "@item:intext line ending style not recognized"
 msgid "Unknown"
 msgstr ""
 
-#: difftextwindow.cpp:2032 kdiff3.cpp:1056
+#: difftextwindow.cpp:2053 kdiff3.cpp:1059
 #, kde-format
 msgid "Top line"
 msgstr "Toplinje"
 
-#: difftextwindow.cpp:2042
+#: difftextwindow.cpp:2063
 #, kde-format
 msgid "End"
 msgstr "Slut"
 
-#: difftextwindow.cpp:2098 smalldialogs.cpp:163
+#: difftextwindow.cpp:2119 smalldialogs.cpp:163
 #, fuzzy, kde-format
 #| msgid "Opening files..."
 msgid "Open File"
 msgstr "Åbner filer..."
 
-#: difftextwindow.cpp:2144 optiondialog.cpp:387
+#: difftextwindow.cpp:2165 optiondialog.cpp:387
 #, kde-format
 msgid "Unicode, 8 bit"
 msgstr "Unicode, 8 bit"
 
-#: difftextwindow.cpp:2145
+#: difftextwindow.cpp:2166
 #, fuzzy, kde-format
 #| msgid "Unicode, 8 bit"
 msgid "Unicode, 8 bit (BOM)"
 msgstr "Unicode, 8 bit"
 
-#: difftextwindow.cpp:2146
+#: difftextwindow.cpp:2167
 #, kde-format
 msgid "System"
 msgstr ""
 
-#: difftextwindow.cpp:2158
+#: difftextwindow.cpp:2179
 #, kde-format
 msgid "Other"
 msgstr ""
@@ -420,7 +420,7 @@ msgstr ""
 "afbryde indfletningen og scanne mappen igen?"
 
 #: directorymergewindow.cpp:692 kdiff3.cpp:913 kdiff3.cpp:923 kdiff3.cpp:935
-#: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1523 pdiff.cpp:1533
+#: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1576 pdiff.cpp:1586
 #, fuzzy, kde-format
 #| msgid "Warning"
 msgctxt "Error dialog title"
@@ -558,17 +558,17 @@ msgstr ""
 msgid "Number of manual merges: %1"
 msgstr "Antal manuelle indfletninger:"
 
-#: directorymergewindow.cpp:1254
+#: directorymergewindow.cpp:1260
 #, kde-format
 msgid "This affects all merge operations."
 msgstr "Dette påvirker alle indfletningsoperationer."
 
-#: directorymergewindow.cpp:1255
+#: directorymergewindow.cpp:1261
 #, kde-format
 msgid "Changing All Merge Operations"
 msgstr "Ændrer alle indfletningsoperationer"
 
-#: directorymergewindow.cpp:1332
+#: directorymergewindow.cpp:1338
 #, fuzzy, kde-format
 #| msgid "Processing "
 msgid ""
@@ -576,50 +576,50 @@ msgid ""
 "%3"
 msgstr "Behandler"
 
-#: directorymergewindow.cpp:1378 directorymergewindow.cpp:1382
+#: directorymergewindow.cpp:1384 directorymergewindow.cpp:1388
 #, kde-format
 msgid "Some files could not be processed."
 msgstr ""
 
-#: directorymergewindow.cpp:1385
+#: directorymergewindow.cpp:1391
 #, kde-format
 msgid "Aborting due to too many errors."
 msgstr ""
 
-#: directorymergewindow.cpp:1873 directorymergewindow.cpp:1898
-#: directorymergewindow.cpp:1923
+#: directorymergewindow.cpp:1913 directorymergewindow.cpp:1938
+#: directorymergewindow.cpp:1963
 #, kde-format
 msgid "This operation is currently not possible."
 msgstr "Denne operation er ikke mulig for øjeblikket."
 
-#: directorymergewindow.cpp:1873 directorymergewindow.cpp:1898
-#: directorymergewindow.cpp:1923 directorymergewindow.cpp:2205
+#: directorymergewindow.cpp:1913 directorymergewindow.cpp:1938
+#: directorymergewindow.cpp:1963 directorymergewindow.cpp:2245
 #, kde-format
 msgid "Operation Not Possible"
 msgstr "Operation ikke mulig"
 
-#: directorymergewindow.cpp:1970
+#: directorymergewindow.cpp:2010
 #, fuzzy, kde-format
 #| msgid "An error occurred while copying.\n"
 msgid "An error occurred while copying."
 msgstr "Der opstod en fejl mens der kopieredes.\n"
 
-#: directorymergewindow.cpp:1971 directorymergewindow.cpp:2411
+#: directorymergewindow.cpp:2011 directorymergewindow.cpp:2451
 #, kde-format
 msgid "Merge Error"
 msgstr "Indfletningsfejl"
 
-#: directorymergewindow.cpp:2049
+#: directorymergewindow.cpp:2089
 #, kde-format
 msgid "Unknown merge operation. (This must never happen!)"
 msgstr "Ukendt indfletningsoperation. (Dette skulle ikke kunne ske!)"
 
-#: directorymergewindow.cpp:2094
+#: directorymergewindow.cpp:2134
 #, kde-format
 msgid "Unknown merge operation."
 msgstr "Ukendt indfletningsoperation."
 
-#: directorymergewindow.cpp:2107
+#: directorymergewindow.cpp:2147
 #, kde-format
 msgid ""
 "The merge is about to begin.\n"
@@ -639,28 +639,28 @@ msgstr ""
 "Vær klar over at dette program stadig har beta-status og der er INGEN "
 "GARANTI overhovedet! Lav sikkerhedskopier af dine vitale data!"
 
-#: directorymergewindow.cpp:2112
+#: directorymergewindow.cpp:2152
 #, fuzzy, kde-format
 #| msgid "Starting Merge"
 msgctxt "Caption"
 msgid "Starting Merge"
 msgstr "Starter indfletning"
 
-#: directorymergewindow.cpp:2113
+#: directorymergewindow.cpp:2153
 #, fuzzy, kde-format
 #| msgid "Do It"
 msgctxt "Button title to confirm merge"
 msgid "Do It"
 msgstr "Gør det"
 
-#: directorymergewindow.cpp:2114
+#: directorymergewindow.cpp:2154
 #, fuzzy, kde-format
 #| msgid "Simulate It"
 msgctxt "Button title to simulate merge"
 msgid "Simulate It"
 msgstr "Simulér det"
 
-#: directorymergewindow.cpp:2140
+#: directorymergewindow.cpp:2180
 #, fuzzy, kde-format
 #| msgid ""
 #| "The highlighted item has a different type in the different directories. "
@@ -672,7 +672,7 @@ msgstr ""
 "Det fremhævede element har forskellig type i de forskellige mapper. Vælg "
 "hvad der skal gøres."
 
-#: directorymergewindow.cpp:2144
+#: directorymergewindow.cpp:2184
 #, kde-format
 msgid ""
 "The modification dates of the file are equal but the files are not. Select "
@@ -681,7 +681,7 @@ msgstr ""
 "Ændringsdatoerne for filerne er ens, men filerne er ikke ens. Vælg hvad der "
 "skal gøres."
 
-#: directorymergewindow.cpp:2148
+#: directorymergewindow.cpp:2188
 #, fuzzy, kde-format
 #| msgid ""
 #| "The highlighted item was changed in one directory and deleted in the "
@@ -693,7 +693,7 @@ msgstr ""
 "Det fremhævede element er blevet ændret i én mappe og slettet i en anden. "
 "Vælg hvad der skal gøres."
 
-#: directorymergewindow.cpp:2205
+#: directorymergewindow.cpp:2245
 #, fuzzy, kde-format
 #| msgid ""
 #| "This operation is currently not possible because directory merge is "
@@ -705,7 +705,7 @@ msgstr ""
 "Denne operation er ikke mulig lige nu da mappe-indfletningen kører for "
 "øjeblikket."
 
-#: directorymergewindow.cpp:2262
+#: directorymergewindow.cpp:2302
 #, kde-format
 msgid ""
 "There was an error in the last step.\n"
@@ -716,67 +716,67 @@ msgstr ""
 "Vil du fortsætte med det element der forårsagede fejlen eller vil du springe "
 "dette element over?"
 
-#: directorymergewindow.cpp:2264
+#: directorymergewindow.cpp:2304
 #, fuzzy, kde-format
 #| msgid "Continue merge after an error"
 msgctxt "Caption for message dialog"
 msgid "Continue merge after an error"
 msgstr "Fortsæt med indfletning efter en fejl"
 
-#: directorymergewindow.cpp:2265
+#: directorymergewindow.cpp:2305
 #, fuzzy, kde-format
 #| msgid "Continue With Last Item"
 msgctxt "Continue button title"
 msgid "Continue With Last Item"
 msgstr "Fortsæt med det sidste element"
 
-#: directorymergewindow.cpp:2266
+#: directorymergewindow.cpp:2306
 #, fuzzy, kde-format
 #| msgid "Skip Item"
 msgctxt "Skip button title"
 msgid "Skip Item"
 msgstr "Spring elementet over"
 
-#: directorymergewindow.cpp:2360
+#: directorymergewindow.cpp:2400
 #, kde-format
 msgid "Merge operation complete."
 msgstr "Indfletningsoperation færdig."
 
-#: directorymergewindow.cpp:2360 directorymergewindow.cpp:2363
+#: directorymergewindow.cpp:2400 directorymergewindow.cpp:2403
 #, kde-format
 msgid "Merge Complete"
 msgstr "Indfletning færdig"
 
-#: directorymergewindow.cpp:2374
+#: directorymergewindow.cpp:2414
 #, kde-format
 msgid ""
 "Simulated merge complete: Check if you agree with the proposed operations."
 msgstr ""
 "Simuleret indfletning færdig: Tjek om du er enig i de foreslåede operationer."
 
-#: directorymergewindow.cpp:2410
+#: directorymergewindow.cpp:2450
 #, fuzzy, kde-format
 #| msgid "An error occurred. Press OK to see detailed information.\n"
 msgid "An error occurred. Press OK to see detailed information."
 msgstr "Der opstod en fejl. Tryk på OK for at se detaljeret information.\n"
 
-#: directorymergewindow.cpp:2443
+#: directorymergewindow.cpp:2483
 #, kde-format
 msgid "Error: While deleting %1: Creating backup failed."
 msgstr "Fejl: Under sletning af %1: Det mislykkedes at lave sikkerhedskopi."
 
-#: directorymergewindow.cpp:2450
+#: directorymergewindow.cpp:2490
 #, fuzzy, kde-format
 #| msgid "delete directory recursively( %1 )"
 msgid "delete folder recursively( %1 )"
 msgstr "slet mappe rekursivt( %1 )"
 
-#: directorymergewindow.cpp:2452
+#: directorymergewindow.cpp:2492
 #, kde-format
 msgid "delete( %1 )"
 msgstr "slet( %1 )"
 
-#: directorymergewindow.cpp:2468
+#: directorymergewindow.cpp:2508
 #, fuzzy, kde-format
 #| msgid ""
 #| "Error: delete dir operation failed while trying to read the directory."
@@ -784,22 +784,22 @@ msgid "Error: delete folder operation failed while trying to read the folder."
 msgstr ""
 "Fejl: 'slet mappe'-operation mislykkedes under forsøget på at læse mappen."
 
-#: directorymergewindow.cpp:2484
+#: directorymergewindow.cpp:2524
 #, kde-format
 msgid "Error: rmdir( %1 ) operation failed."
 msgstr "Fejl: rmdir( %1 ) operation mislykkedes."
 
-#: directorymergewindow.cpp:2494
+#: directorymergewindow.cpp:2534
 #, kde-format
 msgid "Error: delete operation failed."
 msgstr "Fejl: slet-operation mislykkedes."
 
-#: directorymergewindow.cpp:2521
+#: directorymergewindow.cpp:2561
 #, kde-format
 msgid "manual merge( %1, %2, %3 -> %4)"
 msgstr "manuel indfletning( %1, %2, %3 -> %4)"
 
-#: directorymergewindow.cpp:2524
+#: directorymergewindow.cpp:2564
 #, kde-format
 msgid ""
 "     Note: After a manual merge the user should continue by pressing F7."
@@ -807,198 +807,198 @@ msgstr ""
 "     Bemærk: Efter en manuel indfletning skal brugeren fortsætte ved at "
 "trykke på F7."
 
-#: directorymergewindow.cpp:2551
+#: directorymergewindow.cpp:2591
 #, kde-format
 msgid "Error: copy( %1 -> %2 ) failed.Deleting existing destination failed."
 msgstr ""
 "Fejl: copy( %1 -> %2 ) mislykkedes. Sletning af eksisterende mål mislykkedes."
 
-#: directorymergewindow.cpp:2560
+#: directorymergewindow.cpp:2600
 #, kde-format
 msgid "copyLink( %1 -> %2 )"
 msgstr "copyLink( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2569
+#: directorymergewindow.cpp:2609
 #, kde-format
 msgid "Error: copyLink failed: Remote links are not yet supported."
 msgstr "Fejl: copyLink mislykkedes: Eksterne link er endnu ikke understøttede."
 
-#: directorymergewindow.cpp:2579
+#: directorymergewindow.cpp:2619
 #, kde-format
 msgid "Error: copyLink failed."
 msgstr "Fejl: copyLink mislykkedes."
 
-#: directorymergewindow.cpp:2602
+#: directorymergewindow.cpp:2642
 #, kde-format
 msgid "copy( %1 -> %2 )"
 msgstr "copy( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2628
+#: directorymergewindow.cpp:2668
 #, kde-format
 msgid "Error during rename( %1 -> %2 ): Cannot delete existing destination."
 msgstr "Fejl under rename( %1 -> %2 ): Kan ikke slette eksisterende mål."
 
-#: directorymergewindow.cpp:2635
+#: directorymergewindow.cpp:2675
 #, kde-format
 msgid "rename( %1 -> %2 )"
 msgstr "rename( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2644
+#: directorymergewindow.cpp:2684
 #, kde-format
 msgid "Error: Rename failed."
 msgstr "Fejl: Omdøbning mislykkedes."
 
-#: directorymergewindow.cpp:2662
+#: directorymergewindow.cpp:2702
 #, kde-format
 msgid "Error during makeDir of %1. Cannot delete existing file."
 msgstr "Fejl ved makeDir af %1. Kan ikke slette eksisterende fil."
 
-#: directorymergewindow.cpp:2679
+#: directorymergewindow.cpp:2719
 #, kde-format
 msgid "makeDir( %1 )"
 msgstr "makeDir( %1 )"
 
-#: directorymergewindow.cpp:2689
+#: directorymergewindow.cpp:2729
 #, fuzzy, kde-format
 #| msgid "Error while creating directory."
 msgid "Error while creating folder."
 msgstr "Fejl ved oprettelse af mappe."
 
-#: directorymergewindow.cpp:2725 directorymergewindow.cpp:2807
-#: directorymergewindow.cpp:2838
+#: directorymergewindow.cpp:2765 directorymergewindow.cpp:2847
+#: directorymergewindow.cpp:2878
 #, fuzzy, kde-format
 #| msgid "Dest: "
 msgctxt "@label:textbox"
 msgid "Dest: "
 msgstr "Dest: "
 
-#: directorymergewindow.cpp:2733 directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2773 directorymergewindow.cpp:2801
 #, fuzzy, kde-format
 #| msgid "Opening files..."
 msgctxt "Header label"
 msgid "Folder"
 msgstr "Åbner filer..."
 
-#: directorymergewindow.cpp:2733
+#: directorymergewindow.cpp:2773
 #, fuzzy, kde-format
 #| msgid "Type"
 msgctxt "Header label"
 msgid "Type"
 msgstr "Type"
 
-#: directorymergewindow.cpp:2733
+#: directorymergewindow.cpp:2773
 #, fuzzy, kde-format
 #| msgid "Size"
 msgctxt "Header label"
 msgid "Size"
 msgstr "Størrelse"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, fuzzy, kde-format
 #| msgid "Attr"
 msgctxt "Header label"
 msgid "Attr"
 msgstr "Attr"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, fuzzy, kde-format
 #| msgid "Last Modification"
 msgctxt "Header label"
 msgid "Last Modification"
 msgstr "Sidste ændring"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, fuzzy, kde-format
 #| msgid "Link-Destination"
 msgctxt "Header label"
 msgid "Link-Destination"
 msgstr "Link-destination"
 
-#: directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2801
 #, fuzzy, kde-format
 #| msgid "File"
 msgctxt "Header label"
 msgid "File"
 msgstr "Fil"
 
-#: directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2801
 #, fuzzy, kde-format
 #| msgid "Link: "
 msgctxt "Header label ending"
 msgid "-Link"
 msgstr "Link: "
 
-#: directorymergewindow.cpp:2767
+#: directorymergewindow.cpp:2807
 #, fuzzy, kde-format
 #| msgid "not available"
 msgctxt "Header label"
 msgid "not available"
 msgstr "ikke tilgængelig"
 
-#: directorymergewindow.cpp:2781
+#: directorymergewindow.cpp:2821
 #, kde-format
 msgid "A (Dest): "
 msgstr "A (Dest): "
 
-#: directorymergewindow.cpp:2785
+#: directorymergewindow.cpp:2825
 #, kde-format
 msgid "A:    "
 msgstr ""
 
-#: directorymergewindow.cpp:2785
+#: directorymergewindow.cpp:2825
 #, kde-format
 msgid "A (Base): "
 msgstr "A (Basis): "
 
-#: directorymergewindow.cpp:2791
+#: directorymergewindow.cpp:2831
 #, kde-format
 msgid "B (Dest): "
 msgstr "B (Dest): "
 
-#: directorymergewindow.cpp:2795
+#: directorymergewindow.cpp:2835
 #, kde-format
 msgid "B:    "
 msgstr ""
 
-#: directorymergewindow.cpp:2800
+#: directorymergewindow.cpp:2840
 #, kde-format
 msgid "C (Dest): "
 msgstr "C (Dest): "
 
-#: directorymergewindow.cpp:2804
+#: directorymergewindow.cpp:2844
 #, kde-format
 msgid "C:    "
 msgstr ""
 
 #. i18n("Saving Directory Merge State ..."));
-#: directorymergewindow.cpp:2848
+#: directorymergewindow.cpp:2888
 #, fuzzy, kde-format
 #| msgid "Save Directory Merge State As..."
 msgid "Save Folder Merge State As..."
 msgstr "Gem tilstand for mappesammenfletning som..."
 
-#: directorymergewindow.cpp:2955
+#: directorymergewindow.cpp:2993
 #, fuzzy, kde-format
 #| msgid "Start/Continue Directory Merge"
 msgid "Start/Continue Folder Merge"
 msgstr "Start/Fortsæt mappeindfletning"
 
-#: directorymergewindow.cpp:2956
+#: directorymergewindow.cpp:2994
 #, kde-format
 msgid "Run Operation for Current Item"
 msgstr "Kør operation for dette element"
 
-#: directorymergewindow.cpp:2957
+#: directorymergewindow.cpp:2995
 #, kde-format
 msgid "Compare Selected File"
 msgstr "Sammenlign udvalgt fil"
 
-#: directorymergewindow.cpp:2958
+#: directorymergewindow.cpp:2996
 #, kde-format
 msgid "Merge Current File"
 msgstr "Indflet udvalgt fil"
 
-#: directorymergewindow.cpp:2958
+#: directorymergewindow.cpp:2996
 #, kde-format
 msgid ""
 "Merge\n"
@@ -1007,58 +1007,58 @@ msgstr ""
 "Sammenflet\n"
 "fil"
 
-#: directorymergewindow.cpp:2959
+#: directorymergewindow.cpp:2997
 #, fuzzy, kde-format
 #| msgid "Fold All Subdirs"
 msgid "Fold All Subfolders"
 msgstr "Fold alle undermapper sammen"
 
-#: directorymergewindow.cpp:2960
+#: directorymergewindow.cpp:2998
 #, fuzzy, kde-format
 #| msgid "Unfold All Subdirs"
 msgid "Unfold All Subfolders"
 msgstr "Fold alle undermapper ud"
 
-#: directorymergewindow.cpp:2961
+#: directorymergewindow.cpp:2999
 #, kde-format
 msgid "Rescan"
 msgstr "Genscan"
 
 #. i18n("Save Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotSaveMergeState, ac, "dir_save_merge_state");
 #. i18n("Load Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotLoadMergeState, ac, "dir_load_merge_state");
-#: directorymergewindow.cpp:2964
+#: directorymergewindow.cpp:3002
 #, kde-format
 msgid "Choose A for All Items"
 msgstr "Vælg A for alle elementer"
 
-#: directorymergewindow.cpp:2965
+#: directorymergewindow.cpp:3003
 #, kde-format
 msgid "Choose B for All Items"
 msgstr "Vælg B for alle elementer"
 
-#: directorymergewindow.cpp:2966
+#: directorymergewindow.cpp:3004
 #, kde-format
 msgid "Choose C for All Items"
 msgstr "Vælg C for alle elementer"
 
-#: directorymergewindow.cpp:2967
+#: directorymergewindow.cpp:3005
 #, kde-format
 msgid "Auto-Choose Operation for All Items"
 msgstr "Auto-vælg operation for alle elementer"
 
-#: directorymergewindow.cpp:2968
+#: directorymergewindow.cpp:3006
 #, kde-format
 msgid "No Operation for All Items"
 msgstr "Ingen operation for alle elementer"
 
 #. i18n("Synchronize Directories"), 0, this, &DirectoryMergeWindow::slotSynchronizeDirectories, ac, "dir_synchronize_directories");
 #. d->m_pDirChooseNewerFiles = GuiUtils::createAction< KToggleAction >(i18n("Copy Newer Files Instead of Merging"), 0, this, &DirectoryMergeWindow::slotChooseNewerFiles, ac, "dir_choose_newer_files");
-#: directorymergewindow.cpp:2973
+#: directorymergewindow.cpp:3011
 #, kde-format
 msgid "Show Identical Files"
 msgstr "Vis identiske filer"
 
-#: directorymergewindow.cpp:2973
+#: directorymergewindow.cpp:3011
 #, kde-format
 msgid ""
 "Identical\n"
@@ -1067,17 +1067,17 @@ msgstr ""
 "Identiske\n"
 "filer"
 
-#: directorymergewindow.cpp:2974
+#: directorymergewindow.cpp:3012
 #, kde-format
 msgid "Show Different Files"
 msgstr "Vis forskellige filer"
 
-#: directorymergewindow.cpp:2975
+#: directorymergewindow.cpp:3013
 #, kde-format
 msgid "Show Files only in A"
 msgstr "Vis kun filer i A"
 
-#: directorymergewindow.cpp:2975
+#: directorymergewindow.cpp:3013
 #, kde-format
 msgid ""
 "Files\n"
@@ -1086,12 +1086,12 @@ msgstr ""
 "Filer\n"
 "kun i A"
 
-#: directorymergewindow.cpp:2976
+#: directorymergewindow.cpp:3014
 #, kde-format
 msgid "Show Files only in B"
 msgstr "Vis kun filer i B"
 
-#: directorymergewindow.cpp:2976
+#: directorymergewindow.cpp:3014
 #, kde-format
 msgid ""
 "Files\n"
@@ -1100,12 +1100,12 @@ msgstr ""
 "Filer\n"
 "kun i B"
 
-#: directorymergewindow.cpp:2977
+#: directorymergewindow.cpp:3015
 #, kde-format
 msgid "Show Files only in C"
 msgstr "Vis filer som kun er i C"
 
-#: directorymergewindow.cpp:2977
+#: directorymergewindow.cpp:3015
 #, kde-format
 msgid ""
 "Files\n"
@@ -1114,104 +1114,104 @@ msgstr ""
 "Filer\n"
 "kun i C"
 
-#: directorymergewindow.cpp:2981
+#: directorymergewindow.cpp:3019
 #, kde-format
 msgid "Compare Explicitly Selected Files"
 msgstr "Sammenlign eksplicit markerede filer"
 
-#: directorymergewindow.cpp:2982
+#: directorymergewindow.cpp:3020
 #, kde-format
 msgid "Merge Explicitly Selected Files"
 msgstr "Sammenflet eksplicit markerede filer"
 
-#: directorymergewindow.cpp:2984 directorymergewindow.cpp:2991
+#: directorymergewindow.cpp:3022 directorymergewindow.cpp:3029
 #, kde-format
 msgid "Do Nothing"
 msgstr "Gør intet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mergeCheckBox)
-#: directorymergewindow.cpp:2988 opendialog.ui:68
+#: directorymergewindow.cpp:3026 opendialog.ui:68
 #, kde-format
 msgid "Merge"
 msgstr "Indflet"
 
-#: directorymergewindow.cpp:2989
+#: directorymergewindow.cpp:3027
 #, kde-format
 msgid "Delete (if exists)"
 msgstr "Slet (hvis det eksisterer)"
 
-#: directorymergewindow.cpp:2992
+#: directorymergewindow.cpp:3030
 #, kde-format
 msgid "Copy A to B"
 msgstr "Kopiér A til B"
 
-#: directorymergewindow.cpp:2993
+#: directorymergewindow.cpp:3031
 #, kde-format
 msgid "Copy B to A"
 msgstr "Kopiér B til A"
 
-#: directorymergewindow.cpp:2994
+#: directorymergewindow.cpp:3032
 #, kde-format
 msgid "Delete A"
 msgstr "Slet A"
 
-#: directorymergewindow.cpp:2995
+#: directorymergewindow.cpp:3033
 #, kde-format
 msgid "Delete B"
 msgstr "Slet B"
 
-#: directorymergewindow.cpp:2996
+#: directorymergewindow.cpp:3034
 #, kde-format
 msgid "Delete A && B"
 msgstr "Slet A && B"
 
-#: directorymergewindow.cpp:2997
+#: directorymergewindow.cpp:3035
 #, kde-format
 msgid "Merge to A"
 msgstr "Indflet til A"
 
-#: directorymergewindow.cpp:2998
+#: directorymergewindow.cpp:3036
 #, kde-format
 msgid "Merge to B"
 msgstr "Indflet til B"
 
-#: directorymergewindow.cpp:2999
+#: directorymergewindow.cpp:3037
 #, kde-format
 msgid "Merge to A && B"
 msgstr "Indflet til A && B"
 
-#: fileaccess.cpp:526
+#: fileaccess.cpp:527
 #, kde-format
 msgctxt "@info:shell"
 msgid "Unable to determine full url. No parent specified."
 msgstr ""
 
-#: fileaccess.cpp:538
+#: fileaccess.cpp:539
 #, kde-format
 msgctxt "@info:shell"
 msgid "Parent and child could not be distinguished."
 msgstr ""
 
-#: fileaccess.cpp:542
+#: fileaccess.cpp:543
 #, kde-format
 msgctxt "@info:shell"
 msgid "Computed url is: "
 msgstr ""
 
-#: fileaccess.cpp:800
+#: fileaccess.cpp:801
 #, fuzzy, kde-format
 #| msgid "Reading file: %1"
 msgctxt "@info %1 is a path"
 msgid "Failed to read file: %1"
 msgstr "Læser fil: %1"
 
-#: fileaccess.cpp:808 fileaccess.cpp:836
+#: fileaccess.cpp:809 fileaccess.cpp:837
 #, kde-format
 msgctxt "@info %1 is a path"
 msgid "User cancelled read operation on %1"
 msgstr ""
 
-#: fileaccess.cpp:872
+#: fileaccess.cpp:873
 #, fuzzy, kde-format
 #| msgid "This affects all merge operations."
 msgctxt "@info:status"
@@ -1782,13 +1782,13 @@ msgstr "Mappe && tekst opdelt skærmvisning"
 msgid "Toggle Between Folder && Text View"
 msgstr "Skift mellem Mappe && tekstvisning"
 
-#: kdiff3.cpp:866 kdiff3.cpp:968 kdiff3.cpp:993 kdiff3.cpp:1250 pdiff.cpp:814
+#: kdiff3.cpp:866 kdiff3.cpp:968 kdiff3.cpp:993 kdiff3.cpp:1255 pdiff.cpp:814
 #: pdiff.cpp:883 pdiff.cpp:919 pdiff.cpp:928 pdiff.cpp:986 pdiff.cpp:994
 #, kde-format
 msgid "Ready."
 msgstr "Klar."
 
-#: kdiff3.cpp:912 pdiff.cpp:1522
+#: kdiff3.cpp:912 pdiff.cpp:1575
 #, fuzzy, kde-format
 #| msgid "The merge result hasn't been saved."
 msgid "The merge result has not been saved."
@@ -1804,7 +1804,7 @@ msgstr "Gem && afslut"
 msgid "Quit Without Saving"
 msgstr "Afslut uden at gemme"
 
-#: kdiff3.cpp:923 pdiff.cpp:1533
+#: kdiff3.cpp:923 pdiff.cpp:1586
 #, kde-format
 msgid "Saving the merge result failed."
 msgstr "Det mislykkedes at gemme indfletningsresultatet."
@@ -1835,44 +1835,44 @@ msgstr "Gemmer fil med nyt filnavn..."
 msgid "Save As..."
 msgstr "Gem som..."
 
-#: kdiff3.cpp:999
+#: kdiff3.cpp:1002
 #, kde-format
 msgid "Printing not implemented."
 msgstr "Udskrift er ikke implementeret."
 
-#: kdiff3.cpp:1040
+#: kdiff3.cpp:1043
 #, kde-format
 msgid "Printing..."
 msgstr "Udskriver..."
 
-#: kdiff3.cpp:1138
+#: kdiff3.cpp:1142
 #, kde-format
 msgctxt "Status message"
 msgid "Printing page %1 of %2"
 msgstr ""
 
-#: kdiff3.cpp:1185
+#: kdiff3.cpp:1189
 #, fuzzy, kde-format
 #| msgid "Selection"
 msgid " (Selection)"
 msgstr "Markering"
 
-#: kdiff3.cpp:1214
+#: kdiff3.cpp:1219
 #, kde-format
 msgid "Printing completed."
 msgstr "Udskrift færdig."
 
-#: kdiff3.cpp:1218
+#: kdiff3.cpp:1223
 #, kde-format
 msgid "Printing aborted."
 msgstr "Udskrift afbrudt."
 
-#: kdiff3.cpp:1225
+#: kdiff3.cpp:1230
 #, kde-format
 msgid "Exiting..."
 msgstr "Går ud..."
 
-#: kdiff3.cpp:1235
+#: kdiff3.cpp:1240
 #, kde-format
 msgid "Toggle the statusbar..."
 msgstr "Slå statuslinje til/fra..."
@@ -2057,32 +2057,32 @@ msgstr "fil3 der skal åbnes"
 msgid "See kdiff3 --help for supported options."
 msgstr ""
 
-#: MergeFileInfos.cpp:393
+#: MergeFileInfos.cpp:398
 #, kde-format
 msgid "Unable to compare non-normal file with normal file."
 msgstr ""
 
-#: MergeFileInfos.cpp:416
+#: MergeFileInfos.cpp:421
 #, kde-format
 msgid "Mix of links and normal files."
 msgstr "Blanding af link og normale filer."
 
-#: MergeFileInfos.cpp:424
+#: MergeFileInfos.cpp:429
 #, kde-format
 msgid "Link: "
 msgstr "Link: "
 
-#: MergeFileInfos.cpp:434
+#: MergeFileInfos.cpp:439
 #, kde-format
 msgid "Size. "
 msgstr "Størrelse. "
 
-#: MergeFileInfos.cpp:450 MergeFileInfos.cpp:460
+#: MergeFileInfos.cpp:455 MergeFileInfos.cpp:465
 #, kde-format
 msgid "Date & Size: "
 msgstr "Dato & Størrelse: "
 
-#: MergeFileInfos.cpp:481
+#: MergeFileInfos.cpp:486
 #, fuzzy, kde-format
 #| msgid "Comparing file..."
 msgctxt "Status message"
@@ -3751,48 +3751,48 @@ msgstr "Ok"
 msgid "Go to Line"
 msgstr "Gå til sidste delta"
 
-#: pdiff.cpp:1301
+#: pdiff.cpp:1331
 #, kde-format
 msgid "Word wrap (Cancel disables word wrap)"
 msgstr ""
 
-#: pdiff.cpp:1301
+#: pdiff.cpp:1331
 #, kde-format
 msgid "Calculating max width for horizontal scrollbar"
 msgstr ""
 
-#: pdiff.cpp:1524
+#: pdiff.cpp:1577
 #, kde-format
 msgid "Save && Continue"
 msgstr "Gem && Fortsæt"
 
-#: pdiff.cpp:1525
+#: pdiff.cpp:1578
 #, kde-format
 msgid "Continue Without Saving"
 msgstr "Fortsæt uden at gemme"
 
-#: pdiff.cpp:1716
+#: pdiff.cpp:1769
 #, kde-format
 msgid "Search complete."
 msgstr "Søgning færdig."
 
-#: pdiff.cpp:1716
+#: pdiff.cpp:1769
 #, kde-format
 msgid "Search Complete"
 msgstr "Søgning færdig"
 
-#: pdiff.cpp:1897
+#: pdiff.cpp:1950
 #, kde-format
 msgid "Nothing is selected in either diff input window."
 msgstr "Ingenting er markeret i inddatavindue med sammenligning."
 
-#: pdiff.cpp:1897
+#: pdiff.cpp:1950
 #, kde-format
 msgid "Error while adding manual diff range"
 msgstr "Fejl ved tilføjelse manuelt sammenligningsområde"
 
 #. i18n: ectx: property (text), widget (QPushButton, abortButton)
-#: progress.cpp:54 progressdialog.ui:100
+#: progress.cpp:57 progressdialog.ui:100
 #, kde-format
 msgid "&Cancel"
 msgstr "&Annullér"
@@ -3959,24 +3959,24 @@ msgstr "Skrivning af udklipsholderdata til midlertidig fil mislykkedes."
 msgid "From Clipboard"
 msgstr "Fra udklipsholderen"
 
-#: SourceData.cpp:344
+#: SourceData.cpp:345
 #, fuzzy, kde-format
 #| msgid "Mix of links and normal files."
 msgid "%1 is not a normal file."
 msgstr "Blanding af link og normale filer."
 
-#: SourceData.cpp:381
+#: SourceData.cpp:382
 #, kde-format
 msgctxt "Error message. %1 = filepath"
 msgid "File %1 too large to process. Skipping."
 msgstr ""
 
-#: SourceData.cpp:410
+#: SourceData.cpp:411
 #, kde-format
 msgid "    Temp file is: %1"
 msgstr ""
 
-#: SourceData.cpp:448
+#: SourceData.cpp:449
 #, kde-format
 msgid ""
 "Preprocessing possibly failed. Check this command:\n"
@@ -3991,7 +3991,7 @@ msgstr ""
 "\n"
 "Forbehandlingskommandoen vil blive deaktiveret nu."
 
-#: SourceData.cpp:511
+#: SourceData.cpp:512
 #, kde-format
 msgid ""
 "The line-matching-preprocessing possibly failed. Check this command:\n"
@@ -4007,7 +4007,7 @@ msgstr ""
 "\n"
 "Forbehandlingskommandoen til linje-matchning vil blibe deaktiveret nu."
 
-#: SourceData.cpp:517
+#: SourceData.cpp:518
 #, fuzzy, kde-format
 #| msgid "Reading file: %1"
 msgctxt "Read error message. %1 = filepath"

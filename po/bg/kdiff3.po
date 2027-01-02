@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdiff3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-24 02:41+0000\n"
+"POT-Creation-Date: 2027-01-02 03:00+0000\n"
 "PO-Revision-Date: 2026-08-12 23:08+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -109,94 +109,94 @@ msgstr ""
 msgid "Severe Internal Error"
 msgstr "Сериозна вътрешна грешка"
 
-#: difftextwindow.cpp:641
+#: difftextwindow.cpp:646
 #, kde-format
 msgid "File %1: Line %2"
 msgstr "Файл %1: ред %2"
 
-#: difftextwindow.cpp:643
+#: difftextwindow.cpp:648
 #, kde-format
 msgid "File %1: Line not available"
 msgstr "Файл %1: ред не е наличен"
 
-#: difftextwindow.cpp:1971
+#: difftextwindow.cpp:1992
 #, kde-format
 msgctxt "@label:textbox Encoding for text"
 msgid "Encoding:"
 msgstr "Кодова таблица:"
 
-#: difftextwindow.cpp:1975
+#: difftextwindow.cpp:1996
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Line end style:"
 msgstr "Край на ред:"
 
-#: difftextwindow.cpp:2000
+#: difftextwindow.cpp:2021
 #, kde-format
 msgid "A (Base)"
 msgstr "A (Базов)"
 
-#: difftextwindow.cpp:2002
+#: difftextwindow.cpp:2023
 #, kde-format
 msgctxt "@label:textbox Encoding for text, %1 = encoding name"
 msgid "Encoding: %1"
 msgstr "Кодиране: %1"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, kde-format
 msgctxt "@item:intext line ending type"
 msgid "DOS"
 msgstr "DOS"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, kde-format
 msgctxt "@item:intext line ending type"
 msgid "Unix"
 msgstr "Unix"
 
-#: difftextwindow.cpp:2003
+#: difftextwindow.cpp:2024
 #, kde-format
 msgctxt "@label:textbox %1 = line ending style"
 msgid "Line end style: %1"
 msgstr "Стил на завършване на реда: %1"
 
-#: difftextwindow.cpp:2004
+#: difftextwindow.cpp:2025
 #, kde-format
 msgctxt "@item:intext line ending style not recognized"
 msgid "Unknown"
 msgstr "Неизвестно"
 
-#: difftextwindow.cpp:2032 kdiff3.cpp:1056
+#: difftextwindow.cpp:2053 kdiff3.cpp:1059
 #, kde-format
 msgid "Top line"
 msgstr "Най-горен ред"
 
-#: difftextwindow.cpp:2042
+#: difftextwindow.cpp:2063
 #, kde-format
 msgid "End"
 msgstr "Край"
 
-#: difftextwindow.cpp:2098 smalldialogs.cpp:163
+#: difftextwindow.cpp:2119 smalldialogs.cpp:163
 #, kde-format
 msgid "Open File"
 msgstr "Отваряне на файл"
 
-#: difftextwindow.cpp:2144 optiondialog.cpp:387
+#: difftextwindow.cpp:2165 optiondialog.cpp:387
 #, kde-format
 msgid "Unicode, 8 bit"
 msgstr "Unicode, 8 бита"
 
-#: difftextwindow.cpp:2145
+#: difftextwindow.cpp:2166
 #, kde-format
 msgid "Unicode, 8 bit (BOM)"
 msgstr "Unicode, 8 bit (BOM)"
 
-#: difftextwindow.cpp:2146
+#: difftextwindow.cpp:2167
 #, kde-format
 msgid "System"
 msgstr "Система"
 
-#: difftextwindow.cpp:2158
+#: difftextwindow.cpp:2179
 #, kde-format
 msgid "Other"
 msgstr "Друго"
@@ -373,7 +373,7 @@ msgstr ""
 "прекъснете сливането и да сканирате папката отново?"
 
 #: directorymergewindow.cpp:692 kdiff3.cpp:913 kdiff3.cpp:923 kdiff3.cpp:935
-#: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1523 pdiff.cpp:1533
+#: mergeresultwindow.cpp:305 pdiff.cpp:730 pdiff.cpp:1576 pdiff.cpp:1586
 #, kde-format
 msgctxt "Error dialog title"
 msgid "Warning"
@@ -494,17 +494,17 @@ msgstr ""
 msgid "Number of manual merges: %1"
 msgstr "Брой ръчни сливания: %1"
 
-#: directorymergewindow.cpp:1254
+#: directorymergewindow.cpp:1260
 #, kde-format
 msgid "This affects all merge operations."
 msgstr "Това засяга всички операции по сливане."
 
-#: directorymergewindow.cpp:1255
+#: directorymergewindow.cpp:1261
 #, kde-format
 msgid "Changing All Merge Operations"
 msgstr "Промяна на всички операции по сливане"
 
-#: directorymergewindow.cpp:1332
+#: directorymergewindow.cpp:1338
 #, kde-format
 msgid ""
 "Processing %1 / %2\n"
@@ -513,49 +513,49 @@ msgstr ""
 "Обработка на %1 / %2\n"
 "%3"
 
-#: directorymergewindow.cpp:1378 directorymergewindow.cpp:1382
+#: directorymergewindow.cpp:1384 directorymergewindow.cpp:1388
 #, kde-format
 msgid "Some files could not be processed."
 msgstr "Някои файлове не могат да бъдат обработени."
 
-#: directorymergewindow.cpp:1385
+#: directorymergewindow.cpp:1391
 #, kde-format
 msgid "Aborting due to too many errors."
 msgstr "Прекъсване поради твърде много грешки."
 
-#: directorymergewindow.cpp:1873 directorymergewindow.cpp:1898
-#: directorymergewindow.cpp:1923
+#: directorymergewindow.cpp:1913 directorymergewindow.cpp:1938
+#: directorymergewindow.cpp:1963
 #, kde-format
 msgid "This operation is currently not possible."
 msgstr "Това действие в момента не е възможно."
 
-#: directorymergewindow.cpp:1873 directorymergewindow.cpp:1898
-#: directorymergewindow.cpp:1923 directorymergewindow.cpp:2205
+#: directorymergewindow.cpp:1913 directorymergewindow.cpp:1938
+#: directorymergewindow.cpp:1963 directorymergewindow.cpp:2245
 #, kde-format
 msgid "Operation Not Possible"
 msgstr "Действието не е възможно"
 
-#: directorymergewindow.cpp:1970
+#: directorymergewindow.cpp:2010
 #, kde-format
 msgid "An error occurred while copying."
 msgstr "По време на копирането е възникнала грешка."
 
-#: directorymergewindow.cpp:1971 directorymergewindow.cpp:2411
+#: directorymergewindow.cpp:2011 directorymergewindow.cpp:2451
 #, kde-format
 msgid "Merge Error"
 msgstr "Грешка при сливане"
 
-#: directorymergewindow.cpp:2049
+#: directorymergewindow.cpp:2089
 #, kde-format
 msgid "Unknown merge operation. (This must never happen!)"
 msgstr "Непозната операция за сливане. (Това не трябва да се случва никога!)"
 
-#: directorymergewindow.cpp:2094
+#: directorymergewindow.cpp:2134
 #, kde-format
 msgid "Unknown merge operation."
 msgstr "Непозната операция за сливане."
 
-#: directorymergewindow.cpp:2107
+#: directorymergewindow.cpp:2147
 #, kde-format
 msgid ""
 "The merge is about to begin.\n"
@@ -575,25 +575,25 @@ msgstr ""
 "Имайте предвид, че тази програма е все още бета версия и изобщо НЯМА "
 "ГАРАНЦИЯ! Правете резервни копия на важната информация!"
 
-#: directorymergewindow.cpp:2112
+#: directorymergewindow.cpp:2152
 #, kde-format
 msgctxt "Caption"
 msgid "Starting Merge"
 msgstr "Стартиране на сливането"
 
-#: directorymergewindow.cpp:2113
+#: directorymergewindow.cpp:2153
 #, kde-format
 msgctxt "Button title to confirm merge"
 msgid "Do It"
 msgstr "Изпълнение"
 
-#: directorymergewindow.cpp:2114
+#: directorymergewindow.cpp:2154
 #, kde-format
 msgctxt "Button title to simulate merge"
 msgid "Simulate It"
 msgstr "Симулация"
 
-#: directorymergewindow.cpp:2140
+#: directorymergewindow.cpp:2180
 #, kde-format
 msgid ""
 "The highlighted item has a different type in the different folders. Select "
@@ -602,7 +602,7 @@ msgstr ""
 "Подчертаният елемент има различен тип в различните папки. Изберете какво да "
 "направите."
 
-#: directorymergewindow.cpp:2144
+#: directorymergewindow.cpp:2184
 #, kde-format
 msgid ""
 "The modification dates of the file are equal but the files are not. Select "
@@ -611,7 +611,7 @@ msgstr ""
 "Датите на последна промяна на файловете са еднакви, но файловете не са. "
 "Изберете какво да се направи."
 
-#: directorymergewindow.cpp:2148
+#: directorymergewindow.cpp:2188
 #, kde-format
 msgid ""
 "The highlighted item was changed in one folder and deleted in the other. "
@@ -620,7 +620,7 @@ msgstr ""
 "Подчертаният елемент е променен в едната папка, а е изтрит в другата. "
 "Изберете какво да направите."
 
-#: directorymergewindow.cpp:2205
+#: directorymergewindow.cpp:2245
 #, kde-format
 msgid ""
 "This operation is currently not possible because folder merge is currently "
@@ -629,7 +629,7 @@ msgstr ""
 "Тази операция в момента не е възможна, тъй като в момента се извършва "
 "сливане на папки."
 
-#: directorymergewindow.cpp:2262
+#: directorymergewindow.cpp:2302
 #, kde-format
 msgid ""
 "There was an error in the last step.\n"
@@ -640,35 +640,35 @@ msgstr ""
 "Искате ли да продължите с елемента, който е причинил тази грешка или ще го "
 "прескочите?"
 
-#: directorymergewindow.cpp:2264
+#: directorymergewindow.cpp:2304
 #, kde-format
 msgctxt "Caption for message dialog"
 msgid "Continue merge after an error"
 msgstr "Продължаване на сливането след грешката"
 
-#: directorymergewindow.cpp:2265
+#: directorymergewindow.cpp:2305
 #, kde-format
 msgctxt "Continue button title"
 msgid "Continue With Last Item"
 msgstr "Продължаване с последния елемент"
 
-#: directorymergewindow.cpp:2266
+#: directorymergewindow.cpp:2306
 #, kde-format
 msgctxt "Skip button title"
 msgid "Skip Item"
 msgstr "Прескачане на елемент"
 
-#: directorymergewindow.cpp:2360
+#: directorymergewindow.cpp:2400
 #, kde-format
 msgid "Merge operation complete."
 msgstr "Операцията по сливане завърши."
 
-#: directorymergewindow.cpp:2360 directorymergewindow.cpp:2363
+#: directorymergewindow.cpp:2400 directorymergewindow.cpp:2403
 #, kde-format
 msgid "Merge Complete"
 msgstr "Сливането завърши"
 
-#: directorymergewindow.cpp:2374
+#: directorymergewindow.cpp:2414
 #, kde-format
 msgid ""
 "Simulated merge complete: Check if you agree with the proposed operations."
@@ -676,51 +676,51 @@ msgstr ""
 "Симулацията на сливане завърши: Проверете дали сте съгласни с предложените "
 "действия."
 
-#: directorymergewindow.cpp:2410
+#: directorymergewindow.cpp:2450
 #, kde-format
 msgid "An error occurred. Press OK to see detailed information."
 msgstr "Възникна грешка. Натиснете OK, за да видите подробна информация."
 
-#: directorymergewindow.cpp:2443
+#: directorymergewindow.cpp:2483
 #, kde-format
 msgid "Error: While deleting %1: Creating backup failed."
 msgstr ""
 "Грешка: По време на изтриването на %1: Създаването на резервно копие беше "
 "неуспешно."
 
-#: directorymergewindow.cpp:2450
+#: directorymergewindow.cpp:2490
 #, kde-format
 msgid "delete folder recursively( %1 )"
 msgstr "изтриване на папка рекурсивно( %1 )"
 
-#: directorymergewindow.cpp:2452
+#: directorymergewindow.cpp:2492
 #, kde-format
 msgid "delete( %1 )"
 msgstr "изтриване( %1 )"
 
-#: directorymergewindow.cpp:2468
+#: directorymergewindow.cpp:2508
 #, kde-format
 msgid "Error: delete folder operation failed while trying to read the folder."
 msgstr ""
 "Грешка: операцията за изтриване на папка се провали, докато се опитваше да "
 "прочете папката."
 
-#: directorymergewindow.cpp:2484
+#: directorymergewindow.cpp:2524
 #, kde-format
 msgid "Error: rmdir( %1 ) operation failed."
 msgstr "Грешка: операцията по изтриване на директория( %1 ) беше неуспешна."
 
-#: directorymergewindow.cpp:2494
+#: directorymergewindow.cpp:2534
 #, kde-format
 msgid "Error: delete operation failed."
 msgstr "Грешка: операцията по изтриване беше неуспешна."
 
-#: directorymergewindow.cpp:2521
+#: directorymergewindow.cpp:2561
 #, kde-format
 msgid "manual merge( %1, %2, %3 -> %4)"
 msgstr "ръчно сливане( %1, %2, %3 -> %4)"
 
-#: directorymergewindow.cpp:2524
+#: directorymergewindow.cpp:2564
 #, kde-format
 msgid ""
 "     Note: After a manual merge the user should continue by pressing F7."
@@ -728,192 +728,192 @@ msgstr ""
 "     Забележка: След ръчно сливане, потребителят трябва да натисне клавиш "
 "F7, за да продължи."
 
-#: directorymergewindow.cpp:2551
+#: directorymergewindow.cpp:2591
 #, kde-format
 msgid "Error: copy( %1 -> %2 ) failed.Deleting existing destination failed."
 msgstr ""
 "Грешка: копирането на ( %1 -> %2 ) беше неуспешно. Изтриването на "
 "съществуващото местоназначение е неуспешно."
 
-#: directorymergewindow.cpp:2560
+#: directorymergewindow.cpp:2600
 #, kde-format
 msgid "copyLink( %1 -> %2 )"
 msgstr "копиране на препратка( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2569
+#: directorymergewindow.cpp:2609
 #, kde-format
 msgid "Error: copyLink failed: Remote links are not yet supported."
 msgstr ""
 "Грешка: копирането на препратка беше неуспешно: Отдалечени препратки не се "
 "поддържат."
 
-#: directorymergewindow.cpp:2579
+#: directorymergewindow.cpp:2619
 #, kde-format
 msgid "Error: copyLink failed."
 msgstr "Грешка: копирането на препратка беше неуспешно."
 
-#: directorymergewindow.cpp:2602
+#: directorymergewindow.cpp:2642
 #, kde-format
 msgid "copy( %1 -> %2 )"
 msgstr "копиране( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2628
+#: directorymergewindow.cpp:2668
 #, kde-format
 msgid "Error during rename( %1 -> %2 ): Cannot delete existing destination."
 msgstr ""
 "Грешка по време на преименуване( %1 -> %2 ): Изтриването на съществуващото "
 "местоназначение беше неуспешно."
 
-#: directorymergewindow.cpp:2635
+#: directorymergewindow.cpp:2675
 #, kde-format
 msgid "rename( %1 -> %2 )"
 msgstr "преименуване( %1 -> %2 )"
 
-#: directorymergewindow.cpp:2644
+#: directorymergewindow.cpp:2684
 #, kde-format
 msgid "Error: Rename failed."
 msgstr "Грешка: Преименуването беше неуспешно."
 
-#: directorymergewindow.cpp:2662
+#: directorymergewindow.cpp:2702
 #, kde-format
 msgid "Error during makeDir of %1. Cannot delete existing file."
 msgstr ""
 "Грешка по време на създаване на директория %1. Не може да се изтрие "
 "съществуващ файл."
 
-#: directorymergewindow.cpp:2679
+#: directorymergewindow.cpp:2719
 #, kde-format
 msgid "makeDir( %1 )"
 msgstr "създаване на директория( %1 )"
 
-#: directorymergewindow.cpp:2689
+#: directorymergewindow.cpp:2729
 #, kde-format
 msgid "Error while creating folder."
 msgstr "Грешка при създаването на папка."
 
-#: directorymergewindow.cpp:2725 directorymergewindow.cpp:2807
-#: directorymergewindow.cpp:2838
+#: directorymergewindow.cpp:2765 directorymergewindow.cpp:2847
+#: directorymergewindow.cpp:2878
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Dest: "
 msgstr "Местоназначение: "
 
-#: directorymergewindow.cpp:2733 directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2773 directorymergewindow.cpp:2801
 #, kde-format
 msgctxt "Header label"
 msgid "Folder"
 msgstr "Папка"
 
-#: directorymergewindow.cpp:2733
+#: directorymergewindow.cpp:2773
 #, kde-format
 msgctxt "Header label"
 msgid "Type"
 msgstr "Вид"
 
-#: directorymergewindow.cpp:2733
+#: directorymergewindow.cpp:2773
 #, kde-format
 msgctxt "Header label"
 msgid "Size"
 msgstr "Размер"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, kde-format
 msgctxt "Header label"
 msgid "Attr"
 msgstr "Атрибути"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, kde-format
 msgctxt "Header label"
 msgid "Last Modification"
 msgstr "Последна промяна"
 
-#: directorymergewindow.cpp:2734
+#: directorymergewindow.cpp:2774
 #, kde-format
 msgctxt "Header label"
 msgid "Link-Destination"
 msgstr "Местоназначение на препратката"
 
-#: directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2801
 #, kde-format
 msgctxt "Header label"
 msgid "File"
 msgstr "Файл"
 
-#: directorymergewindow.cpp:2761
+#: directorymergewindow.cpp:2801
 #, kde-format
 msgctxt "Header label ending"
 msgid "-Link"
 msgstr "-Препратка"
 
-#: directorymergewindow.cpp:2767
+#: directorymergewindow.cpp:2807
 #, kde-format
 msgctxt "Header label"
 msgid "not available"
 msgstr "не е наличен"
 
-#: directorymergewindow.cpp:2781
+#: directorymergewindow.cpp:2821
 #, kde-format
 msgid "A (Dest): "
 msgstr "А (местоназначение): "
 
-#: directorymergewindow.cpp:2785
+#: directorymergewindow.cpp:2825
 #, kde-format
 msgid "A:    "
 msgstr "A: "
 
-#: directorymergewindow.cpp:2785
+#: directorymergewindow.cpp:2825
 #, kde-format
 msgid "A (Base): "
 msgstr "А (основно): "
 
-#: directorymergewindow.cpp:2791
+#: directorymergewindow.cpp:2831
 #, kde-format
 msgid "B (Dest): "
 msgstr "B (местоназначение): "
 
-#: directorymergewindow.cpp:2795
+#: directorymergewindow.cpp:2835
 #, kde-format
 msgid "B:    "
 msgstr "B: "
 
-#: directorymergewindow.cpp:2800
+#: directorymergewindow.cpp:2840
 #, kde-format
 msgid "C (Dest): "
 msgstr "C (местоназначение): "
 
-#: directorymergewindow.cpp:2804
+#: directorymergewindow.cpp:2844
 #, kde-format
 msgid "C:    "
 msgstr "C: "
 
 #. i18n("Saving Directory Merge State ..."));
-#: directorymergewindow.cpp:2848
+#: directorymergewindow.cpp:2888
 #, kde-format
 msgid "Save Folder Merge State As..."
 msgstr "Запазване на състоянието на сливане на папки като..."
 
-#: directorymergewindow.cpp:2955
+#: directorymergewindow.cpp:2993
 #, kde-format
 msgid "Start/Continue Folder Merge"
 msgstr "Стартиране/Продължаване на сливането на папки"
 
-#: directorymergewindow.cpp:2956
+#: directorymergewindow.cpp:2994
 #, kde-format
 msgid "Run Operation for Current Item"
 msgstr "Стартиране на операцията за текущия елемент"
 
-#: directorymergewindow.cpp:2957
+#: directorymergewindow.cpp:2995
 #, kde-format
 msgid "Compare Selected File"
 msgstr "Сравняване на маркираните файлове"
 
-#: directorymergewindow.cpp:2958
+#: directorymergewindow.cpp:2996
 #, kde-format
 msgid "Merge Current File"
 msgstr "Сливане на текущия файл"
 
-#: directorymergewindow.cpp:2958
+#: directorymergewindow.cpp:2996
 #, kde-format
 msgid ""
 "Merge\n"
@@ -922,56 +922,56 @@ msgstr ""
 "Сливане\n"
 "на файл"
 
-#: directorymergewindow.cpp:2959
+#: directorymergewindow.cpp:2997
 #, kde-format
 msgid "Fold All Subfolders"
 msgstr "Сгънете всички подпапки"
 
-#: directorymergewindow.cpp:2960
+#: directorymergewindow.cpp:2998
 #, kde-format
 msgid "Unfold All Subfolders"
 msgstr "Разгъване на всички подпапки"
 
-#: directorymergewindow.cpp:2961
+#: directorymergewindow.cpp:2999
 #, kde-format
 msgid "Rescan"
 msgstr "Ново сканиране"
 
 #. i18n("Save Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotSaveMergeState, ac, "dir_save_merge_state");
 #. i18n("Load Directory Merge State ..."), 0, this, &DirectoryMergeWindow::slotLoadMergeState, ac, "dir_load_merge_state");
-#: directorymergewindow.cpp:2964
+#: directorymergewindow.cpp:3002
 #, kde-format
 msgid "Choose A for All Items"
 msgstr "Изберете А за всички елементи"
 
-#: directorymergewindow.cpp:2965
+#: directorymergewindow.cpp:3003
 #, kde-format
 msgid "Choose B for All Items"
 msgstr "Изберете B за всички елементи"
 
-#: directorymergewindow.cpp:2966
+#: directorymergewindow.cpp:3004
 #, kde-format
 msgid "Choose C for All Items"
 msgstr "Изберете C за всички елементи"
 
-#: directorymergewindow.cpp:2967
+#: directorymergewindow.cpp:3005
 #, kde-format
 msgid "Auto-Choose Operation for All Items"
 msgstr "Автоматично избиране на операция за всички елементи"
 
-#: directorymergewindow.cpp:2968
+#: directorymergewindow.cpp:3006
 #, kde-format
 msgid "No Operation for All Items"
 msgstr "Без операция за всички елементи"
 
 #. i18n("Synchronize Directories"), 0, this, &DirectoryMergeWindow::slotSynchronizeDirectories, ac, "dir_synchronize_directories");
 #. d->m_pDirChooseNewerFiles = GuiUtils::createAction< KToggleAction >(i18n("Copy Newer Files Instead of Merging"), 0, this, &DirectoryMergeWindow::slotChooseNewerFiles, ac, "dir_choose_newer_files");
-#: directorymergewindow.cpp:2973
+#: directorymergewindow.cpp:3011
 #, kde-format
 msgid "Show Identical Files"
 msgstr "Показване на идентични файлове"
 
-#: directorymergewindow.cpp:2973
+#: directorymergewindow.cpp:3011
 #, kde-format
 msgid ""
 "Identical\n"
@@ -980,17 +980,17 @@ msgstr ""
 "Идентични\n"
 "файлове"
 
-#: directorymergewindow.cpp:2974
+#: directorymergewindow.cpp:3012
 #, kde-format
 msgid "Show Different Files"
 msgstr "Показване на различните файлове"
 
-#: directorymergewindow.cpp:2975
+#: directorymergewindow.cpp:3013
 #, kde-format
 msgid "Show Files only in A"
 msgstr "Показване на файлове само в A"
 
-#: directorymergewindow.cpp:2975
+#: directorymergewindow.cpp:3013
 #, kde-format
 msgid ""
 "Files\n"
@@ -999,12 +999,12 @@ msgstr ""
 "Файлове\n"
 "само в A"
 
-#: directorymergewindow.cpp:2976
+#: directorymergewindow.cpp:3014
 #, kde-format
 msgid "Show Files only in B"
 msgstr "Показване на файлове само в B"
 
-#: directorymergewindow.cpp:2976
+#: directorymergewindow.cpp:3014
 #, kde-format
 msgid ""
 "Files\n"
@@ -1013,12 +1013,12 @@ msgstr ""
 "Файлове\n"
 "само в B"
 
-#: directorymergewindow.cpp:2977
+#: directorymergewindow.cpp:3015
 #, kde-format
 msgid "Show Files only in C"
 msgstr "Показване на файлове само в C"
 
-#: directorymergewindow.cpp:2977
+#: directorymergewindow.cpp:3015
 #, kde-format
 msgid ""
 "Files\n"
@@ -1027,103 +1027,103 @@ msgstr ""
 "Файлове\n"
 "само в C"
 
-#: directorymergewindow.cpp:2981
+#: directorymergewindow.cpp:3019
 #, kde-format
 msgid "Compare Explicitly Selected Files"
 msgstr "Сравняване на маркираните файлове"
 
-#: directorymergewindow.cpp:2982
+#: directorymergewindow.cpp:3020
 #, kde-format
 msgid "Merge Explicitly Selected Files"
 msgstr "Сливане на маркираните файлове"
 
-#: directorymergewindow.cpp:2984 directorymergewindow.cpp:2991
+#: directorymergewindow.cpp:3022 directorymergewindow.cpp:3029
 #, kde-format
 msgid "Do Nothing"
 msgstr "Да не се прави нищо"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mergeCheckBox)
-#: directorymergewindow.cpp:2988 opendialog.ui:68
+#: directorymergewindow.cpp:3026 opendialog.ui:68
 #, kde-format
 msgid "Merge"
 msgstr "Сливане"
 
-#: directorymergewindow.cpp:2989
+#: directorymergewindow.cpp:3027
 #, kde-format
 msgid "Delete (if exists)"
 msgstr "Изтриване (ако съществува)"
 
-#: directorymergewindow.cpp:2992
+#: directorymergewindow.cpp:3030
 #, kde-format
 msgid "Copy A to B"
 msgstr "Копиране на А в B"
 
-#: directorymergewindow.cpp:2993
+#: directorymergewindow.cpp:3031
 #, kde-format
 msgid "Copy B to A"
 msgstr "Копиране на B в А"
 
-#: directorymergewindow.cpp:2994
+#: directorymergewindow.cpp:3032
 #, kde-format
 msgid "Delete A"
 msgstr "Изтриване на А"
 
-#: directorymergewindow.cpp:2995
+#: directorymergewindow.cpp:3033
 #, kde-format
 msgid "Delete B"
 msgstr "Изтриване на B"
 
-#: directorymergewindow.cpp:2996
+#: directorymergewindow.cpp:3034
 #, kde-format
 msgid "Delete A && B"
 msgstr "Изтриване на А и B"
 
-#: directorymergewindow.cpp:2997
+#: directorymergewindow.cpp:3035
 #, kde-format
 msgid "Merge to A"
 msgstr "Сливане с А"
 
-#: directorymergewindow.cpp:2998
+#: directorymergewindow.cpp:3036
 #, kde-format
 msgid "Merge to B"
 msgstr "Сливане с B"
 
-#: directorymergewindow.cpp:2999
+#: directorymergewindow.cpp:3037
 #, kde-format
 msgid "Merge to A && B"
 msgstr "Сливане в А и B"
 
-#: fileaccess.cpp:526
+#: fileaccess.cpp:527
 #, kde-format
 msgctxt "@info:shell"
 msgid "Unable to determine full url. No parent specified."
 msgstr "Невъзможно е да се определи пълният url адрес. Не е посочен родител."
 
-#: fileaccess.cpp:538
+#: fileaccess.cpp:539
 #, kde-format
 msgctxt "@info:shell"
 msgid "Parent and child could not be distinguished."
 msgstr "Не може да се разграничат родителския от дъщерния елемент."
 
-#: fileaccess.cpp:542
+#: fileaccess.cpp:543
 #, kde-format
 msgctxt "@info:shell"
 msgid "Computed url is: "
 msgstr "Изчисленият адрес е:"
 
-#: fileaccess.cpp:800
+#: fileaccess.cpp:801
 #, kde-format
 msgctxt "@info %1 is a path"
 msgid "Failed to read file: %1"
 msgstr "Неуспешно четене на файл: %1"
 
-#: fileaccess.cpp:808 fileaccess.cpp:836
+#: fileaccess.cpp:809 fileaccess.cpp:837
 #, kde-format
 msgctxt "@info %1 is a path"
 msgid "User cancelled read operation on %1"
 msgstr "Потребителят отмени операциите за четене на %1"
 
-#: fileaccess.cpp:872
+#: fileaccess.cpp:873
 #, kde-format
 msgctxt "@info:status"
 msgid "User cancelled write operation."
@@ -1653,13 +1653,13 @@ msgstr "Изглед на разделен екран за папка и тек�
 msgid "Toggle Between Folder && Text View"
 msgstr "Превключване между изглед на папка и текст"
 
-#: kdiff3.cpp:866 kdiff3.cpp:968 kdiff3.cpp:993 kdiff3.cpp:1250 pdiff.cpp:814
+#: kdiff3.cpp:866 kdiff3.cpp:968 kdiff3.cpp:993 kdiff3.cpp:1255 pdiff.cpp:814
 #: pdiff.cpp:883 pdiff.cpp:919 pdiff.cpp:928 pdiff.cpp:986 pdiff.cpp:994
 #, kde-format
 msgid "Ready."
 msgstr "C готовност."
 
-#: kdiff3.cpp:912 pdiff.cpp:1522
+#: kdiff3.cpp:912 pdiff.cpp:1575
 #, kde-format
 msgid "The merge result has not been saved."
 msgstr "Резултатът от сливането не е запазен."
@@ -1674,7 +1674,7 @@ msgstr "Запазване и изход"
 msgid "Quit Without Saving"
 msgstr "Изход без запис"
 
-#: kdiff3.cpp:923 pdiff.cpp:1533
+#: kdiff3.cpp:923 pdiff.cpp:1586
 #, kde-format
 msgid "Saving the merge result failed."
 msgstr "Запазването на резултата от сливането е неуспешно."
@@ -1702,43 +1702,43 @@ msgstr "Запазване на файла с ново име..."
 msgid "Save As..."
 msgstr "Запазване като..."
 
-#: kdiff3.cpp:999
+#: kdiff3.cpp:1002
 #, kde-format
 msgid "Printing not implemented."
 msgstr "Отпечатването не е внедрено."
 
-#: kdiff3.cpp:1040
+#: kdiff3.cpp:1043
 #, kde-format
 msgid "Printing..."
 msgstr "Отпечатване..."
 
-#: kdiff3.cpp:1138
+#: kdiff3.cpp:1142
 #, kde-format
 msgctxt "Status message"
 msgid "Printing page %1 of %2"
 msgstr "Отпечатване на страница %1 от %2"
 
-#: kdiff3.cpp:1185
+#: kdiff3.cpp:1189
 #, kde-format
 msgid " (Selection)"
 msgstr " (Избор)"
 
-#: kdiff3.cpp:1214
+#: kdiff3.cpp:1219
 #, kde-format
 msgid "Printing completed."
 msgstr "Отпечатването приключи."
 
-#: kdiff3.cpp:1218
+#: kdiff3.cpp:1223
 #, kde-format
 msgid "Printing aborted."
 msgstr "Отпечатването е прекъснато."
 
-#: kdiff3.cpp:1225
+#: kdiff3.cpp:1230
 #, kde-format
 msgid "Exiting..."
 msgstr "Излизане..."
 
-#: kdiff3.cpp:1235
+#: kdiff3.cpp:1240
 #, kde-format
 msgid "Toggle the statusbar..."
 msgstr "Превключване на лентата за състоянието..."
@@ -1922,32 +1922,32 @@ msgstr "да се отвори файл 3"
 msgid "See kdiff3 --help for supported options."
 msgstr "Вижте kdiff3 --help за поддържаните опции."
 
-#: MergeFileInfos.cpp:393
+#: MergeFileInfos.cpp:398
 #, kde-format
 msgid "Unable to compare non-normal file with normal file."
 msgstr "Невъзможно е да се сравни ненормален файл с нормален файл."
 
-#: MergeFileInfos.cpp:416
+#: MergeFileInfos.cpp:421
 #, kde-format
 msgid "Mix of links and normal files."
 msgstr "Комбинация от препратки и нормални файлове."
 
-#: MergeFileInfos.cpp:424
+#: MergeFileInfos.cpp:429
 #, kde-format
 msgid "Link: "
 msgstr "Препратка: "
 
-#: MergeFileInfos.cpp:434
+#: MergeFileInfos.cpp:439
 #, kde-format
 msgid "Size. "
 msgstr "Размер. "
 
-#: MergeFileInfos.cpp:450 MergeFileInfos.cpp:460
+#: MergeFileInfos.cpp:455 MergeFileInfos.cpp:465
 #, kde-format
 msgid "Date & Size: "
 msgstr "Дата и размер: "
 
-#: MergeFileInfos.cpp:481
+#: MergeFileInfos.cpp:486
 #, kde-format
 msgctxt "Status message"
 msgid "Comparing file..."
@@ -3439,49 +3439,49 @@ msgstr "Добре"
 msgid "Go to Line"
 msgstr "Отиване на ред"
 
-#: pdiff.cpp:1301
+#: pdiff.cpp:1331
 #, kde-format
 msgid "Word wrap (Cancel disables word wrap)"
 msgstr "Пренасяне на думи (Отказ деактивира пренасянето на думи)"
 
-#: pdiff.cpp:1301
+#: pdiff.cpp:1331
 #, kde-format
 msgid "Calculating max width for horizontal scrollbar"
 msgstr ""
 "Изчисляване на максималната ширина за хоризонталната лента за превъртане"
 
-#: pdiff.cpp:1524
+#: pdiff.cpp:1577
 #, kde-format
 msgid "Save && Continue"
 msgstr "Запазване и продължение"
 
-#: pdiff.cpp:1525
+#: pdiff.cpp:1578
 #, kde-format
 msgid "Continue Without Saving"
 msgstr "Продължение без запис"
 
-#: pdiff.cpp:1716
+#: pdiff.cpp:1769
 #, kde-format
 msgid "Search complete."
 msgstr "Търсенето завърши."
 
-#: pdiff.cpp:1716
+#: pdiff.cpp:1769
 #, kde-format
 msgid "Search Complete"
 msgstr "Търсенето завърши"
 
-#: pdiff.cpp:1897
+#: pdiff.cpp:1950
 #, kde-format
 msgid "Nothing is selected in either diff input window."
 msgstr "Нищо не е избрано в прозореца за разлики."
 
-#: pdiff.cpp:1897
+#: pdiff.cpp:1950
 #, kde-format
 msgid "Error while adding manual diff range"
 msgstr "Грешка при ръчно добавяне на охват за разликите"
 
 #. i18n: ectx: property (text), widget (QPushButton, abortButton)
-#: progress.cpp:54 progressdialog.ui:100
+#: progress.cpp:57 progressdialog.ui:100
 #, kde-format
 msgid "&Cancel"
 msgstr "&Отказ"
@@ -3637,23 +3637,23 @@ msgstr "Грешка при запис на системния буфер във
 msgid "From Clipboard"
 msgstr "От системния буфер"
 
-#: SourceData.cpp:344
+#: SourceData.cpp:345
 #, kde-format
 msgid "%1 is not a normal file."
 msgstr "%1 не е нормален файл."
 
-#: SourceData.cpp:381
+#: SourceData.cpp:382
 #, kde-format
 msgctxt "Error message. %1 = filepath"
 msgid "File %1 too large to process. Skipping."
 msgstr "Файл %1 е твърде голям за обработка. Пропускане."
 
-#: SourceData.cpp:410
+#: SourceData.cpp:411
 #, kde-format
 msgid "    Temp file is: %1"
 msgstr "    Temp файлът е: %1"
 
-#: SourceData.cpp:448
+#: SourceData.cpp:449
 #, kde-format
 msgid ""
 "Preprocessing possibly failed. Check this command:\n"
@@ -3669,7 +3669,7 @@ msgstr ""
 "\n"
 "Командата за предварителна обработка ще бъде неактивна."
 
-#: SourceData.cpp:511
+#: SourceData.cpp:512
 #, kde-format
 msgid ""
 "The line-matching-preprocessing possibly failed. Check this command:\n"
@@ -3686,7 +3686,7 @@ msgstr ""
 "Командата за предварителна обработка за сравняване на редове ще бъде "
 "неактивна."
 
-#: SourceData.cpp:517
+#: SourceData.cpp:518
 #, kde-format
 msgctxt "Read error message. %1 = filepath"
 msgid "Failed to read file: %1"
