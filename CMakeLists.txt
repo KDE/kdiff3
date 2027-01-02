@@ -2,8 +2,8 @@
 # SPDX-FileCopyrightText: 2018-2020 Michael Reeves reeves.87@gmail.com
 # SPDX-License-Identifier: GPL-2.0-or-later
 
-# Turn off policy change notices from CMake 4.4 and earlier
-cmake_minimum_required(VERSION 3.27...4.4)
+# Turn off policy change notices from CMake 4.5 and earlier
+cmake_minimum_required(VERSION 3.27...4.5)
 
 project(kdiff3 VERSION 1.14.70)
 
